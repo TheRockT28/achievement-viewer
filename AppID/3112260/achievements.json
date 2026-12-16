@@ -1,0 +1,74 @@
+{
+  "ADAM_ALL_1200": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ADAM_PLAY_TRAINING": {
+    "earned": true,
+    "earned_time": 1786000427
+  },
+  "ADAM_RANK_1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ADAM_RANK_300": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ADAM_RANK_600": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ADAM_RANK_DUAL_300": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ADAM_ROOM_1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ADAM_ROOM_100": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ADAM_ROOM_200": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ADAM_ROOM_DUAL_300": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ADAM_ROOM_TEAM_30": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ADAM_ROOM_TO_LE_50": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ADAM_TOURNAMENT_1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ADAM_TOURNAMENT_10": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ADAM_USE_STICKERS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ADAM_WIN_DURAL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ADAM_WORLD_STAGE_500": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ADAM_WORLD_STAGE_VICTORY": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
