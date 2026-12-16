@@ -1,0 +1,316 @@
+{
+  "appid": "1110100",
+  "name": "Power Rangers: Battle for the Grid",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1110100/header.jpg?t=1621987614",
+  "achievements": {
+    "CombatPlay_Ranked_TierLvl0": {
+      "name": "Protectors of Right",
+      "description": "Fight in 10 Ranked matches with any character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/77bd946126133b8db1747008949fdedfab4e4806.jpg",
+      "hidden": true,
+      "percent": "8.9",
+      "group": "Base Game"
+    },
+    "CombatPlay_Ranked_TierLvl1": {
+      "name": "Defenders Sworn to Fight",
+      "description": "Fight in 200 Ranked matches with any character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": true,
+      "percent": "1.5",
+      "group": "Base Game"
+    },
+    "CombatPlay_Ranked_TierLvl2": {
+      "name": "Defend what's right forever",
+      "description": "Fight in 500 Ranked matches with any character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/77bd946126133b8db1747008949fdedfab4e4806.jpg",
+      "hidden": false,
+      "percent": "0.9",
+      "group": "Base Game"
+    },
+    "CombatPlay_Ranked_TierLvl3": {
+      "name": "Protect this world together",
+      "description": "Fight in 1000 Ranked matches with any character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/29b481478ce2a9acb9740348176634365b7d298b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "0.6",
+      "group": "Base Game"
+    },
+    "CompletionFull_Arcade_5Characters_TierLvl1": {
+      "name": "Hero's Journey",
+      "description": "Complete Arcade mode with any 5 characters",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "4.0",
+      "group": "Base Game"
+    },
+    "CompletionFull_Arcade_10Characters_TierLvl2": {
+      "name": "The Story Unfolds",
+      "description": "Complete Arcade mode with all 9 characters",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "2.4",
+      "group": "Base Game"
+    },
+    "CompletionFull_Arcade_S01_GreenRanger_TierLvl1": {
+      "name": "Power Ranger Veteran",
+      "description": "Complete Arcade Mode with Tommy Oliver",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/29b481478ce2a9acb9740348176634365b7d298b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "7.0",
+      "group": "Base Game"
+    },
+    "CompletionFull_Arcade_S21_YellowRanger_TierLvl1": {
+      "name": "Megaforce, All Together",
+      "description": "Complete Arcade Mode with Gia Moran",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "4.0",
+      "group": "Base Game"
+    },
+    "CompletionFull_Arcade_S01_RedRanger_TierLvl1": {
+      "name": "Forever Red",
+      "description": "Complete Arcade Mode with Jason Lee Scott",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "6.8",
+      "group": "Base Game"
+    },
+    "CompletionFull_Arcade_COM_RangerSlayer_TierLvl1": {
+      "name": "A Change of Hart",
+      "description": "Complete Arcade Mode with Ranger Slayer",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "3.4",
+      "group": "Base Game"
+    },
+    "CompletionFull_Arcade_S07_MagnaDefender_TierLvl1": {
+      "name": "Destined for Greatness",
+      "description": "Complete Arcade Mode with Magna Defender",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "3.1",
+      "group": "Base Game"
+    },
+    "CompletionFull_Arcade_S01_Goldar_TierLvl1": {
+      "name": "Only the Strong",
+      "description": "Complete Arcade Mode with Goldar",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "2.6",
+      "group": "Base Game"
+    },
+    "CompletionFull_Arcade_COM_Drakkon_TierLvl1": {
+      "name": "Destroyer of Worlds",
+      "description": "Complete Arcade Mode with Lord Drakkon",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/77bd946126133b8db1747008949fdedfab4e4806.jpg",
+      "hidden": false,
+      "percent": "3.8",
+      "group": "Base Game"
+    },
+    "CompletionFull_Arcade_S13_KatRanger_TierLvl1": {
+      "name": "Cat Got Your tongue?",
+      "description": "Complete Arcade Mode with Kat Manx",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "3.4",
+      "group": "Base Game"
+    },
+    "CompletionFull_Arcade_COM_BlackSentry_TierLvl1": {
+      "name": "Mastodon-One",
+      "description": "Complete Arcade Mode with Black Mastodon Sentry",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "3.0",
+      "group": "Base Game"
+    },
+    "CombatPlay_All_TierLvl0": {
+      "name": "Powered Up For More",
+      "description": "Fight in 30 online matches with any character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "6.1",
+      "group": "Base Game"
+    },
+    "CombatPlay_All_TierLvl1": {
+      "name": "Rangers at the Core",
+      "description": "Fight in 100 online matches with any character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "2.8",
+      "group": "Base Game"
+    },
+    "CombatPlay_All_TierLvl2": {
+      "name": "We Stand Together",
+      "description": "Fight in 500 online matches with any character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "0.9",
+      "group": "Base Game"
+    },
+    "CombatPlay_All_TierLvl3": {
+      "name": "Rangers Forever",
+      "description": "Fight in 1000 online matches with any character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "0.7",
+      "group": "Base Game"
+    },
+    "CombatWin_Ranked_TierLvl0": {
+      "name": "Fired up for more",
+      "description": "Win 1 Ranked matches with any character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "15.4",
+      "group": "Base Game"
+    },
+    "CombatWin_Ranked_TierLvl1": {
+      "name": "Even up the score",
+      "description": "Win 10 Ranked matches with any character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "7.4",
+      "group": "Base Game"
+    },
+    "CombatWin_Ranked_TierLvl2": {
+      "name": "Stronger than before",
+      "description": "Win 100 Ranked match with any character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/29b481478ce2a9acb9740348176634365b7d298b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "1.7",
+      "group": "Base Game"
+    },
+    "CombatWin_Ranked_TierLvl3": {
+      "name": "Go Go Power Rangers!",
+      "description": "Win 500 Ranked match with any character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "0.7",
+      "group": "Base Game"
+    },
+    "LvlUpPlayer_TierLvl0": {
+      "name": "Rookie",
+      "description": "Reach player level 50",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/77bd946126133b8db1747008949fdedfab4e4806.jpg",
+      "hidden": false,
+      "percent": "6.4",
+      "group": "Base Game"
+    },
+    "LvlUpPlayer_TierLvl1": {
+      "name": "Recruit",
+      "description": "Reach player level 125",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "2.8",
+      "group": "Base Game"
+    },
+    "LvlUpPlayer_TierLvl2": {
+      "name": "Ranger",
+      "description": "Reach player level 300",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "0.9",
+      "group": "Base Game"
+    },
+    "LvlUpPlayer_TierLvl3": {
+      "name": "Morphenomenal",
+      "description": "Reach player level 700",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "0.5",
+      "group": "Base Game"
+    },
+    "HighestLeague_TierLvl1": {
+      "name": "Bronze",
+      "description": "Reach Bronze League",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "10.5",
+      "group": "Base Game"
+    },
+    "HighestLeague_TierLvl2": {
+      "name": "Silver",
+      "description": "Reach Silver League",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "10.3",
+      "group": "Base Game"
+    },
+    "HighestLeague_TierLvl3": {
+      "name": "Gold",
+      "description": "Reach Gold League",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/77bd946126133b8db1747008949fdedfab4e4806.jpg",
+      "hidden": false,
+      "percent": "9.2",
+      "group": "Base Game"
+    },
+    "HighestLeague_TierLvl4": {
+      "name": "Platinum",
+      "description": "Reach Platinum League",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "4.1",
+      "group": "Base Game"
+    },
+    "HighestLeague_TierLvl5": {
+      "name": "Diamond",
+      "description": "Reach Diamond League",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "1.4",
+      "group": "Base Game"
+    },
+    "HighestLeague_TierLvl6": {
+      "name": "Elite",
+      "description": "Reach Elite League",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/77bd946126133b8db1747008949fdedfab4e4806.jpg",
+      "hidden": false,
+      "percent": "0.8",
+      "group": "Base Game"
+    },
+    "HighestLeague_TierLvl7": {
+      "name": "Master",
+      "description": "Reach Master League",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/23b52d86b70e83c50185b0a12898b7669247d22c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1110100/ce7bb50aa0e2e4f3d415705337743e6e0b9af974.jpg",
+      "hidden": false,
+      "percent": "0.6",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

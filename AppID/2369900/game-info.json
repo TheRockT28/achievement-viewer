@@ -1,0 +1,478 @@
+{
+  "appid": "2369900",
+  "name": "Castlevania Dominus Collection",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2369900/header.jpg?t=1745815495",
+  "achievements": {
+    "TRP_DDS01_00": {
+      "name": "Dawn of Sorrow",
+      "description": "Start a game",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/d84e540ac572c5e458fe5b548991f10a0871b64c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "59.0",
+      "group": "Base Game"
+    },
+    "TRP_DDS01_01": {
+      "name": "Floating Knight",
+      "description": "Defeat Flying Armor",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/26fc68ddc1f4fded259e504d5b64c73131f0baa1.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "49.2",
+      "group": "Base Game"
+    },
+    "TRP_DDS01_02": {
+      "name": "Evil-Eyed Giant",
+      "description": "Defeat Balore",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/e4279113f605cc5221e20fc429b5c8c08cf22e51.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "41.5",
+      "group": "Base Game"
+    },
+    "TRP_DDS01_03": {
+      "name": "Candidate Count",
+      "description": "Defeat Dmitrii",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/91725bb3b28ff5010f0f719afc045a4ea50f6794.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "36.3",
+      "group": "Base Game"
+    },
+    "TRP_DDS01_04": {
+      "name": "Obsidian Wings",
+      "description": "Defeat Malphas",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/8d9a81802e4cb0154f4f8c5b324737d07d240158.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "35.8",
+      "group": "Base Game"
+    },
+    "TRP_DDS01_05": {
+      "name": "Flame-Wielding Candidate Count",
+      "description": "Defeat Dario",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/3c483fe4421db21ab5588c87a65ff2436280da68.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "34.5",
+      "group": "Base Game"
+    },
+    "TRP_DDS01_06": {
+      "name": "Lord of Puppetry",
+      "description": "Defeat Puppet Master",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/f9c264f007e2010bcaaed2f04fa6d458a1cb8ce1.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "32.9",
+      "group": "Base Game"
+    },
+    "TRP_DDS01_07": {
+      "name": "Giant Fish of the Underground",
+      "description": "Defeat Rahab",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/b1ab445331a70c4471c3466f93997db87781b75f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "29.7",
+      "group": "Base Game"
+    },
+    "TRP_DDS01_08": {
+      "name": "Caught in the Cradle of Decay",
+      "description": "Defeat Gergos",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/f01b7fe0a6e59771bedbe7ef44de98a8f0511292.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "30.8",
+      "group": "Base Game"
+    },
+    "TRP_DDS01_09": {
+      "name": "Manipulator of Time",
+      "description": "Defeat Zephyr",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/742698c6b38c8c90a7ff05441532af81ed4019cf.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "29.3",
+      "group": "Base Game"
+    },
+    "TRP_DDS01_10": {
+      "name": "Horde of Terror",
+      "description": "Defeat the Giant Bat",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/f499bce79d6d243d28ac0fa7581da2ed6d0ec1ad.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "27.9",
+      "group": "Base Game"
+    },
+    "TRP_DDS01_11": {
+      "name": "Clown in the Mirror",
+      "description": "Defeat Paranoia",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/95d10a8a66b1b003eaeba88904ce41b2171d0ab6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "26.0",
+      "group": "Base Game"
+    },
+    "TRP_DDS01_12": {
+      "name": "All-Consuming Flames",
+      "description": "Defeat Aguni",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/7f99cf36c90152691898d97d2a4b19227c8ed780.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "25.3",
+      "group": "Base Game"
+    },
+    "TRP_DDS01_13": {
+      "name": "Confidant of the Underworld",
+      "description": "Defeat Death",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/c6245a3c8db4d396216fdba1ea4be7436f6b68c2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "24.4",
+      "group": "Base Game"
+    },
+    "TRP_DDS01_14": {
+      "name": "Purveyor of the Plague",
+      "description": "Defeat Abaddon",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/d401aa7c45da73015a5d71cc1901247265056e04.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "23.9",
+      "group": "Base Game"
+    },
+    "TRP_DDS01_15": {
+      "name": "Beyond All Calamity",
+      "description": "Defeat Menace and clear game",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/74c08eba484b54112c4b78448c093d6560ddd271.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "22.9",
+      "group": "Base Game"
+    },
+    "TRP_DDS01_16": {
+      "name": "A Promise Fulfilled",
+      "description": "Clear Julius Mode",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/cc237c49b774e70bd66fc8726267826c9e904413.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "7.1",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_00": {
+      "name": "Portrait of Ruin",
+      "description": "Start a game",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/83b96c31700da78c38b215a34d4700361bb997c2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "45.4",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_01": {
+      "name": "Night Museum",
+      "description": "Defeat Dullahan",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/85bdcf95c0f06bbc30f901443a5f5158d14baf87.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "32.3",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_02": {
+      "name": "Rotten",
+      "description": "Defeat Behemoth",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/cd8db57cb1e1a0458727e6a44235b75ca5aa2c69.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "30.7",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_03": {
+      "name": "Sticky",
+      "description": "Defeat Keremet",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/c8365cc769f22669218ea52e3f4ccbda2c6fbfaa.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "29.5",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_04": {
+      "name": "Temptation",
+      "description": "Defeat Astarte",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/5ee12d575866de84d0fd342430479eff4c635ab9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "26.8",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_05": {
+      "name": "The Cog and the Crowd",
+      "description": "Defeat Legion",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/524870a9469c3b494972d09422222b8671a0000b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "25.7",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_06": {
+      "name": "Warring Sister",
+      "description": "Defeat Stella",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/3b18cf27312eef09107d22ca83defb477b1578d3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "25.4",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_07": {
+      "name": "Water Evasion!",
+      "description": "Defeat Dagon",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/c035d5d095e2bc5d32fd7c1fce28a66937106ac4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "24.2",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_08": {
+      "name": "Soul-Reaping Scythe",
+      "description": "Defeat Death",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/e0433c339d150d505845b2d98057fe4a2c9827e7.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "23.2",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_09": {
+      "name": "Sisters of the Sanctuary",
+      "description": "Gain total victory win against Stella and Loretta",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/942ef658df45e86e919a337cbc6e9095bb294915.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "22.3",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_10": {
+      "name": "Divine Bloodline",
+      "description": "Overcome the challenge of the Whip's Memory",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/a68e666b9695de689828d6bb1c8c1649aebedb40.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "19.5",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_11": {
+      "name": "Missiles and Machine Guns",
+      "description": "Defeat the Creature",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/e082b4514279572d12c62c985ea6ffa98e353caf.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "21.6",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_12": {
+      "name": "I am Pharaoh",
+      "description": "Defeat Mummy Man",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/712f6efb50c646f027ddea75ec9fa90341f10f94.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "21.2",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_13": {
+      "name": "Do Not Make Eye Contact!",
+      "description": "Defeat Medusa",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/d991adfb07ba46c62a62fd95800f796737676fc9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "20.7",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_14": {
+      "name": "Fangs that Pierce the Darkness",
+      "description": "Defeat Wolf Man",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/2c94891d0fb5a673d6d6d8b4330e936435f11b72.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "20.5",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_15": {
+      "name": "Master of the Castle and Painter of Souls",
+      "description": "Defeat Brauner",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/20b0bd5a97ea8768cd0c0aae105bb1d8ea0e03f6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "19.7",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_16": {
+      "name": "Perhaps the Strongest Team",
+      "description": "Defeat Dracula and Death",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/07b9b055b39a308de8a0f8f61e5ff3652e7aed34.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "18.5",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_17": {
+      "name": "As Long as We Are Here",
+      "description": "Defeat True Dracula and clear game",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/0aa55846b90f79a6f237f733ca4d1980d7478628.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "18.2",
+      "group": "Base Game"
+    },
+    "TRP_DDS02_18": {
+      "name": "Vampire Hunters",
+      "description": "Clear Richter Mode",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/dd934f2ddd15e93b20bd35d5467e708c1e5e0660.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "5.8",
+      "group": "Base Game"
+    },
+    "TRP_DDS03_00": {
+      "name": "Order of Ecclesia",
+      "description": "Start a game",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/0b3aed5710bc3ed5769211e474396a726644e6a6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "71.3",
+      "group": "Base Game"
+    },
+    "TRP_DDS03_01": {
+      "name": "Rotating Shrimp",
+      "description": "Defeat Arthroverta",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/5cfd337508c7e7eeee9ce27c83f5018795be2dca.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "51.0",
+      "group": "Base Game"
+    },
+    "TRP_DDS03_02": {
+      "name": "Enormous Human Bones",
+      "description": "Defeat the Giant Skeleton",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/7a647a259cf2b1d0951924102cfcdb673e4b7ace.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "41.5",
+      "group": "Base Game"
+    },
+    "TRP_DDS03_03": {
+      "name": "The Lighthouse and the Crab",
+      "description": "Defeat Brachyura",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/01b19c0e402984467225043ab491308ad496aac5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "35.3",
+      "group": "Base Game"
+    },
+    "TRP_DDS03_04": {
+      "name": "Cranium-Nesting Monster",
+      "description": "Defeat the Man Eater",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/5c2867809414b95a0c2f356bb5f924236d753a36.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "30.0",
+      "group": "Base Game"
+    },
+    "TRP_DDS03_05": {
+      "name": "Monster Lurking in the Sea",
+      "description": "Defeat Rusalka",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/c6c7c947f0ff4ee5ea03ddcdb91e73e5e110a0bf.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "28.8",
+      "group": "Base Game"
+    },
+    "TRP_DDS03_06": {
+      "name": "Blasphemous Giant",
+      "description": "Defeat Goliath",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/ae3c208734f42ad9491252dcebfecbc51f3abc12.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "27.9",
+      "group": "Base Game"
+    },
+    "TRP_DDS03_07": {
+      "name": "Monster that Swims Underground",
+      "description": "Defeat Gravedorcus",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/96a4eec9df72a1f7447b2b49d5c255fb42ee266d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "26.5",
+      "group": "Base Game"
+    },
+    "TRP_DDS03_08": {
+      "name": "Beloved Siblings",
+      "description": "Win against Albus",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/13de1464892c8307bdbf882ceff51b3c3665eee3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "25.3",
+      "group": "Base Game"
+    },
+    "TRP_DDS03_09": {
+      "name": "Farewell to the Master",
+      "description": "Defeat Barlowe",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/4486a4decbacf84890b5362ab0d2c3dd853803c9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "23.9",
+      "group": "Base Game"
+    },
+    "TRP_DDS03_10": {
+      "name": "Monster Living in the Wall",
+      "description": "Defeat Wallman",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/4a0df12a9af8feedb89d00594159abe316b25e3d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "23.6",
+      "group": "Base Game"
+    },
+    "TRP_DDS03_11": {
+      "name": "Demon Controlling the Shadows",
+      "description": "Defeat Blackmore",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/327183ba6ac70cd29e7b9d19ccaaa952776728fc.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "22.3",
+      "group": "Base Game"
+    },
+    "TRP_DDS03_12": {
+      "name": "Gargantuan Champion",
+      "description": "Defeat Eligor",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/a3bab3fc027aef10d496fc44a75f1b2a3e43fd18.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "20.8",
+      "group": "Base Game"
+    },
+    "TRP_DDS03_13": {
+      "name": "Administrator of Dying",
+      "description": "Defeat Death",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/412c0936deee02c3ca05e6ea70385f23feb5a54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "20.7",
+      "group": "Base Game"
+    },
+    "TRP_DDS03_14": {
+      "name": "Apocalypse Glyph",
+      "description": "Defeat Dracula and clear game",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/5ff54239d1463240d8366e9f890f280a4b1a4067.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "18.5",
+      "group": "Base Game"
+    },
+    "TRP_DDS03_15": {
+      "name": "Wielder of Magical Gun Agartha",
+      "description": "Clear Albus Mode",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/0a4a77945894e82372afae86e5dc7ad5bf0ff8ed.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
+      "hidden": false,
+      "percent": "5.9",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

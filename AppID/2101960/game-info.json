@@ -1,0 +1,622 @@
+{
+  "appid": "2101960",
+  "name": "Cronos: The New Dawn",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2101960/7eb7c03df66e711a68b101bcd00104eea6af2ba1/header.jpg?t=1796315186",
+  "achievements": {
+    "AFlickerOfHope": {
+      "name": "A Flicker Of Hope",
+      "description": "Spare the Pathfinder's life.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/416d55bbe2174889dd4631c50f7225f29ba6e11b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/aad82e79edc717232c2215cf799d9ad0eea7ba6d.jpg",
+      "hidden": true,
+      "percent": "25.8",
+      "group": "Base Game"
+    },
+    "BetterThanOne": {
+      "name": "Better Than One",
+      "description": "Defeat 25 enemies with a headshot.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/60b9227d5ced577c731dde560f6fcede93a9c4f5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/aad82e79edc717232c2215cf799d9ad0eea7ba6d.jpg",
+      "hidden": false,
+      "percent": "55.7",
+      "group": "Base Game"
+    },
+    "CounterGravityTraversal": {
+      "name": "Counter-Gravity Traversal",
+      "description": "Execute a Gravity Jump.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/d4c7f999731bdc598980629703f314de85c02859.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/aad82e79edc717232c2215cf799d9ad0eea7ba6d.jpg",
+      "hidden": false,
+      "percent": "47.6",
+      "group": "Base Game"
+    },
+    "DreamOfElectricSheep": {
+      "name": "Do Travelers Dream Of Electric Sheep?",
+      "description": "Power up a device with the Conductor.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/69a3c96ad481e096725ab4a19716b19239716ac0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/aad82e79edc717232c2215cf799d9ad0eea7ba6d.jpg",
+      "hidden": false,
+      "percent": "40.6",
+      "group": "Base Game"
+    },
+    "DontLetThemMerge": {
+      "name": "Don't Let Them Merge",
+      "description": "Burn 25 dead Orphans.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/ed82e08950f99f75a666b967da7452c6063d9fad.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "56.3",
+      "group": "Base Game"
+    },
+    "DownWithTheSickness": {
+      "name": "Down With The Sickness",
+      "description": "Defeat the Unmerged Terror.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/b2d49e000d2dc72034d1f7c3ed7e81d22e606994.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/aad82e79edc717232c2215cf799d9ad0eea7ba6d.jpg",
+      "hidden": true,
+      "percent": "41.2",
+      "group": "Base Game"
+    },
+    "EfficiencyDiscipline": {
+      "name": "Efficiency Discipline",
+      "description": "Defeat 2 enemies with a single Sword projectile.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/8253acd4e5123bcfa043b8aa5921eadbdc88c0af.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/aad82e79edc717232c2215cf799d9ad0eea7ba6d.jpg",
+      "hidden": false,
+      "percent": "48.3",
+      "group": "Base Game"
+    },
+    "EssenceAquired": {
+      "name": "Essence Aquired",
+      "description": "Extract Edward.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/2f51c42f17a9f739d2085ce7dca2e19cc97fb45c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/aad82e79edc717232c2215cf799d9ad0eea7ba6d.jpg",
+      "hidden": true,
+      "percent": "58.5",
+      "group": "Base Game"
+    },
+    "FireSpreading": {
+      "name": "Fire. Spreading.",
+      "description": "Set 5 enemies on fire with a single burst of the Torch.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/a1aa3df24580306591fb5f243f8dd693da2dcff4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/aad82e79edc717232c2215cf799d9ad0eea7ba6d.jpg",
+      "hidden": false,
+      "percent": "26.5",
+      "group": "Base Game"
+    },
+    "FixingThings": {
+      "name": "Fixing Things",
+      "description": "Discover the Warden's secret.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/170c561aa485d364bbbd06d9eca2b9a59275601c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/aad82e79edc717232c2215cf799d9ad0eea7ba6d.jpg",
+      "hidden": true,
+      "percent": "37.5",
+      "group": "Base Game"
+    },
+    "ForGoodAndForIll": {
+      "name": "For Good And For Ill",
+      "description": "Extract Dr. Zybert.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/b9841d0fe11871088c4e92f9c8c5602108e9fde5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/aad82e79edc717232c2215cf799d9ad0eea7ba6d.jpg",
+      "hidden": true,
+      "percent": "41.2",
+      "group": "Base Game"
+    },
+    "ForgedInFire": {
+      "name": "Forged In Fire",
+      "description": "Fully upgrade the Traveler's Temporal Shell.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/15b308e45f46a2696f3aa096acaafada269f5b46.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/aad82e79edc717232c2215cf799d9ad0eea7ba6d.jpg",
+      "hidden": false,
+      "percent": "11.3",
+      "group": "Base Game"
+    },
+    "FreeFromAllTheScars": {
+      "name": "Free From All The Scars",
+      "description": "Save both Weronikas.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/6d7e8489f12da3eb1cc86a81adebee07a53789ed.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/aad82e79edc717232c2215cf799d9ad0eea7ba6d.jpg",
+      "hidden": true,
+      "percent": "5.6",
+      "group": "Base Game"
+    },
+    "HitLikeATrain": {
+      "name": "Hit Like A Train",
+      "description": "Defeat the Terror at the station B.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/efcba75b4b31cfd40c4abb76d92ec84a674a5fca.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/aad82e79edc717232c2215cf799d9ad0eea7ba6d.jpg",
+      "hidden": true,
+      "percent": "39.8",
+      "group": "Base Game"
+    },
+    "IAmFree": {
+      "name": "I Am Free",
+      "description": "Shoot the Pathfinder.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/fdbff1cbba8aecfc6f5be2e350581b1be1dc79be.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": true,
+      "percent": "20.8",
+      "group": "Base Game"
+    },
+    "MayItServeYouFaultFree": {
+      "name": "May It Serve You Fault-Free",
+      "description": "Fully upgrade a single weapon.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/ac8e310c2fa0cee6ef86d7d404bd4247a56bb10c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "16.7",
+      "group": "Base Game"
+    },
+    "MyBrothersKeeper": {
+      "name": "My Brother's Keeper",
+      "description": "Extract one of the brothers.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/c6e6c3e9263aef3ae59d60f2e62eecb328471b3d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": true,
+      "percent": "46.8",
+      "group": "Base Game"
+    },
+    "PublicTransport": {
+      "name": "Public Transport",
+      "description": "Power up the tram to reach the Steelworks.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/09e97b69503dec4506667c6c9f2f1dd600bff633.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": true,
+      "percent": "54.6",
+      "group": "Base Game"
+    },
+    "PunksNotDead": {
+      "name": "Punks Not Dead!",
+      "description": "Finish the game with Edward's Essence.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/2a146001b81194f7e54b95cf6d5dd6c91455106b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": true,
+      "percent": "21.3",
+      "group": "Base Game"
+    },
+    "RagingBull": {
+      "name": "Raging Bull",
+      "description": "Defeat an enemy with a melee attack.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/2898e418cef36237a29da37061c8ad1a9be1a760.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "77.6",
+      "group": "Base Game"
+    },
+    "RapidOxidation": {
+      "name": "Rapid Oxidation",
+      "description": "Burn the Biomass.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/c0a6ff20aa22b285a144cc32497701f090713f42.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "81.2",
+      "group": "Base Game"
+    },
+    "ResourcesAreScarce": {
+      "name": "Resources Are Scarce",
+      "description": "Fabricate an item.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/63236aecb35c04aab2385793c3c31054788688ca.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "91.7",
+      "group": "Base Game"
+    },
+    "ShellNotCompromised": {
+      "name": "Shell Not Compromised",
+      "description": "Finish the game in the Hard Mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/4b29fbe18925882de8067846c7b2a61e7742417e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "4.6",
+      "group": "Base Game"
+    },
+    "SpacetimeOddity": {
+      "name": "Spacetime Oddity",
+      "description": "Activate a Time Oddity.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/74334b20a11e70ec20325c5311b032b0dacedf5a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "77.8",
+      "group": "Base Game"
+    },
+    "SuchIsOurCalling": {
+      "name": "Such Is Our Calling",
+      "description": "Find the Predecessor.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/9c608f31e6ba2b6ab4a98b1c7640d2616dfbe4e4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": true,
+      "percent": "77.7",
+      "group": "Base Game"
+    },
+    "SuppressedRecomposition": {
+      "name": "Suppressed Recomposition",
+      "description": "Defeat the Unmerged One.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/765ee169288bc0f19c1c100df5cfc6746f21c938.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": true,
+      "percent": "60.5",
+      "group": "Base Game"
+    },
+    "TemporalDestinationReached": {
+      "name": "Temporal Destination Reached",
+      "description": "Execute a Dive for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/6ca45fc634135a869022f75e143f575677a05ebd.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": true,
+      "percent": "60.4",
+      "group": "Base Game"
+    },
+    "TheAnnihilator": {
+      "name": "The Annihilator",
+      "description": "Defeat 5 enemies with a single Arbalest round.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/a755bf8e8628940b652dd5b3ca7576b3fc345795.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "13.6",
+      "group": "Base Game"
+    },
+    "TheAnvilOfTheCollective": {
+      "name": "The Anvil Of The Collective",
+      "description": "Defeat 4 enemies with a single Hammer shot.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/d4006d25c83a0a568c0ca7e8282442847a4d4ff8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "21.1",
+      "group": "Base Game"
+    },
+    "TheArchivist": {
+      "name": "The Archivist",
+      "description": "Find all of the Travelogs.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/a8ad20393046e823c67a9d04e7f89c7f05a1516e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "8.3",
+      "group": "Base Game"
+    },
+    "TheAscendance": {
+      "name": "The Ascendance",
+      "description": "Execute an Ascendance Sequence for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/2f176d5ae2b185757ee32f65b00da2e046564f30.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": true,
+      "percent": "57.8",
+      "group": "Base Game"
+    },
+    "TheBiggerTheyAre": {
+      "name": "The Bigger They Are",
+      "description": "Defeat the Terror in the Steelworks.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/98ac3ad950883d48cb7b97e27819512d667448c9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": true,
+      "percent": "46.9",
+      "group": "Base Game"
+    },
+    "TheBoonOfTheRelics": {
+      "name": "The Boon Of The Relics",
+      "description": "Find all the weapons.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/e00743da9c3895f4136254907187f8c21998c0d8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "22.7",
+      "group": "Base Game"
+    },
+    "TheCatfinder": {
+      "name": "The Catfinder",
+      "description": "Pet all the cats.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/e84f36cb96f06a8e6021f96dd0cc4685c7bca610.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "11.9",
+      "group": "Base Game"
+    },
+    "TheContribution": {
+      "name": "The Contribution",
+      "description": "Sell 15 valuable items.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/8cc091cb4bd44140ce1484d0516941a24e9c1994.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "41.6",
+      "group": "Base Game"
+    },
+    "TheOrthodox": {
+      "name": "The Orthodox",
+      "description": "Finish the game only with the Essences appointed by the Collective.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5cce12aafcf57c9721310cd1dea063386b2ff8d4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": true,
+      "percent": "6.8",
+      "group": "Base Game"
+    },
+    "ThePathfinder": {
+      "name": "The Pathfinder",
+      "description": "Get the Pathfinder to the tram.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/2cec1e0033bb6900672ef0afa222bdb6301e4170.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": true,
+      "percent": "37.7",
+      "group": "Base Game"
+    },
+    "ThePraetorian": {
+      "name": "The Praetorian",
+      "description": "Fully upgrade all weapons.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/2d19a80750ad22a568c7b52c57fc490341de9e06.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "5.0",
+      "group": "Base Game"
+    },
+    "ThePreserver": {
+      "name": "The Preserver",
+      "description": "Transfer the Essences from all fallen Travelers.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/3f03e409c8153125779cd85bc09f1561e946b1a7.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "9.2",
+      "group": "Base Game"
+    },
+    "TheSacrificeOfTheFlesh": {
+      "name": "The Sacrifice Of The Flesh",
+      "description": "Defeat Eliza.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/aedeadaaf48ae10fc2aece9cac94931778fe9fc4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": true,
+      "percent": "37.7",
+      "group": "Base Game"
+    },
+    "ToBringThemBack": {
+      "name": "To Bring Them Back",
+      "description": "Transfer an Essence from a fallen Traveler.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/004e931a570f922f3841c8fa5482a1dbdb65498e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "54.5",
+      "group": "Base Game"
+    },
+    "ToPaveThePath": {
+      "name": "To Pave The Path",
+      "description": "Fabricate all item types.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/8e2626dc41906443124b835e184abd7c91f2069c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "18.8",
+      "group": "Base Game"
+    },
+    "Togetherness": {
+      "name": "Togetherness",
+      "description": "Gather together the Essences of Lidia, Marcel and Krzysztof.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/2c3b2749e57276bb6c380c57bc37e64edbb236c4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": true,
+      "percent": "10.9",
+      "group": "Base Game"
+    },
+    "UnadulteratedJoy": {
+      "name": "Unadulterated Joy",
+      "description": "Find all of the comic books.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/40269877edca801b6f3860f7ecc8592b95955bf9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "7.3",
+      "group": "Base Game"
+    },
+    "WelcomeToTheVocation": {
+      "name": "Welcome To The Vocation",
+      "description": "Exit the REV-Capsule.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/8870d7b56e49ccbeee98471dbb5b6039c88077f3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": true,
+      "percent": "97.8",
+      "group": "Base Game"
+    },
+    "YouNeverGiveUp": {
+      "name": "You Never Give Up",
+      "description": "Finish the game in the NG+.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/898de00cc28e9822da9c36752cd100dfb618c2c9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "5.8",
+      "group": "Base Game"
+    },
+    "ThePyromaniac": {
+      "name": "The Pyromaniac",
+      "description": "Burn Biomass with the Pyre.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/945edc44575ca4a1c3df4dc8955cdc324aec8e5b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/5fc02f5b80fe8ce1a3a619e138d3bf3f8b64cfae.jpg",
+      "hidden": false,
+      "percent": "21.2",
+      "group": "Base Game"
+    },
+    "ANewPath": {
+      "name": "A New Path",
+      "description": "Step into the New Dawn.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/d5785fd4b1f63b19bbf278a1db02751ff1b3741e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": true,
+      "percent": "71.6",
+      "group": "Cronos: Lazarus"
+    },
+    "OneMansTrash": {
+      "name": "One Man's Trash",
+      "description": "Find and install the teleportation module.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/81f304c707b363e768c6233ff0cc5d22e9220804.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": true,
+      "percent": "61.4",
+      "group": "Cronos: Lazarus"
+    },
+    "EyesOfTheVocation": {
+      "name": "Eyes Of The Vocation",
+      "description": "Sneak past the Hunter Drones.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/b69bb9563bcd800045fa1fb7a9125c5466d34d4b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": true,
+      "percent": "58.9",
+      "group": "Cronos: Lazarus"
+    },
+    "Repurposed": {
+      "name": "Repurposed",
+      "description": "Find the Energy Converter.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/e764d76b1bca523c7ff452049d7c9668f989417f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": true,
+      "percent": "58.7",
+      "group": "Cronos: Lazarus"
+    },
+    "ShakenConviction": {
+      "name": "Shaken Conviction",
+      "description": "Defeat the Tracker.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/575db30ae3b2f9227936338a6d4d5f448dec0389.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": true,
+      "percent": "55.4",
+      "group": "Cronos: Lazarus"
+    },
+    "SecondWind": {
+      "name": "Second Wind",
+      "description": "Escape from the corrosive gas.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/99983ebad679c74f8005ecd00ea0a8c59f8c4ca8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": true,
+      "percent": "54.7",
+      "group": "Cronos: Lazarus"
+    },
+    "AgainstTheTide": {
+      "name": "Against The Tide",
+      "description": "Survive the horde.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/6d81ddc6bfc19d00362a1b0b2d446375434c69df.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": true,
+      "percent": "53.4",
+      "group": "Cronos: Lazarus"
+    },
+    "AnEndToFear": {
+      "name": "An End To Fear",
+      "description": "Kill the Terror of the Change.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/eec36787ada2d99fd17cb30aab475450c2ab8a11.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": true,
+      "percent": "50.7",
+      "group": "Cronos: Lazarus"
+    },
+    "LazarusProtocol": {
+      "name": "Lazarus Protocol",
+      "description": "Become the Warden. Defy the calling.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/4ddfe0a891ccb27e0722e283d30a88483e34ed3c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": true,
+      "percent": "50.7",
+      "group": "Cronos: Lazarus"
+    },
+    "FluffyFriends": {
+      "name": "Fluffy Friends",
+      "description": "Pet all of Pathfinder's lost cats.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/27e26cf3cb22bea57e0fd5e12b965a915862eb57.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": false,
+      "percent": "21.4",
+      "group": "Cronos: Lazarus"
+    },
+    "LacrimaeRerum": {
+      "name": "Lacrimae Rerum",
+      "description": "Find all relics of the Museum of Humanity.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/1c1c0c1b346735b815b0fb329aeb65946fa53b04.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": false,
+      "percent": "28.9",
+      "group": "Cronos: Lazarus"
+    },
+    "ACodeInsteadOfASoul": {
+      "name": "A Code Instead Of A Soul",
+      "description": "Find all of ND-0456's Travelogs.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/bbba480c2154e97e1cd8a20697f02c9d618b998b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": false,
+      "percent": "56.9",
+      "group": "Cronos: Lazarus"
+    },
+    "WeAreTimeless": {
+      "name": "We Are Timeless",
+      "description": "Find all radio recordings.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/0e34894fe601da49ae3f118cf639cf98ae5f5c4e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": false,
+      "percent": "59.4",
+      "group": "Cronos: Lazarus"
+    },
+    "UnlikelyAlliance": {
+      "name": "Unlikely Alliance",
+      "description": "Kill 10 enemies using the Tracker's support.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/d08dc394282b511cc2ee1aee040e217094cfe0fc.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": true,
+      "percent": "22.2",
+      "group": "Cronos: Lazarus"
+    },
+    "ThroughAndThrough": {
+      "name": "Through And Through",
+      "description": "Kill 40 enemies using the Gladius IZ-4318.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/36e6592ed08ee145a99822f7f5c5bcdafbe4d612.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": false,
+      "percent": "59.4",
+      "group": "Cronos: Lazarus"
+    },
+    "PointBlank": {
+      "name": "Point Blank",
+      "description": "Kill 20 enemies using the Hammer PROV-1618.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/be23f18656a7503b72bc87c6ddc5c29dc6895b2f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": false,
+      "percent": "40.4",
+      "group": "Cronos: Lazarus"
+    },
+    "LineThemUp": {
+      "name": "Line Them Up",
+      "description": "Kill at least three enemies at once using Gladius IZ-4318's piercing bullets.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/156e925846cf8f55f4e5470624dddd2db5a59626.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": false,
+      "percent": "11.7",
+      "group": "Cronos: Lazarus"
+    },
+    "GameOfAppearances": {
+      "name": "Game Of Appearances",
+      "description": "Kill 20 enemies distracted by the decoy.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/3e72263848a343456731012c955ef09cae785afa.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": false,
+      "percent": "13.3",
+      "group": "Cronos: Lazarus"
+    },
+    "AdvancedManeuvers": {
+      "name": "Advanced Maneuvers",
+      "description": "Use the teleportation while in-combat 10 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/bba8ae23cbc63da4d101a218d7633a95db55a9bf.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": true,
+      "percent": "51.1",
+      "group": "Cronos: Lazarus"
+    },
+    "IAmTheWarden": {
+      "name": "I Am The Warden",
+      "description": "Complete the Pathfinder's journey with difficulty set to Hard Mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/417d4c9a60c0dea2153e4c4f7400a2dfb178127a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": false,
+      "percent": "17.3",
+      "group": "Cronos: Lazarus"
+    },
+    "ANewAwakening": {
+      "name": "A New Awakening",
+      "description": "Complete the Pathfinder's journey with difficulty set to Normal Mode or higher.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/c6a1f908c6275244de10f34186a85944294c86c4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2101960/dbbc5a1db0ded90705d8b20ce92f1790dbcdcef7.jpg",
+      "hidden": false,
+      "percent": "44.8",
+      "group": "Cronos: Lazarus"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

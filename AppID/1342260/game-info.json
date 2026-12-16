@@ -1,0 +1,415 @@
+{
+  "appid": "1342260",
+  "name": "SAMURAI SHODOWN",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1342260/header.jpg?t=1718092533",
+  "achievements": {
+    "ACHIEVMENT_LOG_000": {
+      "name": "Samurai Shodown",
+      "description": "Earned all achievements in the game.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/af284c1fbac53a770d20c04af575596d54828a2d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "0.7",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_001": {
+      "name": "New Blood",
+      "description": "[STORY] Clear with any character.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/4864928d1ebc55fc7bd8ba3a0e1485f33e5193a7.jpg",
+      "hidden": false,
+      "percent": "22.8",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_002": {
+      "name": "Versatility",
+      "description": "[STORY] Clear with four different characters.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "5.4",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_003": {
+      "name": "Irresistible Force",
+      "description": "[STORY] Clear with 12 different characters.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/0db718e082b35ce4a2643c7f72bd741a8dbdc9f5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "2.0",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_004": {
+      "name": "Indefatigable",
+      "description": "[STORY] Clear with 16 different characters.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/959203c9a5ce997933a31ad287b65b1f9ac99ec6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "1.7",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_005": {
+      "name": "Purifying Force",
+      "description": "[STORY] Defeat the boss.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/0db718e082b35ce4a2643c7f72bd741a8dbdc9f5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "22.8",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_006": {
+      "name": "Not Even a Scratch",
+      "description": "[STORY] Clear after using a Continue.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "19.2",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_007": {
+      "name": "Is That All You've Got?",
+      "description": "[STORY] Clear without using a Continue.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/0db718e082b35ce4a2643c7f72bd741a8dbdc9f5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "10.5",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_008": {
+      "name": "World's Greatest",
+      "description": "[BATTLE] Finish Gauntlet Mode with any character.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/0db718e082b35ce4a2643c7f72bd741a8dbdc9f5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "1.5",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_009": {
+      "name": "Back from the Dead",
+      "description": "[BATTLE] Win 5 successive victories in Survival Mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/4864928d1ebc55fc7bd8ba3a0e1485f33e5193a7.jpg",
+      "hidden": false,
+      "percent": "6.9",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_010": {
+      "name": "Gale of Fury",
+      "description": "[BATTLE] Extend the timer by at least 150 seconds in Time Trial Mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "3.4",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_011": {
+      "name": "Rage Personified",
+      "description": "[DOJO] Defeat a ghost character 10 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/4864928d1ebc55fc7bd8ba3a0e1485f33e5193a7.jpg",
+      "hidden": false,
+      "percent": "5.0",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_012": {
+      "name": "Flesh Eater",
+      "description": "[DOJO] Defeat a ghost character 50 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/faf3eb7f6e2a95a1ef7446976b4542fcfa92e5fc.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "1.4",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_013": {
+      "name": "The Demon",
+      "description": "[DOJO] Defeat a ghost character 100 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/959203c9a5ce997933a31ad287b65b1f9ac99ec6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "1.1",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_014": {
+      "name": "Kagemusha",
+      "description": "[DOJO] Receive your first ghost.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "3.1",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_015": {
+      "name": "Stone-Cold Killer",
+      "description": "[DOJO] Fight a ghost match.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "10.0",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_016": {
+      "name": "At Peace with Oneself",
+      "description": "[DOJO] Defeat your own ghost.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/0db718e082b35ce4a2643c7f72bd741a8dbdc9f5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "4.2",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_017": {
+      "name": "Warrior Pilgrim",
+      "description": "[ONLINE] Fight a Ranked Match.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "7.7",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_018": {
+      "name": "Closing the Distance",
+      "description": "[ONLINE] Play one Casual Match.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "14.8",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_019": {
+      "name": "Triumphant Teamwork",
+      "description": "[ONLINE] Fight a Team Battle.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "1.4",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_020": {
+      "name": "Apt Student",
+      "description": "[TUTORIAL] Complete all lessons.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "26.1",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_021": {
+      "name": "Endless Riches",
+      "description": "[GALLERY] Unlock 15 movies.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "7.2",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_022": {
+      "name": "Seven Great Treasures",
+      "description": "[GALLERY] Unlock 25 movies.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/0db718e082b35ce4a2643c7f72bd741a8dbdc9f5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "3.0",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_023": {
+      "name": "Art Aficionado",
+      "description": "[GALLERY] Unlock 17 pieces of artwork.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/0db718e082b35ce4a2643c7f72bd741a8dbdc9f5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "1.4",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_024": {
+      "name": "Cut Clean in Two",
+      "description": "Defeat 10 opponents with heavy attacks.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "40.2",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_025": {
+      "name": "Backbreaker",
+      "description": "Defeat 10 opponents using a Special Move.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "29.5",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_026": {
+      "name": "Up in the Air",
+      "description": "Defeat an opponent for the first time using a Weapon Flipping Technique.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "28.4",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_027": {
+      "name": "Flash of Steel",
+      "description": "Defeat 10 opponents with Weapon Flipping Techniques.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "7.9",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_028": {
+      "name": "Herculean Strength",
+      "description": "Defeat an opponent for the first time using a Super Special Move.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "28.0",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_029": {
+      "name": "Simple Serenity",
+      "description": "Defeat 10 opponents with Super Special Moves.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "6.6",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_030": {
+      "name": "In a Flash",
+      "description": "Defeat an opponent for the first time using Lightning Blade.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "45.6",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_031": {
+      "name": "Perfectionist",
+      "description": "Defeat 10 opponents with Lightning Blade strikes.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "13.9",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_032": {
+      "name": "Counterpoint",
+      "description": "Successfully use a Counter for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/020887508fa6eb2bbec2e9a21ba8d0227a1ba16c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "20.1",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_033": {
+      "name": "Predator Meets Prey",
+      "description": "Counter an opponent's attack 10 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/4864928d1ebc55fc7bd8ba3a0e1485f33e5193a7.jpg",
+      "hidden": false,
+      "percent": "3.7",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_034": {
+      "name": "Moment of Crisis",
+      "description": "Successfully use Just Defense for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "64.4",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_035": {
+      "name": "Opportunistic Instincts",
+      "description": "Perform 10 Just Defenses.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "32.8",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_036": {
+      "name": "Bolt of Brilliance",
+      "description": "Knock down an opponent with a Stance Break 10 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "1.4",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_037": {
+      "name": "All or Nothing",
+      "description": "Perform a Blade Catch 10 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/0db718e082b35ce4a2643c7f72bd741a8dbdc9f5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "1.1",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_038": {
+      "name": "Furious Response",
+      "description": "Fill the Rage Gauge 50 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "24.2",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_039": {
+      "name": "Blood Boiling",
+      "description": "Use Rage Explosion 50 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/33cf7888e47606eec8ea48595ab677d1bc26c7c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "9.9",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_040": {
+      "name": "Bag of Broken Bones",
+      "description": "Defeat an opponent while unarmed for an entire battle.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/0db718e082b35ce4a2643c7f72bd741a8dbdc9f5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "1.4",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_041": {
+      "name": "Over Before It Started",
+      "description": "Defeat an opponent by only kicking for an entire battle.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/0db718e082b35ce4a2643c7f72bd741a8dbdc9f5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "1.8",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_042": {
+      "name": "Me against the World",
+      "description": "Obtain your first perfect victory.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/0db718e082b35ce4a2643c7f72bd741a8dbdc9f5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "34.2",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_043": {
+      "name": "Decisive Finish",
+      "description": "Win a round within 10 seconds of the start of battle.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/0db718e082b35ce4a2643c7f72bd741a8dbdc9f5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "44.1",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_044": {
+      "name": "Match Made in Heaven",
+      "description": "Use the same character 100 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/0db718e082b35ce4a2643c7f72bd741a8dbdc9f5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1342260/ebbd5316d7b2e17b401e32e62f71b7c43f8c18d8.jpg",
+      "hidden": false,
+      "percent": "3.4",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

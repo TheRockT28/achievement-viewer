@@ -1,0 +1,469 @@
+{
+  "appid": "2238900",
+  "name": "STAR OCEAN THE SECOND STORY R",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2238900/header.jpg?t=1782353780",
+  "achievements": {
+    "Achievement_00": {
+      "name": "Master of the Star Ocean",
+      "description": "Proof of one who has completely mastered the ocean of stars.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/e80700cb571478dff436fb13e210d0668068bad0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "3.4",
+      "group": "Base Game"
+    },
+    "Achievement_01": {
+      "name": "Visitor from Afar",
+      "description": "Proof of starting the adventure as Claude.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "74.4",
+      "group": "Base Game"
+    },
+    "Achievement_02": {
+      "name": "A Fateful Encounter",
+      "description": "Proof of starting the adventure as Rena.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "39.8",
+      "group": "Base Game"
+    },
+    "Achievement_03": {
+      "name": "The Evil Stone",
+      "description": "Proof of solving the incident in Salva Mines.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": true,
+      "percent": "84.5",
+      "group": "Base Game"
+    },
+    "Achievement_04": {
+      "name": "Kidnapped No More",
+      "description": "Proof of rescuing the town of symbologists from their plight.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": true,
+      "percent": "65.0",
+      "group": "Base Game"
+    },
+    "Achievement_05": {
+      "name": "A Growing Experience",
+      "description": "Proof of crossing blades with mighty opponents at the Armory Contest.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": true,
+      "percent": "45.1",
+      "group": "Base Game"
+    },
+    "Achievement_06": {
+      "name": "Whatever the Outcome...",
+      "description": "Proof of seeing the Armory Contest through to the end.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": true,
+      "percent": "22.5",
+      "group": "Base Game"
+    },
+    "Achievement_07": {
+      "name": "The Ore of Hope",
+      "description": "Proof of finding the precious mineral in the Hoffman Ruins.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": true,
+      "percent": "50.2",
+      "group": "Base Game"
+    },
+    "Achievement_08": {
+      "name": "Revenge!",
+      "description": "Proof of defeating the commander of the monster army.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": true,
+      "percent": "47.3",
+      "group": "Base Game"
+    },
+    "Achievement_09": {
+      "name": "An Otherworldly Paradise",
+      "description": "Proof of miraculously reaching Energy Nede despite the perilous circumstances.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/a1e8cf833940c7eebd8680332bbec8b1be081752.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": true,
+      "percent": "47.3",
+      "group": "Base Game"
+    },
+    "Achievement_10": {
+      "name": "Blue Wings Racing through the Sky",
+      "description": "Proof of soaring with the Psynard.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": true,
+      "percent": "44.7",
+      "group": "Base Game"
+    },
+    "Achievement_11": {
+      "name": "The Warmth of Long Ago",
+      "description": "Proof of learning Rena's past in a certain laboratory.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": true,
+      "percent": "37.2",
+      "group": "Base Game"
+    },
+    "Achievement_12": {
+      "name": "A Crack in the Seams",
+      "description": "Proof of defeating one of the Ten Wise Men for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": true,
+      "percent": "36.4",
+      "group": "Base Game"
+    },
+    "Achievement_13": {
+      "name": "The Final Battle Awaits!",
+      "description": "Proof of a final night spent in L'Aqua.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": true,
+      "percent": "35.8",
+      "group": "Base Game"
+    },
+    "Achievement_14": {
+      "name": "Hero of Light",
+      "description": "An honor bestowed upon those who complete the game as Claude.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/f4e38b208ab5a518d907d81b754e2efee4ad5b40.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": true,
+      "percent": "26.9",
+      "group": "Base Game"
+    },
+    "Achievement_15": {
+      "name": "Hope of Nede",
+      "description": "An honor bestowed upon those who complete the game as Rena.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/f4e38b208ab5a518d907d81b754e2efee4ad5b40.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": true,
+      "percent": "14.3",
+      "group": "Base Game"
+    },
+    "Achievement_16": {
+      "name": "Angel beneath the Earth",
+      "description": "Proof of victory over the being who awaits in the depths of the Maze of Tribulations.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/a1e8cf833940c7eebd8680332bbec8b1be081752.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": true,
+      "percent": "14.5",
+      "group": "Base Game"
+    },
+    "Achievement_17": {
+      "name": "Rapturous Angel",
+      "description": "Proof of defeating the crazed celestial being summoned by the Devil's Aria.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/a1e8cf833940c7eebd8680332bbec8b1be081752.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": true,
+      "percent": "12.2",
+      "group": "Base Game"
+    },
+    "Achievement_18": {
+      "name": "The Destroyer's Truth",
+      "description": "Ultimate proof of learning the truth and besting the ultimate destroyer.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/f4e38b208ab5a518d907d81b754e2efee4ad5b40.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": true,
+      "percent": "10.1",
+      "group": "Base Game"
+    },
+    "Achievement_19": {
+      "name": "The Sultry Symbologist",
+      "description": "Proof of recruiting Celine. \"If you want to pick a fight, you had best choose your opponents more carefully...\"",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "69.7",
+      "group": "Base Game"
+    },
+    "Achievement_20": {
+      "name": "The Cursed Swordsman",
+      "description": "Proof of recruiting Ashton. \"I said, 'You have to take responsibility for this!'\"",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "44.4",
+      "group": "Base Game"
+    },
+    "Achievement_21": {
+      "name": "The Spitfire Creator",
+      "description": "Proof of recruiting Welch. \"C'mon, we're gonna whip you into shape!\"",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "43.6",
+      "group": "Base Game"
+    },
+    "Achievement_22": {
+      "name": "The Young Inventor",
+      "description": "Proof of recruiting Precis. \"It's just kinda like, la la la!\"",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "44.2",
+      "group": "Base Game"
+    },
+    "Achievement_23": {
+      "name": "The Scholarly Pharmacist",
+      "description": "Proof of recruiting Bowman. \"Every expedition needs an experienced, knowledgeable scientist in the party, doesn't it?\"",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "20.3",
+      "group": "Base Game"
+    },
+    "Achievement_24": {
+      "name": "The Fiery and Fixated Aristocrat",
+      "description": "Proof of recruiting Opera. \"I already have somebody in my life.\"",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "25.1",
+      "group": "Base Game"
+    },
+    "Achievement_25": {
+      "name": "The Itinerant Archaeologist",
+      "description": "Proof of recruiting Ernest. \"I'm an archaeologist...and if you lived in the States, chances are you've heard of me before.\"",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "21.0",
+      "group": "Base Game"
+    },
+    "Achievement_26": {
+      "name": "The Lone Wolf Swordsman",
+      "description": "Proof of recruiting Dias. \"I'm strong because I wanted to protect myself.\"",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "19.3",
+      "group": "Base Game"
+    },
+    "Achievement_27": {
+      "name": "The Scientific Whiz Kid",
+      "description": "Proof of recruiting Leon. \"This is nothing for someone like me. I am a genius, after all.\"",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "31.0",
+      "group": "Base Game"
+    },
+    "Achievement_28": {
+      "name": "The Gentlehearted Zoologist",
+      "description": "Proof of recruiting Noel. \"Survival is a battle, and only the strong survive. Isn't that how it works?\"",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "27.4",
+      "group": "Base Game"
+    },
+    "Achievement_29": {
+      "name": "The Hot-Blooded Journalist",
+      "description": "Proof of recruiting Chisato. \"Well, duh! I've got to find out how your story ends.\"",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "25.8",
+      "group": "Base Game"
+    },
+    "Achievement_30": {
+      "name": "The Gang's All Here",
+      "description": "Proof of assembling a full party of 8 characters.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "37.6",
+      "group": "Base Game"
+    },
+    "Achievement_31": {
+      "name": "Trustworthy Forerunner",
+      "description": "Proof of doing battle with an advantage due to the Super Specialty \"Bodyguard.\"",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "38.9",
+      "group": "Base Game"
+    },
+    "Achievement_32": {
+      "name": "Now I'm Really Ticked Off!",
+      "description": "Enter Rage 10 times due to fallen party members.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "45.0",
+      "group": "Base Game"
+    },
+    "Achievement_33": {
+      "name": "Let's Do This as a Team!",
+      "description": "Proof of using assault actions 20 times with set party members.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "46.4",
+      "group": "Base Game"
+    },
+    "Achievement_34": {
+      "name": "Time to Hone Our Skills!",
+      "description": "Proof of improving a battle skill, IC, or specialty skill for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "83.7",
+      "group": "Base Game"
+    },
+    "Achievement_35": {
+      "name": "Let's Make Something!",
+      "description": "Create an item with an IC skill.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "74.0",
+      "group": "Base Game"
+    },
+    "Achievement_36": {
+      "name": "Tearful Bunnies",
+      "description": "Upset bunnies 10 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "25.6",
+      "group": "Base Game"
+    },
+    "Achievement_37": {
+      "name": "Astute Angler",
+      "description": "Proof of a first-class fisherman who has caught many kinds of fish and obtained the Masterwork Rod.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "39.0",
+      "group": "Base Game"
+    },
+    "Achievement_38": {
+      "name": "Intergalactic Thief",
+      "description": "Proof of successfully pickpocketing 20 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "17.8",
+      "group": "Base Game"
+    },
+    "Achievement_39": {
+      "name": "Super Duper",
+      "description": "Proof of learning a super specialty.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "64.0",
+      "group": "Base Game"
+    },
+    "Achievement_40": {
+      "name": "The Almighty",
+      "description": "Proof of reaching max level in all 28 IC skills, specialties, and super specialties.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "18.4",
+      "group": "Base Game"
+    },
+    "Achievement_41": {
+      "name": "Steady Progress",
+      "description": "Proof of completing 100 challenge missions.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "36.0",
+      "group": "Base Game"
+    },
+    "Achievement_42": {
+      "name": "Personal Relations",
+      "description": "Proof of deepening friendship through lots of personal interactions with party members.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "46.5",
+      "group": "Base Game"
+    },
+    "Achievement_43": {
+      "name": "Place of Interest",
+      "description": "Proof of discovering a unique spot for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "88.3",
+      "group": "Base Game"
+    },
+    "Achievement_44": {
+      "name": "Five-Star Chef",
+      "description": "Proof of an ultra elite chef who bested Yarma, the God of Food, in Cooking Master.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "7.9",
+      "group": "Base Game"
+    },
+    "Achievement_45": {
+      "name": "Outstanding Insight",
+      "description": "Proof of having 5 correct predictions at the Bunny Races.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "6.3",
+      "group": "Base Game"
+    },
+    "Achievement_46": {
+      "name": "The Wanderer's Way",
+      "description": "Proof of walking more than 8,000 steps.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "68.4",
+      "group": "Base Game"
+    },
+    "Achievement_47": {
+      "name": "Heroic Feet",
+      "description": "Proof of walking more than 40,000 steps.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/a1e8cf833940c7eebd8680332bbec8b1be081752.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "31.3",
+      "group": "Base Game"
+    },
+    "Achievement_48": {
+      "name": "Seven-Colored Voices",
+      "description": "Proof of freeing the entire Voice Collection.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "5.1",
+      "group": "Base Game"
+    },
+    "Achievement_49": {
+      "name": "Intertwined Futures",
+      "description": "Proof of seeing more than 15 endings.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": false,
+      "percent": "4.8",
+      "group": "Base Game"
+    },
+    "Achievement_50": {
+      "name": "The Wise Are No Match for the Grind",
+      "description": "An honor bestowed upon a stalwart soul who emerged triumphant in the Ten Wise Men Return.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/a1e8cf833940c7eebd8680332bbec8b1be081752.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
+      "hidden": true,
+      "percent": "8.2",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

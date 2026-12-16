@@ -1,0 +1,460 @@
+{
+  "appid": "242700",
+  "name": "Injustice: Gods Among Us Ultimate Edition",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/242700/header.jpg?t=1780595192",
+  "achievements": {
+    "ACHIEVEMENT_01": {
+      "name": "Top Rung",
+      "description": "Complete Classic Battle with all characters",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/481965bd99d631658f3b6eea1caf2b1d1b6f2f39.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_02": {
+      "name": "Rise to the Top",
+      "description": "Complete Classic Battle with any character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/f2f36cd1b4abfa8357f0a72e0c02e4723cd091e9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "16.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_03": {
+      "name": "Ultimate Battler",
+      "description": "Complete Battle Mode",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/98fb6ed80d3a9c76879294bc4872affe7e2e1883.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_04": {
+      "name": "Throwdown!",
+      "description": "Perform 8 throws and win in a multiplayer match",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/3e106ddc5bef0eaa9900b364008abfb0eb917404.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "3.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_05": {
+      "name": "Groundbreaking",
+      "description": "Use every interactable and win in a multiplayer match",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/67f00605619c67c9fe94c040fd631517e87a278b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_06": {
+      "name": "Go Sit in the Corner",
+      "description": "Win a multiplayer match with a timeout",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/b557f13d09bde3efc2a15a0f8d25f3e7de5bec78.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "18.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_07": {
+      "name": "I Conquered All",
+      "description": "Beat All S.T.A.R. Lab Missions (Excluding DLC)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/3686e39c4cc761cecb9a26b80e8ff4766b31b488.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_08": {
+      "name": "Mini-Master",
+      "description": "Win all story mode minigames",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/6a656c99c1000c80aec963b6820b75b37b1e9003.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "5.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_09": {
+      "name": "Statistical Advantage",
+      "description": "View Your Hero Card",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/1478b55ef687f06b5825affbe641c68b053af75c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "37.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_10": {
+      "name": "Sidekick",
+      "description": "Reach Level 10",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/3c0eb37f39d348468f4426bf0f5da451f45af6af.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "48.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_11": {
+      "name": "The Hero We Deserve",
+      "description": "Reach Level 100",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/4a4354840fe2304d7a21cceb7a40b25f5de15fe9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_12": {
+      "name": "Almost There",
+      "description": "Complete 50% of Story Mode",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/5faf805c23caa6b05cf2e696f1ff4c69f6d2f8e1.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "33.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_13": {
+      "name": "Justice for All",
+      "description": "Complete 100% of Story Mode",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/651deb390485a65eec82069ada4f1bf4eb13dedb.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "26.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_14": {
+      "name": "Beginner's Luck!",
+      "description": "Win a single online match",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/267c0bb42afc050c404f15c53e54ad64f1f07b8e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "12.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_15": {
+      "name": "Overthrown",
+      "description": "Dethrone the King in an online match",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/09808ee1262e0bd03e77c15d965bf7d96866d5c5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "3.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_16": {
+      "name": "I Voted!",
+      "description": "Vote Correctly in a KOTH match",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/3945d7a7afd76ebdbf398b70ffaeb89ba1e3bf47.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_17": {
+      "name": "Streak Ender",
+      "description": "Defeat a Survivor",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/d70458db48077f911ad5c58383564cc52b723298.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_18": {
+      "name": "Breaking Records",
+      "description": "Win 100 complete Online Matches",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/4d7135ebf568655b19ec7ef0b1ed996ef641dbd8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_19": {
+      "name": "Over The Top!",
+      "description": "Play 200 complete Online Matches",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/d49e5bf24db5af8b5abce5a1c87658023e614d94.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_20": {
+      "name": "Lucky Break",
+      "description": "Win 1 complete Ranked match",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/efd66a293cee0415caa55cf26e2d51ee0a04d722.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "3.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_21": {
+      "name": "Holy Knockout Batman!",
+      "description": "Win 10 complete Ranked matches",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/39b148bce2015eceb8ecdca3ca6f67e2c2973063.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_22": {
+      "name": "Buddy System",
+      "description": "Enter Online Practice with someone on your friends list",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/29fd2efa8e2484db39587c23aaa9d8cd4a069118.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "3.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_23": {
+      "name": "Practice Makes Perfect",
+      "description": "Enter Practice Mode",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/63a32901b817c8015f053d049a0c679d581a8cf9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "28.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_24": {
+      "name": "Learning is Fun",
+      "description": "Complete Tutorial",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/2cc4c59b7ebaa9df117367fd8c8857299c34c85e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "19.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_25": {
+      "name": "It Has Begun",
+      "description": "Complete 1 S.T.A.R. Lab Mission",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a4056983fd6897ad57b3e7cec45c5353050ddf81.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "15.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_26": {
+      "name": "Overachiever",
+      "description": "Get 3 stars on 1 S.T.A.R. Lab Mission",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/3928aaf27f24311a4bb6175550eca6deadd2f447.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "13.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_27": {
+      "name": "All Star",
+      "description": "Get 100 Stars in S.T.A.R. Lab Mode",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a0de48cfd37e9ed123ff7922a5a5c46076294ca0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_28": {
+      "name": "World's Finest",
+      "description": "Complete All S.T.A.R. Lab Missions with 3 Stars",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/09d33ada2ecf4dc2956821a53bd0928fbb2191dd.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_29": {
+      "name": "Heavy Hitter",
+      "description": "Perform a 10 hit combo with every character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/24ccf74f2c6e673efbc69f2f6bea6224c28ee7de.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_30": {
+      "name": "Unstoppable Force",
+      "description": "Win a Clash sequence with any character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/be210c42b4e010c1f7db524019a7ea2a8d4644f4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "55.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_31": {
+      "name": "Wrecking Ball",
+      "description": "Knock an opponent through a transition",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/201599f023a904f4e25ea54720c0fbf84904d166.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "47.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_32": {
+      "name": "Around The World",
+      "description": "Knock opponent through all transitions across all levels",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/df3f88847d12e6b227bbfac305dbeca5a542d3e9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_33": {
+      "name": "FINISHED",
+      "description": "Win a match with the super move of any character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/f94e08619f8a5f0ec64c3456475f4dfaec1bc160.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "53.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_34": {
+      "name": "Superhuman!",
+      "description": "Perform every character's supermove",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/e7ab008b10bef5375a36837e06a1985b6678c8ea.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "3.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_35": {
+      "name": "Metahuman",
+      "description": "Perform every special move of every character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/6ba090736b01c92a92a59ab2ffe15d41218ad1e8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_36": {
+      "name": "Feel the Burn!",
+      "description": "Perform every Meter Burn special move of every character",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/175775091f19623be110a1bcfef7eb1221ee2149.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_37": {
+      "name": "True Marksman",
+      "description": "Win a match with Green Arrow using only arrows",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/7315a47bdc822f48af1fa8f8d9bbd332887e8cdb.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_38": {
+      "name": "The Caped Crusader",
+      "description": "Win with Batman using every special move and his Supermove",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/e7ebbc3d18d58af45369fb8359a9e823f91e931c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "4.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_39": {
+      "name": "Around and Around We Go",
+      "description": "Perform every level interaction once",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/1521c6db633a5ca447f7c669edf1f5508c35afcd.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_40": {
+      "name": "Arkham City Lockdown",
+      "description": "Defeat every Villain With Batman",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/9febaef7584d7ab41a47cdee872da4dd47fe0ec2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_41": {
+      "name": "Only a Real Master",
+      "description": "Make a comeback when at low health (10% or less)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a7a9987fba7f10e9fb8e853ae6fb6f56f7a322bb.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "3.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_42": {
+      "name": "Perfect Aim",
+      "description": "Win a match as Deathstroke without missing a shot (minimum 12 shots)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/b90ea35daa9750c5d5b9ae6ab4bd61d660afba6c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_43": {
+      "name": "Tourist",
+      "description": "Send an opponent through all three Metropolis transitions in one fight",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/271973ee19a31a8d86f0f6b39d760b49f01ac80e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "4.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_44": {
+      "name": "Cosplay",
+      "description": "Unlock a costume in the Archives",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a7bfa030fe9b713911dec9dbe8e628f92b4ab631.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "11.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_45": {
+      "name": "Gonna Need More Closet Space",
+      "description": "Unlock All costumes in the Archives",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/50e6e706f90150c1010720448daceeadcf827112.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "11.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_46": {
+      "name": "Hoarder",
+      "description": "Unlock everything in the Archives",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/c8c1dd601a016fb3f6259f93e7dab627e6919e56.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "2.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_47": {
+      "name": "I Can Back it Up",
+      "description": "Equip a new Background Image",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/7244076e1437221fb30df2276d95dd6e74d967c2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "19.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_48": {
+      "name": "Iconic Representation",
+      "description": "Equip a new Icon",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/184063bd3dae10f72784c76a6a795182ce07b9af.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "19.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_49": {
+      "name": "Looking Good!",
+      "description": "Equip a new Character Portrait",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/c6f4c7db4ada31982fb80b3cfda093de69decb3d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "23.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_50": {
+      "name": "Bull in a China Shop",
+      "description": "Cause maximum damage in all Arenas (does not include Practice mode)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/44af1e833d6bdbf0dc103dc19655eeff4e6a4922.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/242700/a9197365fd62f685f0ce17cf74e444b9499c89a8.jpg",
+      "hidden": false,
+      "percent": "11.0",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

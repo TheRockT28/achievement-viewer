@@ -1,0 +1,487 @@
+{
+  "appid": "2627260",
+  "name": "NINJA GAIDEN 4",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2627260/header.jpg?t=1772643576",
+  "achievements": {
+    "1": {
+      "name": "True Ninja",
+      "description": "Acquire all achievements",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/c726eea4b0b7c192c09be2ebaf2163ed268cdb83.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/caedb1b6c0e4afba506b2e5c1466b41a539a407e.jpg",
+      "hidden": false,
+      "percent": "2.7",
+      "group": "Base Game"
+    },
+    "2": {
+      "name": "The Art of Obliteration",
+      "description": "Perform an Obliteration",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/063054bd949bf20b045d0f7386052488eb03c789.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/96af4b29bb8cf1e7ea9b82c82acb86a0630a617d.jpg",
+      "hidden": false,
+      "percent": "96.0",
+      "group": "Base Game"
+    },
+    "3": {
+      "name": "Bloodraven Form",
+      "description": "Enter Bloodraven Form",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/573cf52d93c83182b3775392d61b02a39d27b03c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/6122b465277856d4828a896156018bfa29e9aed5.jpg",
+      "hidden": false,
+      "percent": "95.1",
+      "group": "Base Game"
+    },
+    "4": {
+      "name": "The Art of the Bloodbath Kill",
+      "description": "Perform a Bloodbath Kill",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/fc796b72c30daaa99e4bd139dcd01a96b0ebaa08.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/5fcb01a866e8a8430b0381a01481e0e58d6e1c61.jpg",
+      "hidden": false,
+      "percent": "74.6",
+      "group": "Base Game"
+    },
+    "5": {
+      "name": "The Art of the Bloodbath Slaughter",
+      "description": "Perform a Bloodbath Slaughter",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/eaa9c33678a54ca02b0f989e3f521fe18e168d09.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/4fc73c12e2deadbd78934866d2d72ab130fd4d11.jpg",
+      "hidden": false,
+      "percent": "61.5",
+      "group": "Base Game"
+    },
+    "6": {
+      "name": "Raven Gear: Caddis Wire",
+      "description": "Use the Caddis Wire",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/b3e4865e8bff4bf2aa34284959c053c35d470c53.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/5244d8facdadfde87059977d942b4b19796eb4a5.jpg",
+      "hidden": true,
+      "percent": "80.0",
+      "group": "Base Game"
+    },
+    "7": {
+      "name": "Raven Gear: Dragonfly Glider",
+      "description": "Use the Dragonfly Glider",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/d2b99d5d0eba206979edf295b37aff4871a7d492.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/6c6e1569ef1ee166ff558df2194d9dfd67a9bef8.jpg",
+      "hidden": true,
+      "percent": "58.1",
+      "group": "Base Game"
+    },
+    "8": {
+      "name": "Raven Gear: Pond Strider",
+      "description": "Use the Pond Strider",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/8066849e7a6455ba7c58d6158dde0fa9b9aa97a7.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/d6585ca3f2d23da2bb9a456c4446634cb80ac59d.jpg",
+      "hidden": true,
+      "percent": "46.3",
+      "group": "Base Game"
+    },
+    "9": {
+      "name": "Oh, Foxy Lady",
+      "description": "Defeat the Kitsune Courtesan and break the first seal",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/ff9c939f68a3b7d29d59bbb84d7e007030478a6e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/aafaac1aaf09f927f741dfad61e2165d0c9052cd.jpg",
+      "hidden": true,
+      "percent": "60.0",
+      "group": "Base Game"
+    },
+    "10": {
+      "name": "It's a Dog! It's a Plane! It's...",
+      "description": "Defeat Kurobo and break the second seal",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/b547acc9bf5dc9f32415534efde20b8ab1383225.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/19e23deebf3e10d4b30a512fa643209a7879bc4a.jpg",
+      "hidden": true,
+      "percent": "46.7",
+      "group": "Base Game"
+    },
+    "11": {
+      "name": "Smile, You Son of a...",
+      "description": "Defeat Cetus and break the third seal",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/fd360091172ff9cf3933294656e421f83a168826.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/22ae714f420f85672c7d7ca96c5ae46819739521.jpg",
+      "hidden": true,
+      "percent": "41.5",
+      "group": "Base Game"
+    },
+    "12": {
+      "name": "Priestess of the Dark Dragon",
+      "description": "Revive the Dark Dragon in exchange for Seori's life",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/40087ca6fe5b2f59c17520debf48d6491efeab3c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/3459b200cb5a498e01b748818174623f610b58ec.jpg",
+      "hidden": true,
+      "percent": "39.5",
+      "group": "Base Game"
+    },
+    "13": {
+      "name": "Return of the Super Ninja",
+      "description": "Start Ryu Hayabusa's story",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/2f0825a6da1344b54f7ad5140c7bf081cc1b06ba.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/47ebb347f7a1a25af280345cc6c348f69e316b87.jpg",
+      "hidden": true,
+      "percent": "39.4",
+      "group": "Base Game"
+    },
+    "14": {
+      "name": "The Priestess's Wish",
+      "description": "Head to the final battle carrying the wishes of Seori (and Kureha)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/d7c02936908d7684889e799b0f253aeb99c976f2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/2e628304488dad1e1233b23a5236148fe9a408b6.jpg",
+      "hidden": true,
+      "percent": "36.9",
+      "group": "Base Game"
+    },
+    "15": {
+      "name": "Bloodsoaked Fate",
+      "description": "Hold your own against Ryu Hayabusa",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/1da4571be57630ac811c23e3212497343db5f64d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/04a738b55d9d0008be43a1d42afc9eb97a7e86bf.jpg",
+      "hidden": true,
+      "percent": "36.3",
+      "group": "Base Game"
+    },
+    "16": {
+      "name": "A New Master Ninja",
+      "description": "Purify the Dark Dragon and save the world",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/efef72430eca37cb0e592b3e2d3466c402c5dc2f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/51253795607b097ad1b13554239478802600e046.jpg",
+      "hidden": true,
+      "percent": "36.0",
+      "group": "Base Game"
+    },
+    "20": {
+      "name": "Way of the Master Ninja",
+      "description": "Complete the game on MASTER NINJA difficulty",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/9091cab87517af3c814536c52bc5caa9ce837bb9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/4312e276e51e311efb4fd942bf07e3af37b8ea44.jpg",
+      "hidden": false,
+      "percent": "4.4",
+      "group": "Base Game"
+    },
+    "21": {
+      "name": "Ninja Fortitude",
+      "description": "Reach maximum health with Yakumo and Ryu",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/3f2b1ece975d351e6b57bc61b880dd91387ceced.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/14ece0f0224c954d6a1a4b8261ff9454f001c335.jpg",
+      "hidden": true,
+      "percent": "4.7",
+      "group": "Base Game"
+    },
+    "22": {
+      "name": "Master of the Blade",
+      "description": "Use Takeminakata to attack 5 or more enemies at once",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/89468d5770bdeb9c7f12ade928850b5f55e28207.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/6a1c34f907b9696bbceec1d93a348fec1c8774b5.jpg",
+      "hidden": false,
+      "percent": "53.1",
+      "group": "Base Game"
+    },
+    "23": {
+      "name": "Master of the Drill",
+      "description": "Use Yatousen to inflict massive damage in a short time",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/d094744d7eb3661bf5e6ee74e72a7b01f60d1a80.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/55529ba6b4689044745cdb7ca699935b4cec55ec.jpg",
+      "hidden": false,
+      "percent": "19.9",
+      "group": "Base Game"
+    },
+    "24": {
+      "name": "Master of the Hammer",
+      "description": "Use Magatsuhi to Bloodbath Kill 5 or more enemies in a short time",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/aa59fb09e4b385e1447d967baf94b4991e0d9069.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/0142a88df9beea14efe942ece7147d5d33c9fc60.jpg",
+      "hidden": false,
+      "percent": "16.0",
+      "group": "Base Game"
+    },
+    "25": {
+      "name": "Master of the Toolbox",
+      "description": "Use Kage-Hiruko to defeat an enemy launched in the air",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/c0d4f298562d0e7dbae26308ed528a2450316dc1.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/3c498c8cbdaf1086810326dc1e289d3495ee1eb9.jpg",
+      "hidden": false,
+      "percent": "31.6",
+      "group": "Base Game"
+    },
+    "26": {
+      "name": "Wielder of Darkness",
+      "description": "Recover the lost Dark Dragon Blade",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/9a234c2f509c922c836da071343d75dbcffcda66.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/7561e80fdc937bec04ed3ebfbd2fd00efa0fa7f4.jpg",
+      "hidden": true,
+      "percent": "10.9",
+      "group": "Base Game"
+    },
+    "27": {
+      "name": "Consumed by Corruption",
+      "description": "Defeat Oniwaka in his final encounter--he wouldn't have lasted long in this world anyway",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/9a19032b7ca2f4e0d058b2aa2e45ff66104d21a3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/7e49ee5078374c86d7ba643265e8d524bc3a29c9.jpg",
+      "hidden": true,
+      "percent": "6.1",
+      "group": "Base Game"
+    },
+    "28": {
+      "name": "Ninja Business",
+      "description": "Complete 20 Missions",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/33d45a3df445b2420d237d20e9576cb3a0d9500d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/999b71441e3d1ac1c2ac4833e3e3cb6f49bd0337.jpg",
+      "hidden": false,
+      "percent": "30.2",
+      "group": "Base Game"
+    },
+    "29": {
+      "name": "NinjaCoin Miner",
+      "description": "Obtain 100,000 NinjaCoin",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/32811ead18a7a0d86a55ae29cd02a042fe2868e2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/4cd8380ab30d39972589ea7c6c354dcda6acb6c5.jpg",
+      "hidden": false,
+      "percent": "58.6",
+      "group": "Base Game"
+    },
+    "30": {
+      "name": "Need, not Greed",
+      "description": "Obtain 30 items",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/6a1608a27fef9541e0b608100851f92323924a74.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/d8e5cd08b65865e5790839077ddd65da0bf56124.jpg",
+      "hidden": false,
+      "percent": "64.9",
+      "group": "Base Game"
+    },
+    "31": {
+      "name": "Way of the Dragon",
+      "description": "Defeat 3 enemies in a row with an Ultimate Technique",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/5ad4cf4db1ce0c088f5d02cb39d4c1bfd45cd25a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/534e32f00293fd401901083eaf3c2dcc3cd0e9d6.jpg",
+      "hidden": false,
+      "percent": "55.0",
+      "group": "Base Game"
+    },
+    "32": {
+      "name": "Combo Master",
+      "description": "Achieve a 2000-point combo",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/76e1dde2f616717c9a61dcadcaf6b6789d59eb93.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/02a2739ab1bcf99a423ab39cd57d2d05683cf6d8.jpg",
+      "hidden": false,
+      "percent": "40.7",
+      "group": "Base Game"
+    },
+    "33": {
+      "name": "The Grind Never Stops",
+      "description": "Clear Chapter 02 without falling once (Auto Movement must be turned OFF)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/1eb5c01dee926fd0a6f583f49900262b89b0de7c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/53118c27cded0bec42c4d698c9fd7db6bff9f442.jpg",
+      "hidden": false,
+      "percent": "7.5",
+      "group": "Base Game"
+    },
+    "34": {
+      "name": "Free as a Bird",
+      "description": "Clear Chapter 06 without hitting any obstacles (Auto Movement must be turned OFF)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/80aa2543321b83313a4b65e84e5a99b63b360d23.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/f353b355d96d6e0d817f99d9d9eecf93628798e0.jpg",
+      "hidden": false,
+      "percent": "21.8",
+      "group": "Base Game"
+    },
+    "35": {
+      "name": "Surf Ninja",
+      "description": "Clear Chapter 10 without hitting any obstacles (Auto Movement must be turned OFF)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/0b540526e998cbc1cfeb0a8918d6a65f8f4945f6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/d5901e28cfe5adbf2f8cb67a094afa9dfb578397.jpg",
+      "hidden": false,
+      "percent": "3.5",
+      "group": "Base Game"
+    },
+    "36": {
+      "name": "Laser's Edge",
+      "description": "Clear Chapter 12 without being hit by a laser (Auto Movement must be turned OFF)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/49e5f2b2408311b36c24eb8460f78c6db2f1891d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/c3804baea6e7a668c34d334515446697868d9f4a.jpg",
+      "hidden": false,
+      "percent": "4.5",
+      "group": "Base Game"
+    },
+    "37": {
+      "name": "Master of Takeminakata",
+      "description": "Learn all Takeminakata Weapon Skills",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/f2a080038db1528e8a7a59bfbb44b67f26490be0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/c3e98af8d4195d7b333467bdfadf8f98fbe7c80f.jpg",
+      "hidden": false,
+      "percent": "35.7",
+      "group": "Base Game"
+    },
+    "38": {
+      "name": "Master of Yatousen",
+      "description": "Learn all Yatousen Weapon Skills",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/deba1afdeeee5dd7518a2849e04245e30084f924.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/ebdf170bc99cddbb5e062dfe22cdf264a992c131.jpg",
+      "hidden": false,
+      "percent": "18.9",
+      "group": "Base Game"
+    },
+    "39": {
+      "name": "Master of Magatsuhi",
+      "description": "Learn all Magatsuhi Weapon Skills",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/6e78d9274476e0d4633b112b792902d55a1dd212.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/d5933eebafa197ff8abe97694d8b683abd2f46ae.jpg",
+      "hidden": false,
+      "percent": "15.5",
+      "group": "Base Game"
+    },
+    "40": {
+      "name": "Master of Kage-Hiruko",
+      "description": "Learn all Kage-Hiruko Weapon Skills",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/83a0beeac8e3c9bcf1493eb12f74762e849561bb.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/a1b4e23cb5c6e99ad58fafaa9f8212cf8774d0ac.jpg",
+      "hidden": false,
+      "percent": "13.8",
+      "group": "Base Game"
+    },
+    "41": {
+      "name": "Master of the Dark Dragon Blade",
+      "description": "Learn all Dark Dragon Blade Weapon Skills",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/a308171a61164631a31532c817fdf884d46806c2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/3a1ff525b72e4d947632b37cf66f6e528d11646b.jpg",
+      "hidden": true,
+      "percent": "8.5",
+      "group": "Base Game"
+    },
+    "42": {
+      "name": "Master of Combat",
+      "description": "Learn all Combat Skills",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/164bcfc4420da87953270f5f3def091eda32d3a0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/97a162e65193d828956b4fd585637f2f46b442d1.jpg",
+      "hidden": false,
+      "percent": "7.8",
+      "group": "Base Game"
+    },
+    "43": {
+      "name": "The One Who Obliterates",
+      "description": "Obliterate every enemy",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/5716eeb336a0e879285482d96862d63dbcbfe413.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/8ccd91e992f5491cd52fc43cba9bd7dad5e5f50d.jpg",
+      "hidden": false,
+      "percent": "7.1",
+      "group": "Base Game"
+    },
+    "44": {
+      "name": "Critter Collector",
+      "description": "Collect every Gourdy",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/443fa6d3b22f82602259005ee7fe072ebf6d524e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/e87d43c0e5a28ee2ea2557293a986027c4ad2715.jpg",
+      "hidden": false,
+      "percent": "5.9",
+      "group": "Base Game"
+    },
+    "45": {
+      "name": "Work Horse",
+      "description": "Complete all Missions",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/c2e844e331d9be5a806c9031d0067d15a2df6cdf.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/4ccb39a46ab0404e0bbb6070cee59718d41c963e.jpg",
+      "hidden": false,
+      "percent": "3.6",
+      "group": "Base Game"
+    },
+    "46": {
+      "name": "Annihilator",
+      "description": "Complete all Purgatory trials",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/77cf0898100e09addf9924fdd1060f22a1f38199.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/91b16110e8f27ae2557957c1e1804123b005ba1e.jpg",
+      "hidden": false,
+      "percent": "5.8",
+      "group": "Base Game"
+    },
+    "48": {
+      "name": "Shadow Incarnate",
+      "description": "Complete any chapter without dying (excluding Chapters 00 and 14)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/3ae2f94011a64430ef5218b7692625b33663b8c6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/2604c23c9eb217ff586043b0b85270a644a90f05.jpg",
+      "hidden": false,
+      "percent": "46.3",
+      "group": "Base Game"
+    },
+    "49": {
+      "name": "Challenger of Challenges",
+      "description": "Complete all Challenges",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/f737f82d7c24b2c6a97270a7304ff3bc05bd9262.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/5bfde407262d4503eae201f44bc1b1df09addff1.jpg",
+      "hidden": true,
+      "percent": "3.6",
+      "group": "Base Game"
+    },
+    "50": {
+      "name": "The Pursuit of Duty",
+      "description": "Defeat the mysterious fiend in Tokyo",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/7a332178563e43f1c5a08a518b0e7f3666baabfd.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/b873e131b11f9f2d858947d4dadf2c2d60f2b96f.jpg",
+      "hidden": true,
+      "percent": "10.8",
+      "group": "Base Game"
+    },
+    "51": {
+      "name": "A Life Dedicated to Duty",
+      "description": "Defeat the new threat from the shadows",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/e2f6da847f62474173a8a5fd3d62a14a50a496e9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/6b0fd9263bc06c504df2cb148d7044184a90acba.jpg",
+      "hidden": true,
+      "percent": "10.2",
+      "group": "Base Game"
+    },
+    "52": {
+      "name": "The Two Masters",
+      "description": "Bring peace to Tokyo once more",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/ca5a98654f861052a6c3f2d15e06f8bd76de75e6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/e4145cd5797e43b94444c0663345ffa12a5f5fa4.jpg",
+      "hidden": true,
+      "percent": "9.5",
+      "group": "Base Game"
+    },
+    "53": {
+      "name": "Way of the New Master Ninja",
+      "description": "Complete ",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/1fdb42347c75a5bf6944beff486b93519f5fdc7f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/f12a4d6af9cbb1f7bd463d4729a3d76f7c98d99e.jpg",
+      "hidden": true,
+      "percent": "2.8",
+      "group": "Base Game"
+    },
+    "54": {
+      "name": "Scornful Mother of the Damned",
+      "description": "Complete the Seere Boss Trial",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/d2f9307e81242c190e4ef04c30a7543db01995a0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/98e1a00388ea543a75a54198ba8c9b783213e835.jpg",
+      "hidden": true,
+      "percent": "3.2",
+      "group": "Base Game"
+    },
+    "55": {
+      "name": "More Machine than Fiend",
+      "description": "Complete the Mecha Soldier Boss Trial",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/acca0f23795c89e938f13739cb2496303b6ab1d5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/7ccb74687b17ca8e46e99b7296df5204e36069fe.jpg",
+      "hidden": true,
+      "percent": "3.3",
+      "group": "Base Game"
+    },
+    "56": {
+      "name": "Ultimate Challenge",
+      "description": "Complete any EX Trial",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/99872d4d67d19340f6aca88e141f146d20793ea6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/b0e0d260a215fa33787dbec95511991d4e9e7eb7.jpg",
+      "hidden": true,
+      "percent": "2.4",
+      "group": "Base Game"
+    },
+    "57": {
+      "name": "Conqueror of the Abyss",
+      "description": "Complete Abyssal Road",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/eb33de0ba1023ef7957cbbd95ca0e64126f9e11b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/b627857319e58c6e9ee376bd57ef2dd84d2916c1.jpg",
+      "hidden": true,
+      "percent": "1.9",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

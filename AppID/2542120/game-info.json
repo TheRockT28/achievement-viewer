@@ -1,0 +1,334 @@
+{
+  "appid": "2542120",
+  "name": "NINJA GAIDEN: Ragebound",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2542120/ceedbee72ac420cfff95dca68f73d6387bb2e433/header.jpg?t=1790235883",
+  "achievements": {
+    "AC00": {
+      "name": "Be Always Brave",
+      "description": "Unlock all the Achievements.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/a1b8ec3e5091c2fb638ae395205df34204788714.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/364b3e5b39c980c9a738d4aa22f91b7a161ae544.jpg",
+      "hidden": false,
+      "percent": "3.0",
+      "group": "Base Game"
+    },
+    "AC01": {
+      "name": "Legacy",
+      "description": "Finish the Prologue.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/f54f85280960668ec18451e596fc2ac08c3391ad.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/7bfcb65fe839ebd37c9b2d624c8b6e8be384e3a2.jpg",
+      "hidden": false,
+      "percent": "94.4",
+      "group": "Base Game"
+    },
+    "AC02": {
+      "name": "Path of the Ninja",
+      "description": "Finish Act 1.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/c4d8ab4d1083ff643b2acef9a367ff1d317a9cb5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/d6d13eb46a2946775e744a497575b91a70b7dad3.jpg",
+      "hidden": false,
+      "percent": "67.0",
+      "group": "Base Game"
+    },
+    "AC03": {
+      "name": "Path of the Spider",
+      "description": "Finish Act 2.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/81f2285fe5b4022c9eac8da4f12724bf3ccea420.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/938278930af93226042687a1e7e1fdbecfc01682.jpg",
+      "hidden": false,
+      "percent": "59.0",
+      "group": "Base Game"
+    },
+    "AC04": {
+      "name": "Bladewalker",
+      "description": "Finish Act 3.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/8a27d18a14ea5da3fc100bf9dd53eaeeeca7a5be.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/27f88e1992c8eeb0951a9d8e53111312716c8bc2.jpg",
+      "hidden": false,
+      "percent": "37.7",
+      "group": "Base Game"
+    },
+    "AC05": {
+      "name": "Venom",
+      "description": "Unlock Ending A.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/1be8bbf0d905fce5e21c67fec31773ecfbaa1904.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/f58a6734bd929a9ef58b44ca4f84c39ee44b46fb.jpg",
+      "hidden": false,
+      "percent": "19.7",
+      "group": "Base Game"
+    },
+    "AC06": {
+      "name": "Inner Peace",
+      "description": "Unlock Ending B.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/437f52ce5eda1956a1185d694a75d4d2e874ad9d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/34d17cfb74ec2c13fd7529503753b162ac70835b.jpg",
+      "hidden": false,
+      "percent": "19.8",
+      "group": "Base Game"
+    },
+    "AC07": {
+      "name": "Endless Struggle",
+      "description": "Finish the secret final level.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/b78435353ca28bea90f5fc3a682512cbce626554.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/0bd55e28f6d4dc7f4d221c6bb2d0c90fad37b0a2.jpg",
+      "hidden": true,
+      "percent": "4.7",
+      "group": "Base Game"
+    },
+    "AC08": {
+      "name": "Window Shopper",
+      "description": "Visit Muramasa's Shop.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/3ded8c7c19a3e2a7e849c27ebafc24b043355bb4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/2dc174468fd191c391b51956f4563b9a4d54e04f.jpg",
+      "hidden": false,
+      "percent": "72.9",
+      "group": "Base Game"
+    },
+    "AC09": {
+      "name": "Demon Altar",
+      "description": "Interact with a Demon Altar for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/d1329354ec1a92c381bf299754ed1004623b9ab2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/c5f6dbf5413ff22d424a77ae53635db3972af724.jpg",
+      "hidden": false,
+      "percent": "57.4",
+      "group": "Base Game"
+    },
+    "AC10": {
+      "name": "Ultimate Ninja",
+      "description": "Get your first S rank.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/e263a278fdfbec311f75b6e6ae04227c2c0f1a98.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/447badf3eecf27b84a093a83cfe2f3d9974e3efc.jpg",
+      "hidden": false,
+      "percent": "21.2",
+      "group": "Base Game"
+    },
+    "AC11": {
+      "name": "Legendary Ninja",
+      "description": "Get your first S++ rank.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/58a67dc1f8b29d284ef94cdcb783c40bff883287.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/fdb9269c12537c9e4aa1e711c5f8edce5016d4a5.jpg",
+      "hidden": true,
+      "percent": "5.8",
+      "group": "Base Game"
+    },
+    "AC12": {
+      "name": "Undercover Ninja",
+      "description": "Unlock a Secret Ops level.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/eeba889be3b8e2d9c4e66f58ef297c28153a4cb7.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/61cabff31a092b5bb9e2ddf0932085b267c9e258.jpg",
+      "hidden": false,
+      "percent": "59.7",
+      "group": "Base Game"
+    },
+    "AC13": {
+      "name": "Shadow Warriors",
+      "description": "Unlock and finish all Secret Ops levels.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/bff80dfcd74cdb919aa9ec69aaac332234259255.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/ac91db1db6e291ba8a0bb9339a1fb1c65ad7747a.jpg",
+      "hidden": false,
+      "percent": "6.5",
+      "group": "Base Game"
+    },
+    "AC14": {
+      "name": "Gold Hunter",
+      "description": "Find a Golden Scarab.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/daab3927fafe0a76f6e5ee5283c0b4aea041d916.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/a08986ed65d11aa67bc873ccda746be0cf259673.jpg",
+      "hidden": false,
+      "percent": "86.1",
+      "group": "Base Game"
+    },
+    "AC15": {
+      "name": "Meliora",
+      "description": "Find a Triple Scarab.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/ba06e462025ae43e15eedeaa357fd3fd97c7aab5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/7c8b3d9187df5343d51646105542036c1e8c4b7a.jpg",
+      "hidden": false,
+      "percent": "71.6",
+      "group": "Base Game"
+    },
+    "AC16": {
+      "name": "Legendary Hunter",
+      "description": "Find all Scarabs.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/baf437f3529f5a6849bd497b94de7ca2bfa6b1e3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/8e75b1293b85ca72ecdd69bdb0df8fb1a4fa00ba.jpg",
+      "hidden": false,
+      "percent": "5.2",
+      "group": "Base Game"
+    },
+    "AC17": {
+      "name": "A Test of Valor",
+      "description": "Find a Crystal Skull.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/cb442a4db97a2b6876f2ecc802169d6deac2a008.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/57b8eea9caaedc87608564364ab5f584b410b979.jpg",
+      "hidden": false,
+      "percent": "98.0",
+      "group": "Base Game"
+    },
+    "AC18": {
+      "name": "The Fate of the Giant",
+      "description": "Find all Crystal Skulls.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/32314d088afaae54d18cb6827b68dd1380a4dca4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/3215c336d67be311587efb912c1035f0c2165c60.jpg",
+      "hidden": false,
+      "percent": "5.0",
+      "group": "Base Game"
+    },
+    "AC19": {
+      "name": "Better Equipped",
+      "description": "Purchase any Talisman.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/9bd9ebc9dffa219820b48304d85b58f1eb814480.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/4fdebb7844825bf3afb04ce6594b4919b5a0576e.jpg",
+      "hidden": false,
+      "percent": "72.0",
+      "group": "Base Game"
+    },
+    "AC20": {
+      "name": "Talisman Collector",
+      "description": "Purchase all Talismans.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/2fdd9cc59a91c7c3389e3ab3df39490e69a80f32.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/a488083147e68e334e8ebe921039f485cbbb8f26.jpg",
+      "hidden": false,
+      "percent": "6.1",
+      "group": "Base Game"
+    },
+    "AC21": {
+      "name": "A Spider's Weapon",
+      "description": "Purchase any Secret Arts item.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/ad82778bcb9c0729b643535a412991a5eaa42433.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/06a39f759d1993d4f48c494b932649613c238198.jpg",
+      "hidden": false,
+      "percent": "47.1",
+      "group": "Base Game"
+    },
+    "AC22": {
+      "name": "Secret Arts Collector",
+      "description": "Purchase all Secret Arts items.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/afa7393915f92081afa7a642b518001c48efa62a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/3812e12fe0e47d0fd8528df7377103e1ccf34066.jpg",
+      "hidden": false,
+      "percent": "4.8",
+      "group": "Base Game"
+    },
+    "AC23": {
+      "name": "Weapon Hoarder",
+      "description": "Purchase all items from Muramasa's Shop.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/e65c6bfbd5224cee91659e429751f2fdc278414e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/428fcdf00141c0de8d0e00a3a01620192974612d.jpg",
+      "hidden": false,
+      "percent": "4.7",
+      "group": "Base Game"
+    },
+    "AC24": {
+      "name": "Demon Vanquisher",
+      "description": "Slay 3,000 enemies.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/fdaafdfe763c8b1d7f69971bf16ae5ccc701d0f0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/ac6e6815b80621235a78dbf4388a69d0edb3456e.jpg",
+      "hidden": false,
+      "percent": "14.3",
+      "group": "Base Game"
+    },
+    "AC25": {
+      "name": "The Way of the Hayabusa Clan",
+      "description": "Slay 500 enemies with Hypercharged Attacks.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/e200e38d5f5a72e832491761170cea15dfaaf418.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/b0f09a9fc57ad1b067def110c1d8a73e1231653f.jpg",
+      "hidden": false,
+      "percent": "11.1",
+      "group": "Base Game"
+    },
+    "AC26": {
+      "name": "High Efficiency",
+      "description": "Slay 7 enemies at once using a single attack.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/d26f5c26cfaf2f604609bbf631b1c06e22b5637e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/29955b96c54f05ef3d399044d3add5c8867289b9.jpg",
+      "hidden": false,
+      "percent": "4.2",
+      "group": "Base Game"
+    },
+    "AC27": {
+      "name": "Ninja Revenge!",
+      "description": "Slay any enemy that previously killed you.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/56d69bb0b66929f55b8a4e839df9c4a557aa2df0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/226bffac678ae426f5f29eb73da600a5f67b9b81.jpg",
+      "hidden": false,
+      "percent": "84.7",
+      "group": "Base Game"
+    },
+    "AC28": {
+      "name": "The Power of Two",
+      "description": "Defeat Gurthka.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/617bdf3894cc9b3b99154d45c317a8faa8cc3544.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/5248e498d2d253d5b3aac0de677ed952113345b7.jpg",
+      "hidden": true,
+      "percent": "66.9",
+      "group": "Base Game"
+    },
+    "AC29": {
+      "name": "Tentacle Crusher",
+      "description": "Defeat Obsidrae.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/f9734257d3f4fc0bd390c55fee9fd275e5a5396c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/97df2d87f2a0792ce286cae738640399562e7cb1.jpg",
+      "hidden": true,
+      "percent": "44.7",
+      "group": "Base Game"
+    },
+    "AC30": {
+      "name": "A Colossal Warrior",
+      "description": "Defeat Deikrag.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/e2ef529f9b9a9cf924ff09cd536a5fd1d7bcfa27.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/84f8973e743beae6cb586c193192fb6d46048880.jpg",
+      "hidden": true,
+      "percent": "40.5",
+      "group": "Base Game"
+    },
+    "AC31": {
+      "name": "A Fly in our Web",
+      "description": "Defeat Rhyvashi.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/41fc4abefae8078e4e95cd029d43ef50baf312e1.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/c0873c47ae308c581d079e2212a7d9e623eebad5.jpg",
+      "hidden": true,
+      "percent": "38.7",
+      "group": "Base Game"
+    },
+    "AC32": {
+      "name": "Art of the Inferno",
+      "description": "Finish 1-2 without taking any Fire damage.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/a85d3ce0b49283a25b9aa6fa43bf9bcd2028f3ba.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/f81d22939dfaa267c8726f94c4591f0ffc946253.jpg",
+      "hidden": false,
+      "percent": "5.6",
+      "group": "Base Game"
+    },
+    "AC33": {
+      "name": "The Swiftness of the Spider",
+      "description": "Finish 2-2 after picking up all collectibles on the same run.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/66ff78d2bd63c11c73f10322f1308912d8787a67.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/4abb96b23c1878a7c0441806eb4a314c5c8c9d42.jpg",
+      "hidden": false,
+      "percent": "23.2",
+      "group": "Base Game"
+    },
+    "AC34": {
+      "name": "The Challenge of the Mountain",
+      "description": "Finish 3-2 without dying.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/4f2ca8cfedb6c252e934f5f435a7c10a6532ea1f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/c824584936cf3e7af073adb191b0111dd98365e9.jpg",
+      "hidden": false,
+      "percent": "5.4",
+      "group": "Base Game"
+    },
+    "AC35": {
+      "name": "Hanging in the Bullet",
+      "description": "Finish 4-5 without falling into the abyss.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/b8603bc7b75c996eff26f94809fc6876c349af13.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2542120/790799a77d3fdd66aefe742603aa4593c0e1229a.jpg",
+      "hidden": false,
+      "percent": "6.9",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

@@ -1,0 +1,550 @@
+{
+  "appid": "2146170",
+  "name": "Baten Kaitos I & II HD Remaster",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2146170/header.jpg?t=1738726707",
+  "achievements": {
+    "PRJ1_ACHIEVEMENT_0": {
+      "name": "Furry Friends",
+      "description": "Collect all animals.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "3.8",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_1": {
+      "name": "Let The Stars Be Your Guide",
+      "description": "Collect all Star Map fragments.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4e71596ecd8cf675ec3948de023f57b3f4d18772.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "3.6",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_2": {
+      "name": "Lorekeeper",
+      "description": "Collect all signatures on the Family Tree.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4e71596ecd8cf675ec3948de023f57b3f4d18772.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "3.9",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_3": {
+      "name": "Magnus Maestro",
+      "description": "Collect all magnus.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4e71596ecd8cf675ec3948de023f57b3f4d18772.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.6",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_4": {
+      "name": "Picture Perfect",
+      "description": "Collect all photo magnus.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.8",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_5": {
+      "name": "Spread Your Wings",
+      "description": "Clear Baten Kaitos: Eternal Wings and the Lost Ocean.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "8.8",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_6": {
+      "name": "The Oceans Within",
+      "description": "Clear New Game-.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4e71596ecd8cf675ec3948de023f57b3f4d18772.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.4",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_7": {
+      "name": "Stroke of Genius",
+      "description": "Perform all SP Combos.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.7",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_8": {
+      "name": "Weapon Master",
+      "description": "Collect all weapon magnus.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "1.1",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_9": {
+      "name": "Defense Master",
+      "description": "Collect all armor magnus.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.9",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_10": {
+      "name": "Friend of Spirits",
+      "description": "Raise Kalas to class level 6.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "10.0",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_11": {
+      "name": "The Mysterious Girl",
+      "description": "Raise Xelha to class level 6.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "8.6",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_12": {
+      "name": "Sky-trotting Fisherman",
+      "description": "Raise Gibari to class level 6.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "8.4",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_13": {
+      "name": "Golden-hearted Ambassador",
+      "description": "Raise Lyude to class level 6.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "8.3",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_14": {
+      "name": "Eagle-Eyed Assassin",
+      "description": "Raise Savyna to class level 6.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "8.3",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_15": {
+      "name": "Masked Magician",
+      "description": "Raise Mizuti to class level 6.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "8.0",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_16": {
+      "name": "Magnus Mystique",
+      "description": "Watch a magnus transform.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "48.5",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_17": {
+      "name": "The Forgotten Stars",
+      "description": "Hand over your first Star Map fragment.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "47.7",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_18": {
+      "name": "House of Quzman",
+      "description": "Obtain the Family Tree.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "39.9",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_19": {
+      "name": "Kin of Taymiya",
+      "description": "Obtain all signatures from Taymiya's bloodline.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "18.0",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_20": {
+      "name": "Kin of Maja",
+      "description": "Obtain all signatures from Maja's bloodline.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "3.9",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_21": {
+      "name": "Kin of Sabin",
+      "description": "Obtain all signatures from Sabin's bloodline.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "5.9",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_22": {
+      "name": "Kin of Misjah",
+      "description": "Obtain all signatures from Misjah's bloodline.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "3.9",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_23": {
+      "name": "Kin of Usaybia",
+      "description": "Obtain all signatures from Usaybia's bloodline.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "4.5",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_24": {
+      "name": "Kin of Wahshiyah",
+      "description": "Obtain all signatures from Wahshiyah's bloodline.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "7.3",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_25": {
+      "name": "The Story Begins",
+      "description": "Begin the game.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "93.3",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_26": {
+      "name": "Combo Specialist",
+      "description": "Perform your first SP Combo.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "30.7",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_27": {
+      "name": "Jackpot!",
+      "description": "Receive your first Prize.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "68.5",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_28": {
+      "name": "Might of the Spirits",
+      "description": "Invoke the power of the spirits.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "41.8",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_29": {
+      "name": "The Whale's Song",
+      "description": "Unlock all music.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "8.8",
+      "group": "Base Game"
+    },
+    "PRJ1_ACHIEVEMENT_30": {
+      "name": "Eternal Wings and the Lost Ocean",
+      "description": "Earn all Baten Kaitos achievements.\n(Baten Kaitos)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4e71596ecd8cf675ec3948de023f57b3f4d18772.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.4",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_0": {
+      "name": "Vessel of Hearts",
+      "description": "Obtain the heartflask magnus.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.4",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_1": {
+      "name": "The Greatest Gladiator",
+      "description": "Become the new champion of the Coliseum.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "1.6",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_2": {
+      "name": "Magnus Maestro",
+      "description": "Collect all magnus.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4e71596ecd8cf675ec3948de023f57b3f4d18772.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.3",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_3": {
+      "name": "Town of Magnus",
+      "description": "Restore the town of Sedna.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.9",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_4": {
+      "name": "Dive to the Origin",
+      "description": "Clear Baten Kaitos Origins.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "2.4",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_5": {
+      "name": "On the Heart's Wings",
+      "description": "Clear New Game-.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4e71596ecd8cf675ec3948de023f57b3f4d18772.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.2",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_6": {
+      "name": "Battle Fanatic",
+      "description": "Battle 1000 times.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4e71596ecd8cf675ec3948de023f57b3f4d18772.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.4",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_7": {
+      "name": "Researcher",
+      "description": "Collect all recipes.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.4",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_8": {
+      "name": "People Person",
+      "description": "Clear all subquests.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4e71596ecd8cf675ec3948de023f57b3f4d18772.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.4",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_9": {
+      "name": "Ghost Gang Buster",
+      "description": "Obtain the PAC-MANIA magnus.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4e71596ecd8cf675ec3948de023f57b3f4d18772.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.5",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_10": {
+      "name": "Weapons Expert",
+      "description": "Collect all weapon magnus.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.4",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_11": {
+      "name": "Armor Specialist",
+      "description": "Collect all armor magnus.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.4",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_12": {
+      "name": "From Ages Past",
+      "description": "Increase Sagi's level to the maximum.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.5",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_13": {
+      "name": "Daughter of Machina",
+      "description": "Increase Milly's level to the maximum.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.4",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_14": {
+      "name": "Arcane Puppet",
+      "description": "Increase Guillo's level to the maximum.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.5",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_15": {
+      "name": "Mysteries of Magnus",
+      "description": "Watch a magnus transform.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "9.6",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_16": {
+      "name": "Will of the Greythornes",
+      "description": "Clear all greythorne quests.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.6",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_17": {
+      "name": "Give it a Whirl",
+      "description": "Make a magna mixture.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "5.0",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_18": {
+      "name": "Getting Stronger",
+      "description": "Upgrade a battle magnus at a shop.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "7.2",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_19": {
+      "name": "Decked Out",
+      "description": "Increase Deck Class to maximum.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.6",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_20": {
+      "name": "Combo Genius",
+      "description": "Perform all EX combos in battle.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.3",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_21": {
+      "name": "Relay Race",
+      "description": "Perform your first Relay Combo.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "8.4",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_22": {
+      "name": "A New Tale",
+      "description": "Begin the game.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/9ce7e19d9273ebd6a16f24a0b8bd433498fbf54b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "17.9",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_23": {
+      "name": "Thinking of You",
+      "description": "Read all letters.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.2",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_24": {
+      "name": "Divine Symphony",
+      "description": "Unlock all music.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "1.1",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_25": {
+      "name": "Field Explorer",
+      "description": "Complete the Field Guide.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4ee2a0b09f2eb9e1114e7815e401fbd7b42fdb71.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.3",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_26": {
+      "name": "Record Breaker",
+      "description": "Inflict 9999+ damage.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4e71596ecd8cf675ec3948de023f57b3f4d18772.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "1.2",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_27": {
+      "name": "Purgatory",
+      "description": "Reach 50 hits.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4e71596ecd8cf675ec3948de023f57b3f4d18772.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.5",
+      "group": "Base Game"
+    },
+    "PRJ2_ACHIEVEMENT_28": {
+      "name": "Wings of Beginning and the Divine Heir",
+      "description": "Earn all Baten Kaitos Origins achievements.\n(Baten Kaitos Origins)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/4e71596ecd8cf675ec3948de023f57b3f4d18772.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2146170/6186599177e4303e3be7ae6dc701f783c5a67ac7.jpg",
+      "hidden": false,
+      "percent": "0.2",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

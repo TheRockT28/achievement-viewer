@@ -1,0 +1,343 @@
+{
+  "appid": "3378960",
+  "name": "Lost Soul Aside™",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3378960/header.jpg?t=1756465896",
+  "achievements": {
+    "0001": {
+      "name": "A Celebration for the Poor",
+      "description": "Complete the Prologue – A Celebration for the Poor.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/ce34de01c24ac9c195b3b9fa52c56f5be1dd2e2e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/ce34de01c24ac9c195b3b9fa52c56f5be1dd2e2e.jpg",
+      "hidden": false,
+      "percent": "89.0",
+      "group": "Base Game"
+    },
+    "0002": {
+      "name": "Oversized Fireworks",
+      "description": "Complete the Prologue – Twilight of the Empire.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/771f6768f2643f2d970c9156e92400535bdc180a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/771f6768f2643f2d970c9156e92400535bdc180a.jpg",
+      "hidden": false,
+      "percent": "86.3",
+      "group": "Base Game"
+    },
+    "0003": {
+      "name": "Prisoner for Millennia",
+      "description": "Complete the Prologue – A New Dawn.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/a0fa92e8863bb6b3481345b8237d9152932415fa.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/a0fa92e8863bb6b3481345b8237d9152932415fa.jpg",
+      "hidden": false,
+      "percent": "78.8",
+      "group": "Base Game"
+    },
+    "0004": {
+      "name": "Sacrifice, or Cost",
+      "description": "Complete the Prologue – The Collapse.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/e7bfcf3b1bcdf04142f99bddc502a90d737476cc.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/e7bfcf3b1bcdf04142f99bddc502a90d737476cc.jpg",
+      "hidden": false,
+      "percent": "75.9",
+      "group": "Base Game"
+    },
+    "0005": {
+      "name": "Ancient Guardian",
+      "description": "Complete Chapter 1 – Departure.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/8612c59efec6ac7e630254e28d9fec62ab43df1d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/8612c59efec6ac7e630254e28d9fec62ab43df1d.jpg",
+      "hidden": false,
+      "percent": "54.7",
+      "group": "Base Game"
+    },
+    "0006": {
+      "name": "Flames of Molten Fury",
+      "description": "Complete Chapter 1 – Seleria Hall.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/f13f9d89ce8f7db3f9265387638447115e9a6e2d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/f13f9d89ce8f7db3f9265387638447115e9a6e2d.jpg",
+      "hidden": false,
+      "percent": "45.5",
+      "group": "Base Game"
+    },
+    "0007": {
+      "name": "Tranquil SkyMirror Lake",
+      "description": "Complete Chapter 2 – Beside SkyMirror Lake.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/a5fc4dfa399b0c981be4eb176877c2efabe5ddef.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/a5fc4dfa399b0c981be4eb176877c2efabe5ddef.jpg",
+      "hidden": false,
+      "percent": "37.0",
+      "group": "Base Game"
+    },
+    "0008": {
+      "name": "Long-sealed Divine Palace",
+      "description": "Complete Chapter 2 – The Hidden Palace.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/bfbb80f5b86a5d348cc8e69bf64dd8a26ce2e906.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/bfbb80f5b86a5d348cc8e69bf64dd8a26ce2e906.jpg",
+      "hidden": false,
+      "percent": "33.1",
+      "group": "Base Game"
+    },
+    "0009": {
+      "name": "Celestial City",
+      "description": "Complete Chapter 2 – Aeroflux Dimension.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/3db1110d0615ed916d7b5ad0c5a248d634680722.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/3db1110d0615ed916d7b5ad0c5a248d634680722.jpg",
+      "hidden": false,
+      "percent": "30.0",
+      "group": "Base Game"
+    },
+    "0010": {
+      "name": "The Maple Leaf of Legacy",
+      "description": "Complete Chapter 3 – Neverwind Monastery.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/b5d1552e0a466e3a92e2a875af6f239b4b5c3bc4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/b5d1552e0a466e3a92e2a875af6f239b4b5c3bc4.jpg",
+      "hidden": false,
+      "percent": "25.9",
+      "group": "Base Game"
+    },
+    "0011": {
+      "name": "River of Oblivion",
+      "description": "Complete Chapter 3 – Lethonix Dimension.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/6e5d6650cc4ee8eabea2c28662207794359c94f8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/6e5d6650cc4ee8eabea2c28662207794359c94f8.jpg",
+      "hidden": false,
+      "percent": "24.3",
+      "group": "Base Game"
+    },
+    "0012": {
+      "name": "Snowbound Borderland",
+      "description": "Complete Chapter 4 – Fourtides Coliseum.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/6f5a3bcf5023d621e44006d70731268e7fba05a5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/6f5a3bcf5023d621e44006d70731268e7fba05a5.jpg",
+      "hidden": false,
+      "percent": "21.5",
+      "group": "Base Game"
+    },
+    "0013": {
+      "name": "Abandoned Mines",
+      "description": "Complete Chapter 4 – Redstone Mines.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/02addd2705b6529c09ce49046f0f7da21ffcb94a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/02addd2705b6529c09ce49046f0f7da21ffcb94a.jpg",
+      "hidden": false,
+      "percent": "20.8",
+      "group": "Base Game"
+    },
+    "0014": {
+      "name": "Collapsed Royal City",
+      "description": "Complete Chapter 4 – Royal Court of Frosthold.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/2ae27d987e2a7bfbdc10881d65f058588f9ec4b2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/2ae27d987e2a7bfbdc10881d65f058588f9ec4b2.jpg",
+      "hidden": false,
+      "percent": "20.3",
+      "group": "Base Game"
+    },
+    "0015": {
+      "name": "Illusory Sanctum",
+      "description": "Complete Chapter 4 – Entropis Dimension.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/4c2bfe4145c9d98b0d661e728c0566826c18f720.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/4c2bfe4145c9d98b0d661e728c0566826c18f720.jpg",
+      "hidden": false,
+      "percent": "19.6",
+      "group": "Base Game"
+    },
+    "0016": {
+      "name": "Lost Soul Aside",
+      "description": "Complete your first adventure.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/959cd2215529ee935e0874ef64ae542d62e80fdd.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/959cd2215529ee935e0874ef64ae542d62e80fdd.jpg",
+      "hidden": false,
+      "percent": "19.2",
+      "group": "Base Game"
+    },
+    "0017": {
+      "name": "Best-Selling Author Liana!",
+      "description": "Complete your adventure on Hard difficulty.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/e337984125a3bdeaf81548b371b7668bba108fb9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/e337984125a3bdeaf81548b371b7668bba108fb9.jpg",
+      "hidden": false,
+      "percent": "2.5",
+      "group": "Base Game"
+    },
+    "0018": {
+      "name": "Ultimate Legend",
+      "description": "Complete your adventure on Nightmare difficulty.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/a7ca6d435ca1a550c3cd77b1370ac060433897d0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/a7ca6d435ca1a550c3cd77b1370ac060433897d0.jpg",
+      "hidden": false,
+      "percent": "2.0",
+      "group": "Base Game"
+    },
+    "0019": {
+      "name": "Seleria's Bestowment",
+      "description": "Restore Arena's power and learn the Greatsword Stance.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/c7db6914eefcbedd745d3b0d5b5a8f7ceb4fde1b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/c7db6914eefcbedd745d3b0d5b5a8f7ceb4fde1b.jpg",
+      "hidden": false,
+      "percent": "54.3",
+      "group": "Base Game"
+    },
+    "0020": {
+      "name": "Celestial Deer's Horn",
+      "description": "Restore Arena's power and learn the Poleblade Stance.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/9ff1753bbc3e0c5ec3fc8458b47ae0769d924cb6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/9ff1753bbc3e0c5ec3fc8458b47ae0769d924cb6.jpg",
+      "hidden": false,
+      "percent": "33.2",
+      "group": "Base Game"
+    },
+    "0021": {
+      "name": "Legacy of Lethonix",
+      "description": "Restore Arena's power and learn the Scythe Stance",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/bbe31ab472a13df5c072ffa9353233018a25a7f3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/bbe31ab472a13df5c072ffa9353233018a25a7f3.jpg",
+      "hidden": false,
+      "percent": "26.0",
+      "group": "Base Game"
+    },
+    "0022": {
+      "name": "Arsenal",
+      "description": "Enhance all weapons to the maximum level.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/8ade7d850e2a7472df7f251054e376615c0a4fdf.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/8ade7d850e2a7472df7f251054e376615c0a4fdf.jpg",
+      "hidden": false,
+      "percent": "3.0",
+      "group": "Base Game"
+    },
+    "0023": {
+      "name": "Collector",
+      "description": "Collect all trinkets.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/97b5a80b742e8b78e6e7a577ce6f56b0d2ae0a93.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/97b5a80b742e8b78e6e7a577ce6f56b0d2ae0a93.jpg",
+      "hidden": false,
+      "percent": "2.1",
+      "group": "Base Game"
+    },
+    "0024": {
+      "name": "Shopaholic",
+      "description": "Purchase all key items in the stores.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/5203e8d116172a993fd93d5b4d247f9ceb7c65ab.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/5203e8d116172a993fd93d5b4d247f9ceb7c65ab.jpg",
+      "hidden": false,
+      "percent": "2.5",
+      "group": "Base Game"
+    },
+    "0025": {
+      "name": "Pharmacist Certification",
+      "description": "Collect all crafting recipes.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/df73565829ad202d0531f5b14f09c9432c773f96.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/df73565829ad202d0531f5b14f09c9432c773f96.jpg",
+      "hidden": false,
+      "percent": "8.1",
+      "group": "Base Game"
+    },
+    "0026": {
+      "name": "Alchemy, or Science?",
+      "description": "Craft all items.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/d7614fec514944fd7cf84a9d63a53f3678d0cb33.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/d7614fec514944fd7cf84a9d63a53f3678d0cb33.jpg",
+      "hidden": false,
+      "percent": "3.5",
+      "group": "Base Game"
+    },
+    "0027": {
+      "name": "Culmination of Progress",
+      "description": "Learn all skills.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/752137b588d9164c315073ea672a7e2d33129f59.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/752137b588d9164c315073ea672a7e2d33129f59.jpg",
+      "hidden": false,
+      "percent": "7.1",
+      "group": "Base Game"
+    },
+    "0028": {
+      "name": "Dispersed Dimension Novice",
+      "description": "Complete the first Dispersed Dimension challenge.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/a09f03af0b9477d35acf8f02cb36d786306c7460.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/a09f03af0b9477d35acf8f02cb36d786306c7460.jpg",
+      "hidden": false,
+      "percent": "38.1",
+      "group": "Base Game"
+    },
+    "0029": {
+      "name": "Dispersed Dimension Expert",
+      "description": "Complete all Dispersed Dimension challenges.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/2a750ce0c158640ef4df59a3945db09ffe14e6a4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/2a750ce0c158640ef4df59a3945db09ffe14e6a4.jpg",
+      "hidden": false,
+      "percent": "3.3",
+      "group": "Base Game"
+    },
+    "0030": {
+      "name": "Dispersed Dimension Master",
+      "description": "Obtain all Bonus Rewards of Dispersed Dimension challenges.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/05e53a4cacb53f281fd07e398b8f695b04592968.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/05e53a4cacb53f281fd07e398b8f695b04592968.jpg",
+      "hidden": false,
+      "percent": "2.7",
+      "group": "Base Game"
+    },
+    "0031": {
+      "name": "Ultimate Gifted One",
+      "description": "Complete all Boss Rush challenges on Normal difficulty.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/099d41c30d391a93a68e4604baa9256e43da880f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/099d41c30d391a93a68e4604baa9256e43da880f.jpg",
+      "hidden": false,
+      "percent": "3.5",
+      "group": "Base Game"
+    },
+    "0032": {
+      "name": "Surpassing Seleria",
+      "description": "Complete all Boss Rush challenges on Hard difficulty.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/8e4772b54438d548ed8b418d3c72c86bc0050343.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/8e4772b54438d548ed8b418d3c72c86bc0050343.jpg",
+      "hidden": false,
+      "percent": "2.1",
+      "group": "Base Game"
+    },
+    "0033": {
+      "name": "Arena in His Prime",
+      "description": "Upgrade all Arena Powers to the maximum level.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/d51b5f7fe747985725db4218eec1d847bfa8ec31.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/d51b5f7fe747985725db4218eec1d847bfa8ec31.jpg",
+      "hidden": false,
+      "percent": "2.7",
+      "group": "Base Game"
+    },
+    "0034": {
+      "name": "Sanctified Sword",
+      "description": "Defeat Victor on Nightmare difficulty without using any items.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/a3ca1a52adede0aa41d8c8275cb1202187044a74.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/a3ca1a52adede0aa41d8c8275cb1202187044a74.jpg",
+      "hidden": false,
+      "percent": "2.0",
+      "group": "Base Game"
+    },
+    "0035": {
+      "name": "Hot Dance in a Hot Spring",
+      "description": "Defeat Zana on Nightmare difficulty without using any items.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/31fe4361f4b5fb0752cd72047b90237b638cdfca.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/31fe4361f4b5fb0752cd72047b90237b638cdfca.jpg",
+      "hidden": false,
+      "percent": "1.9",
+      "group": "Base Game"
+    },
+    "0036": {
+      "name": "Cleaving the Cycle",
+      "description": "Defeat Aramon on Nightmare difficulty without using any items.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/ed4853168d1f720e932b87d1791330bd6b9d0792.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/ed4853168d1f720e932b87d1791330bd6b9d0792.jpg",
+      "hidden": false,
+      "percent": "1.9",
+      "group": "Base Game"
+    },
+    "0037": {
+      "name": "Gethya's Approval",
+      "description": "Collect all the documents.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/b2f61a3d2cfd937873efd5952db0e8f03dfebe7f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3378960/b2f61a3d2cfd937873efd5952db0e8f03dfebe7f.jpg",
+      "hidden": false,
+      "percent": "2.2",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

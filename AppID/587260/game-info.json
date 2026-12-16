@@ -1,0 +1,505 @@
+{
+  "appid": "587260",
+  "name": "Tokyo Xanadu eX+",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/587260/header.jpg?t=1518095072",
+  "achievements": {
+    "ACHIEVEMENT_00": {
+      "name": "The Legend of the X.R.C.",
+      "description": "Obtain all achievements.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/1b290830be7891cc5f1d79e183608d26e024fa03.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "2.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_01": {
+      "name": "S-S-Superman",
+      "description": "Clear all stages with an S rank.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/6988cb13e4c9f8b93f24e0c4a76fd150c0839fa9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/8906f8e6460f62f67bd8df9b99717b8647f5aaa2.jpg",
+      "hidden": false,
+      "percent": "3.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_02": {
+      "name": "Homo Perfectus",
+      "description": "Max out Kou's \"Wisdom, Courage, Virtue\".",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/560d3ac03850241a4a4046d2691c7dfb7ee83f73.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "13.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_03": {
+      "name": "Hey, Buddy!",
+      "description": "Obtain all information on friend page in NiAR.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/560d3ac03850241a4a4046d2691c7dfb7ee83f73.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "3.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_04": {
+      "name": "Possession is 9/10 of the Law!",
+      "description": "Open all treasure chests.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/560d3ac03850241a4a4046d2691c7dfb7ee83f73.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "3.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_07": {
+      "name": "King of Infinity",
+      "description": "Clear the game on Infinity difficulty.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/560d3ac03850241a4a4046d2691c7dfb7ee83f73.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "3.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_08": {
+      "name": "Gotta Kill Them All!",
+      "description": "Obtain all information on battle page in NiAR.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/560d3ac03850241a4a4046d2691c7dfb7ee83f73.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "3.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_09": {
+      "name": "5-Star Chef",
+      "description": "Obtain all information on recipe page in NiAR.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/560d3ac03850241a4a4046d2691c7dfb7ee83f73.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "6.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_10": {
+      "name": "Bibliophile",
+      "description": "Obtain all information on book page in NiAR.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/29c20268186b5908e2e7564a4522151d497a5685.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "10.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_11": {
+      "name": "Hard-Core Collector",
+      "description": "Obtain every single master core.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/560d3ac03850241a4a4046d2691c7dfb7ee83f73.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "9.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_12": {
+      "name": "The Good Samaritan",
+      "description": "Complete all side-quests.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "8.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_13": {
+      "name": "Working Stiff",
+      "description": "Amass a 500,000 yen fortune.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "10.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_14": {
+      "name": "Feelin' Lucky, Punk?",
+      "description": "Pick the most fortuitous...fortune.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "14.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_15": {
+      "name": "Greed Exterminator",
+      "description": "Defeat 100 Greeds.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "47.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_16": {
+      "name": "Greed-ocide",
+      "description": "Defeat 1000 Greeds.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "27.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_17": {
+      "name": "Greed-pocalyspe",
+      "description": "Defeat 2000 Greeds.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "21.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_19": {
+      "name": "X-Drive(n)",
+      "description": "Use X-Drive 100 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "7.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_20": {
+      "name": "X-Strike From Above",
+      "description": "Use X-Strike 100 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "11.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_21": {
+      "name": "S-Chain Master",
+      "description": "Use Strike Chain 50 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "17.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_22": {
+      "name": "Elemental Killer",
+      "description": "Defeat 500 foes with Elemental kills.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "28.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_23": {
+      "name": "Fatality!",
+      "description": "Defeat 500 foes with Critical hits.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "24.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_24": {
+      "name": "The Chains That Bind",
+      "description": "Chain Kill 100 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "24.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_25": {
+      "name": "Death From Above!",
+      "description": "Rack up 100 Aerial kills.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "18.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_26": {
+      "name": "Vulgar Display of Power",
+      "description": "Inflict over 5000 points of damage.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/d70f90d1a44bb608294093999d4bfb23a57eecec.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "31.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_27": {
+      "name": "Flogging a Dead Greed",
+      "description": "Perform a 200+ hit combo.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "39.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_28": {
+      "name": "100K Meters and Runnin",
+      "description": "Traverse 100,000 meters.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/e1503ac358cdef2145cb57a55e864be8e7bcd071.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/8906f8e6460f62f67bd8df9b99717b8647f5aaa2.jpg",
+      "hidden": false,
+      "percent": "24.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_29": {
+      "name": "Can't Touch This!",
+      "description": "Get through a stage without taking any damage.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "13.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_30": {
+      "name": "Fast Times at Eclipse High",
+      "description": "Qualify for the fast clear time bonus in any stage.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "27.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_31": {
+      "name": "Dude, Just Take the \"S\"",
+      "description": "Obtain an S rank in any stage.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "58.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_32": {
+      "name": "Asuka con Amore",
+      "description": "Forge an unbreakable bond with Asuka.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "19.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_33": {
+      "name": "Sparring with Sora",
+      "description": "Forge an unbreakable bond with Sora.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "17.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_34": {
+      "name": "You, yew, ewe, and Yuu...ki",
+      "description": "Forge an unbreakable bond with Yuuki.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "8.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_35": {
+      "name": "Shio-rizing the Neighborhood",
+      "description": "Forge an unbreakable bond with Shio.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "10.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_36": {
+      "name": "Salutations, Milady Mitsuki",
+      "description": "Forge an unbreakable bond with Mitsuki.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/d70f90d1a44bb608294093999d4bfb23a57eecec.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "17.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_37": {
+      "name": "Up-Staging Rion",
+      "description": "Forge an unbreakable bond with Rion.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "17.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_38": {
+      "name": "Breakfast(s) with Shiori",
+      "description": "Forge an unbreakable bond with Shiori.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "16.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_39": {
+      "name": "That Ryouta Guy? Hes Cool.",
+      "description": "Forge an unbreakable bond with Ryouta.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "6.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_40": {
+      "name": "A Day in Jun With You",
+      "description": "Forge an unbreakable bond with Jun.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "7.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_41": {
+      "name": "Towa, or not Towa?",
+      "description": "Forge an unbreakable bond with Towa.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "12.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_42": {
+      "name": "An Ally in Gorou",
+      "description": "Forge an unbreakable bond with Gorou.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "7.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_43": {
+      "name": "Evanescent, Everyday",
+      "description": "Wander into the mysterious place of wonder.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": true,
+      "percent": "85.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_44": {
+      "name": "The Eclipse",
+      "description": "Clear chapter 1 -The Eclipse-",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": true,
+      "percent": "64.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_45": {
+      "name": "Mysteries",
+      "description": "Clear chapter 2 -Mysteries-",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": true,
+      "percent": "43.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_46": {
+      "name": "Word of God",
+      "description": "Clear chapter 3 -Word of God-",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": true,
+      "percent": "33.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_47": {
+      "name": "BLAZE: Firestorm of Memories",
+      "description": "Clear chapter 4 -BLAZE: Firestorm of Memories-",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": true,
+      "percent": "29.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_48": {
+      "name": "Hidden in the Fog",
+      "description": "Clear chapter 5 -Hidden in the Fog-",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": true,
+      "percent": "26.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_49": {
+      "name": "Coming of Summer",
+      "description": "Clear the intermission -Coming of Summer-",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": true,
+      "percent": "25.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_50": {
+      "name": "Wing and a Prayer",
+      "description": "Clear chapter 6 -Wing and a Prayer-",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/e1503ac358cdef2145cb57a55e864be8e7bcd071.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": true,
+      "percent": "22.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_51": {
+      "name": "Hollow Quake",
+      "description": "Clear chapter 7 -Hollow Quake-",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/8906f8e6460f62f67bd8df9b99717b8647f5aaa2.jpg",
+      "hidden": true,
+      "percent": "21.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_52": {
+      "name": "Endless Night",
+      "description": "Clear final chapter -Endless Night-",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": true,
+      "percent": "19.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_53": {
+      "name": "A Legend is Born",
+      "description": "Clear epilogue -A Legend is Born-",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/6988cb13e4c9f8b93f24e0c4a76fd150c0839fa9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": true,
+      "percent": "18.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_05": {
+      "name": "No Interior Motives...",
+      "description": "Fully furnish Kou's room.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/560d3ac03850241a4a4046d2691c7dfb7ee83f73.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "14.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_06": {
+      "name": "Calamity Came A-Calling",
+      "description": "Clear the After Story on Calamity difficulty.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/112a8e0610b710062f59f92749bee2f474da1db7.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "3.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_18": {
+      "name": "EX Master",
+      "description": "Use EX Skill 300 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/b285c9c28eb28f2c0c26511e9e30cf7f5361d168.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "15.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_54": {
+      "name": "From Here on Out",
+      "description": "Clear after story -From Here on Out-",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/6988cb13e4c9f8b93f24e0c4a76fd150c0839fa9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/587260/5c9b4b5aa8847e825b3af0dd4c3e6fa80dc88a48.jpg",
+      "hidden": false,
+      "percent": "15.5",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

@@ -1,0 +1,415 @@
+{
+  "appid": "311730",
+  "name": "DEAD OR ALIVE 5 Last Round: Core Fighters",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311730/header.jpg?t=1782365769",
+  "achievements": {
+    "ACHIEVE_01": {
+      "name": "DOA5 Last Round Master",
+      "description": "Unlock all achievements.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/6422c8a6bee0bc32059542fbf5a7c0a132bbb42f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "2.6",
+      "group": "Base Game"
+    },
+    "ACHIEVE_02": {
+      "name": "Fighting Entertainment",
+      "description": "Have your first fight outside of Training or Versus modes.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/5a8cca0b12fcafca96e3fdcadfa4039ea88b6ca0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "37.3",
+      "group": "Base Game"
+    },
+    "ACHIEVE_04": {
+      "name": "Rival Rumble",
+      "description": "Fight online.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9551268140b375a235e438bedc0ad9e84e61bec2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "10.4",
+      "group": "Base Game"
+    },
+    "ACHIEVE_05": {
+      "name": "Rival Rampage",
+      "description": "Fight online 10 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/29fe502c03e6349008ea76db1ade3f0bf3de4d0a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "4.8",
+      "group": "Base Game"
+    },
+    "ACHIEVE_06": {
+      "name": "DOA5 Last Round Is My Life",
+      "description": "Fight online 100 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/8f05a74d56b4097636252b6dfd43da9f1369db32.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "3.1",
+      "group": "Base Game"
+    },
+    "ACHIEVE_09": {
+      "name": "Fighting For Real",
+      "description": "Play a Ranked match.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/171e24f61b9bc60a2d0373012fe91dfb7d93a4b6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "10.3",
+      "group": "Base Game"
+    },
+    "ACHIEVE_11": {
+      "name": "Gesundheit!",
+      "description": "Trigger the Special Danger Zone in The Show.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/0af7e74066750171070253f73b6be5ecd238fb4a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "3.5",
+      "group": "Base Game"
+    },
+    "ACHIEVE_12": {
+      "name": "Tango Kilo November",
+      "description": "Trigger the Special Danger Zone in Hot Zone.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/8ef926ce9739050f83ea5aefdf6f29ae75d29275.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "3.4",
+      "group": "Base Game"
+    },
+    "ACHIEVE_60": {
+      "name": "Catch and Release",
+      "description": "Trigger the Special Danger Zone in Sky City Tokyo.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/c2c23c6c99d696326df60d5cbb08e6ce863093a4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "3.8",
+      "group": "Base Game"
+    },
+    "ACHIEVE_13": {
+      "name": "You Asked for It!",
+      "description": "Set \"Throwdowns\" to \"Accept\" and have a Throwdown in Versus, Arcade, or Free Training mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/b56b1c5c2578b8e82ac8b618f02950e5691710b6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "6.0",
+      "group": "Base Game"
+    },
+    "ACHIEVE_14": {
+      "name": "Anybody, Anytime, Anywhere",
+      "description": "Set \"Throwdowns\" to \"Accept\" and have 10 Throwdowns in Versus, Arcade, or Free Training mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/8f594f1bccacf2f6ce2c932c8346ecf14d3186ca.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "3.4",
+      "group": "Base Game"
+    },
+    "ACHIEVE_19": {
+      "name": "Arcade (Solo) Cleared",
+      "description": "Clear 1 course in Arcade (solo) mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/c571825ae2a2c3cae93326bdc9a6dc700b4a1555.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "18.2",
+      "group": "Base Game"
+    },
+    "ACHIEVE_20": {
+      "name": "Arcade (Tag) Cleared",
+      "description": "Clear 1 course in Arcade (tag) mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/77124971f7429202930e5987642d0f819e819936.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "8.8",
+      "group": "Base Game"
+    },
+    "ACHIEVE_21": {
+      "name": "Time Attack (Solo) Cleared",
+      "description": "Clear 1 course in Time Attack (solo) mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/c7543b5c8aef1ed9ce357daa91623be8929c6a7f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "7.0",
+      "group": "Base Game"
+    },
+    "ACHIEVE_22": {
+      "name": "Time Attack (Tag) Cleared",
+      "description": "Clear 1 course in Time Attack (tag) mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/f88a085bbefe1ffefeeea8699f4b7b3752356850.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "4.6",
+      "group": "Base Game"
+    },
+    "ACHIEVE_23": {
+      "name": "Survival (Solo) Cleared",
+      "description": "Clear 1 course in Survival (solo) mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/94d5b531a65c96eacf6a3f40fc1a56723a0745a0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "7.8",
+      "group": "Base Game"
+    },
+    "ACHIEVE_24": {
+      "name": "Survival (Tag) Cleared",
+      "description": "Clear 1 course in Survival (tag) mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/4c545d48fdee56ec6ec8321fb67caeac7e764c3a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "5.4",
+      "group": "Base Game"
+    },
+    "ACHIEVE_25": {
+      "name": "Fledgling Fighter",
+      "description": "Fight a Versus (solo) match.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/594698bc82e03520f3cf7ff8201014e95f18f5c4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "53.2",
+      "group": "Base Game"
+    },
+    "ACHIEVE_26": {
+      "name": "You're It",
+      "description": "Fight a Versus (tag) match.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/683852ec954efa3a76e490b0bec75d44f0e0d23d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "11.4",
+      "group": "Base Game"
+    },
+    "ACHIEVE_31": {
+      "name": "Training Hard",
+      "description": "Play Free Training mode for 1 hour.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/35aed679e3c82a126c62e354c1919c9d5ae69cac.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "5.7",
+      "group": "Base Game"
+    },
+    "ACHIEVE_32": {
+      "name": "Exercise Newbie",
+      "description": "Complete all moves for a character in Command Training.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/51be4a213432fa4758e180738047602fd2b367f4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "5.7",
+      "group": "Base Game"
+    },
+    "ACHIEVE_52": {
+      "name": "Your Education Begins Now",
+      "description": "Play in Tutorial.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/872bc4de44c84ebf4fe0582fed837d7d75917117.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "14.8",
+      "group": "Base Game"
+    },
+    "ACHIEVE_53": {
+      "name": "A Fighter is Born",
+      "description": "Complete all lessons in Tutorial.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/f37c5b79c3b3d3c67c8e8347a352021dc1445f98.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "2.9",
+      "group": "Base Game"
+    },
+    "ACHIEVE_54": {
+      "name": "A New Challenger Appears!",
+      "description": "Played in Combo Challenge.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/3436a77406baef53299c206d6dae6353aa2e8040.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "9.7",
+      "group": "Base Game"
+    },
+    "ACHIEVE_55": {
+      "name": "Unchallenged Champion",
+      "description": "Complete all lessons for a character in Combo Challenge.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/0de239246ee792ef2d06232ef49a51c23d6709b3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "3.2",
+      "group": "Base Game"
+    },
+    "ACHIEVE_33": {
+      "name": "On the Edge of Your Seat",
+      "description": "Play Spectator mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/837a91d85210abadcd78af5f5709f66ec192eead.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "11.1",
+      "group": "Base Game"
+    },
+    "ACHIEVE_34": {
+      "name": "Fighter, Know Thyself",
+      "description": "View your results in Fight Record.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/f3e5b33b28a462c5fca662dc82ba4a91b02129e4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "10.1",
+      "group": "Base Game"
+    },
+    "ACHIEVE_35": {
+      "name": "Throwing In Together",
+      "description": "Do a character-specific tag throw.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/3f8ee2a292c01d8c00e3ea7f05014c4724b6dddf.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "6.8",
+      "group": "Base Game"
+    },
+    "ACHIEVE_36": {
+      "name": "Say Cheese!",
+      "description": "Take a photo in Spectator mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/7feee7cbdc8dd405e4f1575d447b2240a07da980.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "5.5",
+      "group": "Base Game"
+    },
+    "ACHIEVE_37": {
+      "name": "How Do I Fight?",
+      "description": "Display the Move List.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/d475473c6fcf1859d8aab9bb2749ea2bea7e1a46.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "19.0",
+      "group": "Base Game"
+    },
+    "ACHIEVE_38": {
+      "name": "How Do I Fight Like a Pro?",
+      "description": "Display the Move Details.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/565a4e5da15a3161dfba9fa3e34e7eb023b00fc9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "7.1",
+      "group": "Base Game"
+    },
+    "ACHIEVE_39": {
+      "name": "A Fight to Remember",
+      "description": "Save a replay.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/343c8b994aa5b62ebc88e7d4c7cf7bbe783562ff.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "9.9",
+      "group": "Base Game"
+    },
+    "ACHIEVE_57": {
+      "name": "Turn it Up",
+      "description": "Change the background music settings.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/c0e46325ad719c4d05beb337681b2dfd79acf914.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "7.4",
+      "group": "Base Game"
+    },
+    "ACHIEVE_59": {
+      "name": "Who's Got Popcorn?",
+      "description": "Watch a movie.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/01695b8d8acdb22cbe619b9068991f177e16eb32.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "6.9",
+      "group": "Base Game"
+    },
+    "ACHIEVE_40": {
+      "name": "Safety First",
+      "description": "Turn Danger Zones off on the Stage Select screen.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/6633285b1009d00907d1a1bd3397c24b55b5b5de.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "12.5",
+      "group": "Base Game"
+    },
+    "ACHIEVE_61": {
+      "name": "Power in Numbers",
+      "description": "Have a Team Fight.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/5dd226e25c0dd1dd1f79d1959021911747d70729.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "8.9",
+      "group": "Base Game"
+    },
+    "ACHIEVE_42": {
+      "name": "First Tag Team",
+      "description": "Fight a tag match.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/7fc64bca9b8b9bf32c9913e9d482a27d7d9dc5d3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "20.3",
+      "group": "Base Game"
+    },
+    "ACHIEVE_43": {
+      "name": "The Power of Two",
+      "description": "Do 10 different character-specific tag throws.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/92163b0621ee8f305aefca3cdce87dd36d0dc8fa.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "3.1",
+      "group": "Base Game"
+    },
+    "ACHIEVE_44": {
+      "name": "Blow 'Em Away",
+      "description": "Successfully land a Power Blow.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/f7ef1846db9aaccf72b8e8fe9286489e8f71fe8e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "8.7",
+      "group": "Base Game"
+    },
+    "ACHIEVE_62": {
+      "name": "We Have Liftoff!",
+      "description": "Successfully deliver a Power Launcher.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/eabc9c61d8c963d3da759b9b776de364490d62cb.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "4.5",
+      "group": "Base Game"
+    },
+    "ACHIEVE_63": {
+      "name": "Change of Power",
+      "description": "Press H+P+K during a Power Blow to tag in a partner and deliver a Tag Power Blow.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/edd4b926939be0e43f91ab074932b1187193ee6b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "3.0",
+      "group": "Base Game"
+    },
+    "ACHIEVE_45": {
+      "name": "Down You Go",
+      "description": "Successfully attack during a Cliffhanger.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/d6ce8a219ee4338a3c0a09348981af795ed980ef.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "6.5",
+      "group": "Base Game"
+    },
+    "ACHIEVE_46": {
+      "name": "Cliffhanger Comeback",
+      "description": "Successfully block an opponent's attack during a Cliffhanger.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/62418b02adefaf5356169060203cb5e48f52f3bc.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "3.8",
+      "group": "Base Game"
+    },
+    "ACHIEVE_47": {
+      "name": "I Read Every Move",
+      "description": "Win without taking any damage.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/bcee23d29be07b50c74865973f7ac8b5dd357f98.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "36.0",
+      "group": "Base Game"
+    },
+    "ACHIEVE_48": {
+      "name": "Failure Teaches Success",
+      "description": "See 8 characters' losing poses.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/98e695b622d3c6a9b413694574e275191945ca97.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/311730/9df26d2abbf97f5109ca00e5957ba3cc2cfdced8.jpg",
+      "hidden": false,
+      "percent": "7.8",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

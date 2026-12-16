@@ -1,0 +1,451 @@
+{
+  "appid": "544750",
+  "name": "SOULCALIBUR VI",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/544750/header.jpg?t=1718967845",
+  "achievements": {
+    "ACHIEVEMENT_00": {
+      "name": "A New Story of Swords and Souls",
+      "description": "Obtained all achievements.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/8f19cb8ff66da891732b0c38376c823a795d0f2f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/200a048512dc132c0fa623f9a29ee2ae8d5dbe01.jpg",
+      "hidden": false,
+      "percent": "0.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_02": {
+      "name": "Creating History",
+      "description": "Complete the main story of Soul Chronicle.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/04f139f54dc54dd446e4811dd08c8c639bd17367.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/c4281492d1ef2447ac7540ba98bb725c6c09bdc5.jpg",
+      "hidden": true,
+      "percent": "17.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_03": {
+      "name": "A Chosen Warrior",
+      "description": "Complete one character's story in Soul Chronicle. (Base-game characters only.)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/ce2587d19a648a9fc129a21d0867b4389d23b2e2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/1e81d1342c52dc93fa2276ec5c9aa557feab6377.jpg",
+      "hidden": true,
+      "percent": "15.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_04": {
+      "name": "Their Names Shall Live On",
+      "description": "Complete 10 characters' stories in Soul Chronicle. (Base-game characters only.)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/fa4ec5bc87b10c5deb1228acbb8fc16dd4b3d1f2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/39331bd098039d8aa489c67b6e4499c4a66c5cf9.jpg",
+      "hidden": true,
+      "percent": "4.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_05": {
+      "name": "A Transcendent Tale",
+      "description": "Complete 20 characters' stories in Soul Chronicle. (Base-game characters only.)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/387d28afc58dee123b849ed9673109f2029daf47.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/6593d30ae08fa4785652904725701ce5e840484c.jpg",
+      "hidden": true,
+      "percent": "3.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_06": {
+      "name": "The Stirrings of a Soul",
+      "description": "Complete the mission \"The Astral Fissure\" in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/17a9942390bb431403e9bf4b7a273aa81efb5a76.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/26a59f045e8ea6c4ce465e0e1a5e703c9442bd60.jpg",
+      "hidden": true,
+      "percent": "42.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_07": {
+      "name": "The Astral Fissures Beckon",
+      "description": "Complete the mission \"The Man in Black\" in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/a771db4850f33815c865ba8b5d50010d7ee80ee9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/aa6f37457172789fa8afa2a2956f56f521e8a973.jpg",
+      "hidden": true,
+      "percent": "26.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_08": {
+      "name": "The War for the World Begins",
+      "description": "Complete the mission \"On the Road\" in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/f1a6edc869eefd012671031d9461e6deaf298d0a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/72ca2746cee7ecea0651ddc3aa8fb668c21c541e.jpg",
+      "hidden": true,
+      "percent": "11.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_09": {
+      "name": "Entrusted with a Mission",
+      "description": "Complete the mission \"Death or Glory\" in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/fd3f79ff742f4983157b303ff167c1d355201e38.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/f91479f123dbb368c7d1c36c1da66110dc79b706.jpg",
+      "hidden": true,
+      "percent": "7.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_10": {
+      "name": "Unleashing the True Sword",
+      "description": "Complete the mission \"The Journey's End\" in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/c074ec38b7f3d6df3263ad71a35eddb273132712.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/185e19a4ec46cf429b44823f677bbad56707cf08.jpg",
+      "hidden": true,
+      "percent": "5.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_11": {
+      "name": "Farewell to a Bleak Winter",
+      "description": "Complete the main story of Libra of Soul with the scales tipped towards good.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/6a94fc814244e7738ae8338b399744dce5f36ce5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/c26d6cd0d864e3c09717a741d557624b5d0757d1.jpg",
+      "hidden": true,
+      "percent": "2.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_12": {
+      "name": "Warrior's Respite",
+      "description": "Complete the main story of Libra of Soul with the scales tipped towards evil.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/9efd3a99e4691f4b096d3314555365e7d9ed4538.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/249ddf92b087a391e7044964a2798acaea73ac5c.jpg",
+      "hidden": true,
+      "percent": "1.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_13": {
+      "name": "The Power of Partnerships",
+      "description": "Use a mercenary in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/dc434200b029df0084522b414e77cb4bcbc1f6ff.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/4bdfe7e45dfc94f6c48d0b440e2100c18ff71f36.jpg",
+      "hidden": false,
+      "percent": "6.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_14": {
+      "name": "Never Fight on an Empty Stomach",
+      "description": "Eat some food in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/a62ee8eb1979fe29a69666649e994a73b6ccd11f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/0dbb432e58b7aa9cdf6324b3dbc10f472eddbb0f.jpg",
+      "hidden": false,
+      "percent": "18.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_15": {
+      "name": "Dive into the Fray",
+      "description": "Complete one secondary mission in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/fa40e3cdac4e2056e29bef83656c443621c0db39.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/4541ee851eb9ae2c9b8649b2af448895325ea6d5.jpg",
+      "hidden": false,
+      "percent": "22.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_16": {
+      "name": "No Misfortune Too Difficult",
+      "description": "Complete 10 secondary missions in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/2e8ab288f04a49f7d3420c5051531ca3ef30bdc3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/b6d0f24b2fc09394d903b6a430fbed4b9c5b988a.jpg",
+      "hidden": false,
+      "percent": "15.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_17": {
+      "name": "Interdimensional Warrior",
+      "description": "Complete the mission \"Footsteps: Fortress of Illusion\" in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/59f1dbb37a7d5a6ea91b2aff674329d0e255837c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/0fffebeec1844aee276a4adee3cffdfc9e2ac201.jpg",
+      "hidden": false,
+      "percent": "3.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_18": {
+      "name": "Edge Master",
+      "description": "Obtain 50 weapons in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/add012593c81f63b522f64721b2885fdd90d3a42.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/6f97f72362d46602e5ea60adf04ebd1c9ccb2ad0.jpg",
+      "hidden": false,
+      "percent": "4.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_19": {
+      "name": "True Edge Master",
+      "description": "Obtain 100 weapons in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/2b4634be0cd01325c3cda0866a0f5e36c92e1e81.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/72ee32d59387c584e63411e071e6f62554288ee8.jpg",
+      "hidden": false,
+      "percent": "2.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_20": {
+      "name": "Power Hungry",
+      "description": "Upgrade a weapon in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/55e05dc5ef2d140d025ce50915c5f215a8431cad.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/3edf09fbb30850c69bf2c3daaa08abba3744f41a.jpg",
+      "hidden": false,
+      "percent": "7.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_21": {
+      "name": "A Swordsmith's Best Friend",
+      "description": "Upgrade weapons 30 times in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/ab0f71fe8317fa14fe762c10a16cca4457f57520.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/1c9ee39da659ee593d26d6709d880095fdabd93b.jpg",
+      "hidden": false,
+      "percent": "0.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_22": {
+      "name": "Local Hero",
+      "description": "Raise the level of a town by one in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/c2e11e4937b8215630733a06d05cb6280e514894.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/c85a89515b810504024938c9a86450d9c320ef82.jpg",
+      "hidden": false,
+      "percent": "20.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_23": {
+      "name": "Pioneer of Prosperity",
+      "description": "Raise the level of four towns in Libra of Soul to their max.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/5bb5ad9548e4aedd3ba29fa3982b81447d271de2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/6c0bbe060dcdc4c330d3389a55b9180b8c987f59.jpg",
+      "hidden": false,
+      "percent": "3.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_24": {
+      "name": "The Hunters Become the Hunted",
+      "description": "Complete 30 \"Astral Fissure Sealing\" missions in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/aec3816c47b48ba9828dfb561e85c18ed73418fa.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/1468d60ab1bb37080e94a317af2b0a9ee2038f9e.jpg",
+      "hidden": false,
+      "percent": "1.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_25": {
+      "name": "Globetrotter",
+      "description": "Travel a total distance equal to three trips around the Earth while exploring in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/9eb549ebd0500bfa7859e81335437936a31e0a2d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/72c43d26c8dbb36aa905c72c409f44c0229f6251.jpg",
+      "hidden": true,
+      "percent": "2.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_26": {
+      "name": "A Body Like Steel",
+      "description": "Reach level 50 in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/6aba7179cd13443531ca8fcb682aa5aec04a13f5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/2050848db96e97c9c46d1c9cc68d23be9f53e96c.jpg",
+      "hidden": false,
+      "percent": "6.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_27": {
+      "name": "Master of Style by a Mile",
+      "description": "Defeat an Ancient in Libra of Soul.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/5cc352b651d529f5f57517747140abf246362b28.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/0315d77298f7dcb16c175f8aaabf1a25f0793e49.jpg",
+      "hidden": false,
+      "percent": "3.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_29": {
+      "name": "The Memories of Those Who Came Before",
+      "description": "Use Soul Points to unlock 10 entries in the Museum.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/3646b026c5a7b621ce9f8bdf978881d2835624f8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/9bcc9737c0042974107e4daf00a75de0e18af1b5.jpg",
+      "hidden": false,
+      "percent": "2.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_30": {
+      "name": "Sharp Blade, Sharper Skills",
+      "description": "Turn on standby and get matched with another player while in Training mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/b2a5fd006366e7aee0f2389701ea7feb1f07eeac.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/ff4b6a5853ac9aee0069df7ddeeb222b8772928e.jpg",
+      "hidden": false,
+      "percent": "3.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_31": {
+      "name": "The First Step on the Path to Greatness",
+      "description": "Complete Arcade mode for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/160121ebac36624c1c20a6ea48258492ebf4214b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/1258908f514cc33fe5cba930b98ee5a797b7e1d6.jpg",
+      "hidden": false,
+      "percent": "31.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_32": {
+      "name": "Keep Your Eye on the Gold",
+      "description": "Get a gold rating in Arcade mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/d9e6884be5295f2a86a5e2b49cf6e128efa1bc02.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/9176eee6da509fc3658b6cebe0d248c2a585aa51.jpg",
+      "hidden": false,
+      "percent": "4.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_33": {
+      "name": "Glory Beckons",
+      "description": "Unlock Legendary difficulty in Arcade mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/c88c680307d226df43cc81f4481001ae22af2625.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/87ac14602fee3f282bd1cfc54550231305dd5edc.jpg",
+      "hidden": true,
+      "percent": "4.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_34": {
+      "name": "All Journeys Start with a Single Step",
+      "description": "Play a ranked match.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/adc31b3462bf678a22183f4bee1fc1e3b8e931f3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/5d02db624c2419e2fa54d66dbe92bf73a6b15ab2.jpg",
+      "hidden": false,
+      "percent": "12.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_35": {
+      "name": "No Sweeter Taste than Victory",
+      "description": "Win five ranked matches.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/cd3cf32b51ffa7b8953eaf065e583a27f336b0af.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/c6d236bb4f1f9fec75ffedb45d5f47635ae16fcf.jpg",
+      "hidden": false,
+      "percent": "6.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_36": {
+      "name": "The Only Way Is Up",
+      "description": "Win five casual matches.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/d1ed9a3e83ea4a604e2b8fe2f4e2bb0996e112b4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/c8e4e01e9f961f5e99b13df42da8105049ed36ad.jpg",
+      "hidden": false,
+      "percent": "17.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_37": {
+      "name": "A Hero Is Born",
+      "description": "Fight 10 matches online with a character made in Character Creation.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/6345a09e27ac72b5c350f7c532714bb771aaf7a5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/ffb954158dbd4538a12d4375302e2eefe3c926c4.jpg",
+      "hidden": false,
+      "percent": "11.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_38": {
+      "name": "The Battlefield Beckons",
+      "description": "Fight 30 battles online.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/6fec93e1ad1142e1cef19db50ec28119d1659f1a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/36fe777ff895ecb166707e2aa07fbe6d0d5aa62b.jpg",
+      "hidden": false,
+      "percent": "13.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_39": {
+      "name": "An Unquenchable Thirst for Battle",
+      "description": "Fight 50 battles online.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/346e0a5633a3144bbcc647d45c9e5910d6b23cad.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/84adcbe55ebbbfa7c1ecbb30dc051e80bf1e16ee.jpg",
+      "hidden": false,
+      "percent": "10.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_41": {
+      "name": "Untouchable",
+      "description": "Achieve 15 perfect victories. (Must be outside of Training mode.)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/8d1ec0e3cef18b9f5309b79fc32639707022d435.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/bc0f3e8c157bec0745536b7a9a449da3a126c567.jpg",
+      "hidden": false,
+      "percent": "26.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_42": {
+      "name": "Critically Acclaimed",
+      "description": "Land 20 critical edges. (Must be outside of Training mode.)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/f02c660e117d50433bcd945a634ff529b674abb9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/d7e5cc751281e55e2ffd3ec20d794dfcfea9f249.jpg",
+      "hidden": false,
+      "percent": "38.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_43": {
+      "name": "Deadly Precision",
+      "description": "Land 10 lethal hits. (Must be outside of Training mode.)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/b73dfcc44d013dba935037575d7c29e434a8cce9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/a91aa71b908919a04b87a6c9569ef75c61eeb047.jpg",
+      "hidden": false,
+      "percent": "37.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_44": {
+      "name": "Making an Impact",
+      "description": "Land 20 guard impacts. (Must be outside of Training mode.)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/39cdf235967c9c7f28b7793d90b38c07ec8257ba.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/b725a3aa06048e0186e5833146ca8a1dab0a66bf.jpg",
+      "hidden": false,
+      "percent": "21.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_45": {
+      "name": "May the Best Warrior Win (That Is, Me)",
+      "description": "Win 30 reversal edge clashes using A, B, or K. (Must be outside of Training mode.)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/0efdbaf83ce58fd5f611f9a8aefddd42e6e37c48.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/b42202ac7f4d5ec15de367a2ff9223b5e2459d2f.jpg",
+      "hidden": false,
+      "percent": "30.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_46": {
+      "name": "The Power Within",
+      "description": "Perform soul charge techniques 20 times. (Must be outside of Training mode.)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/b68725e2f6f64945882977e87570727d22dddd32.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/e64427254c8f6a5e74c4dcbd29661c47c9b779a9.jpg",
+      "hidden": false,
+      "percent": "20.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_47": {
+      "name": "Boundary Issues",
+      "description": "Knock your opponent out of the ring 20 times. (Must be outside of Training mode.)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/c30cacedd837e66f5545fd1797fd0de1e1924ca7.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/b5b5e47501cdad2b0f004a9787e99c59820829d9.jpg",
+      "hidden": false,
+      "percent": "19.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_48": {
+      "name": "Breaking the Ice",
+      "description": "Stop five guard impacts or reversal edges with a break attack. (Must be outside of Training mode.)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/198072fcaff3ba4a968da4928733be2dcc0d1af9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/3ba18e34f65398310320959aee549d1099ced644.jpg",
+      "hidden": false,
+      "percent": "24.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_49": {
+      "name": "Bull in a China Shop",
+      "description": "Break all your opponent's equipment five times. (Must be outside of Training mode.)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/bf32e9bcdc143b761fe25977f1a67e9808077a66.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/db7d284201798e4f9f9e722f764230434317ccd4.jpg",
+      "hidden": true,
+      "percent": "16.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_50": {
+      "name": "Assault and Battery",
+      "description": "Land three lethal hits with Astaroth using \"Rending Torment.\" (Must be outside of Training mode.)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/9906b64d99ad4dcfe176ca79557709d77fdc7bcd.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/b57906d7fbd21a811f32eddc682988bda4d704aa.jpg",
+      "hidden": false,
+      "percent": "2.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_51": {
+      "name": "Chasing Shadows",
+      "description": "Perform \"Steed of the Night\" with Grøh 10 times. (Must be outside of Training mode.)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/f8bd7f1730ed5ad951901134cf94735d10dacc9e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/791b04d9d96531e3e25b4959be8c98ec25d34a8b.jpg",
+      "hidden": false,
+      "percent": "3.7",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

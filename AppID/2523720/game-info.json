@@ -1,0 +1,514 @@
+{
+  "appid": "2523720",
+  "name": "Gears of War: Reloaded",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2523720/2ba5d8203b18c38fb2d10b14e92a285a850f08ab/header.jpg?t=1757024702",
+  "achievements": {
+    "PRISON_BREAKOUT": {
+      "name": "Prison Breakout",
+      "description": "Complete tutorial path on any difficulty",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/0f01d215ad9cef22e7852f13122bda69716d5ba5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/0f01d215ad9cef22e7852f13122bda69716d5ba5.jpg",
+      "hidden": false,
+      "percent": "82.5",
+      "group": "Base Game"
+    },
+    "WELCOME_DELTA_SQUAD": {
+      "name": "Welcome to Delta Squad",
+      "description": "Act 1 Ch 1/8 Escape from the Slab",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/8f36afba27769dc2cf84d02b4a98b985b1405e7d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/8f36afba27769dc2cf84d02b4a98b985b1405e7d.jpg",
+      "hidden": false,
+      "percent": "81.4",
+      "group": "Base Game"
+    },
+    "COLE_TRAIN": {
+      "name": "Cole? As In Cole Train?",
+      "description": "Act 1 Ch 6/8 Rescue Augustus Cole from the House of Sovereigns",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/c410fe7c5f624955dc5ae5e97653d1ad10fcf5c6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/c410fe7c5f624955dc5ae5e97653d1ad10fcf5c6.jpg",
+      "hidden": false,
+      "percent": "64.3",
+      "group": "Base Game"
+    },
+    "GROUP_HUG": {
+      "name": "Yeah, Yeah, Group Hug",
+      "description": "Act 1 Ch 7/8 Rescue Damon Baird from the Tomb of the Unknown",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/346b373adc15677543eac4c412f01ff2c3ddcd69.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/346b373adc15677543eac4c412f01ff2c3ddcd69.jpg",
+      "hidden": false,
+      "percent": "60.0",
+      "group": "Base Game"
+    },
+    "LOVE_LIKE_A_TRUCK": {
+      "name": "My Love for You Is Like a Truck",
+      "description": "Act 1 Ch 8/8 Kill the Berserker in the Tomb of the Unknown",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/91499a3a2b72a0d68abbc7c1c33305ac4367de92.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/91499a3a2b72a0d68abbc7c1c33305ac4367de92.jpg",
+      "hidden": false,
+      "percent": "56.6",
+      "group": "Base Game"
+    },
+    "NO_MORE_FAVORS": {
+      "name": "No More Favors",
+      "description": "Act 2 Ch 2/8 Make a deal with Franklin",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/d75da5d04c31d1729de6b37578091c9e7fdac24b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/d75da5d04c31d1729de6b37578091c9e7fdac24b.jpg",
+      "hidden": false,
+      "percent": "51.6",
+      "group": "Base Game"
+    },
+    "LIGHTS_ACTION": {
+      "name": "Lights, Action!",
+      "description": "Act 2 Ch 4/8 Use the spotlight as a protection from the Kryll",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/4e578b7091836c0f3a1848079bc83b6aa96f434f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/4e578b7091836c0f3a1848079bc83b6aa96f434f.jpg",
+      "hidden": false,
+      "percent": "48.5",
+      "group": "Base Game"
+    },
+    "TAKING_LAVERNE": {
+      "name": "Taking Laverne For a Ride",
+      "description": "Act 2 Ch 6/8 Get the Junker at Chap's gas station",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/35a94f505f62a05d55e2872b99cd0288181f64a0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/35a94f505f62a05d55e2872b99cd0288181f64a0.jpg",
+      "hidden": false,
+      "percent": "47.5",
+      "group": "Base Game"
+    },
+    "BIGGEST_EHOLE": {
+      "name": "The Biggest E-Hole",
+      "description": "Act 2 Ch 8/8 Defend Stranded Settlement and head for the Lethia Imulsion Factory",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/5e8b65bf7d6bbd577ba181c841c03e1d5b588a6f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/5e8b65bf7d6bbd577ba181c841c03e1d5b588a6f.jpg",
+      "hidden": false,
+      "percent": "46.7",
+      "group": "Base Game"
+    },
+    "SMELL_GOOD_TOO": {
+      "name": "Smell Good Too",
+      "description": "Act 3 Ch 2/6 Reunite with Baird and Cole inside the Imulsion Factory",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/2f8b0f530be0eeed099c3465107d602bc631cf5e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/2f8b0f530be0eeed099c3465107d602bc631cf5e.jpg",
+      "hidden": false,
+      "percent": "44.1",
+      "group": "Base Game"
+    },
+    "GO_TIME_SHOW_TIME": {
+      "name": "Go Time, Show Time",
+      "description": "Act 3 Ch 4/6 Descend with Delta into the mines",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/655e7afa68eb05d56a751a8fda0298d2cb635498.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/655e7afa68eb05d56a751a8fda0298d2cb635498.jpg",
+      "hidden": false,
+      "percent": "43.1",
+      "group": "Base Game"
+    },
+    "BROKEN_FINGERS": {
+      "name": "Broken Fingers",
+      "description": "Act 3 Ch 5/6 Kill the Corpser",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/f1c5311aa25ca8842f6c1c5f592c6da7a3c0e9b4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/f1c5311aa25ca8842f6c1c5f592c6da7a3c0e9b4.jpg",
+      "hidden": false,
+      "percent": "41.8",
+      "group": "Base Game"
+    },
+    "LETHAL_ACOUSTICS": {
+      "name": "Lethal Acoustics",
+      "description": "Act 3 Ch 6/6 Deploy the Sonic Resonator",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/1493cac6b9a45207c123137a1b808afee0d62d9b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/1493cac6b9a45207c123137a1b808afee0d62d9b.jpg",
+      "hidden": false,
+      "percent": "41.0",
+      "group": "Base Game"
+    },
+    "I_CAN_SEE_YOU": {
+      "name": "I Can See You!",
+      "description": "Spot 100 enemies ending in a kill in Versus",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/2382d092582df77b4eeeb962a4a5b04c501c4202.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/2382d092582df77b4eeeb962a4a5b04c501c4202.jpg",
+      "hidden": false,
+      "percent": "1.8",
+      "group": "Base Game"
+    },
+    "RAVEN_DOWN": {
+      "name": "Raven Down",
+      "description": "Act 4 Ch 1/6 Find the downed chopper with Delta squad",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/b1c1edcfa6cc6f14c55518c1677f4954b884b6c9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/b1c1edcfa6cc6f14c55518c1677f4954b884b6c9.jpg",
+      "hidden": false,
+      "percent": "39.0",
+      "group": "Base Game"
+    },
+    "FRY_UP_GREENS": {
+      "name": "Fry Up With A Side Of Greens",
+      "description": "Act 4 Ch 2/6 Kill the Berserker in the Conservatory",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/93c71fa2cd8e949b8bf4d43692da874add3fa10b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/93c71fa2cd8e949b8bf4d43692da874add3fa10b.jpg",
+      "hidden": false,
+      "percent": "38.3",
+      "group": "Base Game"
+    },
+    "KNOW_PLACE_LIKE_HOME": {
+      "name": "Know Place Like Home",
+      "description": "Act 4 Ch 6/6 Discover Adam's secret lab",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/1c3b9fc1078508eb8f1424275f10cff881debcbc.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/1c3b9fc1078508eb8f1424275f10cff881debcbc.jpg",
+      "hidden": false,
+      "percent": "36.8",
+      "group": "Base Game"
+    },
+    "YEEEEHAAAAA": {
+      "name": "YEEEEHAAAAA!",
+      "description": "Act 4 Ch 6/6 Escape from the Brumak",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/851319b0acebd1928cca92c3d8f9ef7dec881f96.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/851319b0acebd1928cca92c3d8f9ef7dec881f96.jpg",
+      "hidden": false,
+      "percent": "36.4",
+      "group": "Base Game"
+    },
+    "POWER_UP": {
+      "name": "Power Up",
+      "description": "Act 5 Ch 2/8 Restore power to the bridge",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/cf4b4326613ffc9957e66edf57b4e4405a9ffa73.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/cf4b4326613ffc9957e66edf57b4e4405a9ffa73.jpg",
+      "hidden": false,
+      "percent": "34.9",
+      "group": "Base Game"
+    },
+    "MARCUS_IS_THAT_YOU": {
+      "name": "Marcus? Is That You?",
+      "description": "Act 5 Ch 3/8 Restore communications with Control",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/40058dc23e9098865d5026612a01f02c63245a4d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/40058dc23e9098865d5026612a01f02c63245a4d.jpg",
+      "hidden": false,
+      "percent": "34.3",
+      "group": "Base Game"
+    },
+    "SHOCK_THERAPY": {
+      "name": "Shock Therapy",
+      "description": "Act 5 Ch 5/8 Kill the Brumak",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/7325ae3e6a18d875daa769afa846b38f46234b21.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/7325ae3e6a18d875daa769afa846b38f46234b21.jpg",
+      "hidden": false,
+      "percent": "33.5",
+      "group": "Base Game"
+    },
+    "ALL_ABOARD": {
+      "name": "All Aboard! Uh… We're Aboard!",
+      "description": "Act 5 Ch 6/8 Board the Imulsion bound train with the Lightmass Bomb",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/4e4db2b55f3f74b3ada4b6a6d62460284dd7c806.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/4e4db2b55f3f74b3ada4b6a6d62460284dd7c806.jpg",
+      "hidden": false,
+      "percent": "33.2",
+      "group": "Base Game"
+    },
+    "DISH_SERVED_COLD": {
+      "name": "A Dish Best Served Cold",
+      "description": "Act 5 Ch 8/8 Defeat General Ram",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/fe6739f6753c7a03517bf177e57e1e4b12b04656.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/fe6739f6753c7a03517bf177e57e1e4b12b04656.jpg",
+      "hidden": false,
+      "percent": "31.5",
+      "group": "Base Game"
+    },
+    "MERCENARY": {
+      "name": "Mercenary",
+      "description": "Complete all acts on Casual Difficulty",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/164d077df07d5c53836db7d6313696928500ae8d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/164d077df07d5c53836db7d6313696928500ae8d.jpg",
+      "hidden": false,
+      "percent": "30.9",
+      "group": "Base Game"
+    },
+    "CLASSIC_MERCENARY": {
+      "name": "Classic Mercenary",
+      "description": "Complete all acts on Normal Difficulty",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/81e1c5ed3624b631ba8ba396c3574a938f455915.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/81e1c5ed3624b631ba8ba396c3574a938f455915.jpg",
+      "hidden": false,
+      "percent": "27.7",
+      "group": "Base Game"
+    },
+    "SOLDIER": {
+      "name": "Soldier",
+      "description": "Complete all acts on Hardcore Difficulty",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/e374b1a740b9c0b2f026aedde95a1603d5a55e9d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/e374b1a740b9c0b2f026aedde95a1603d5a55e9d.jpg",
+      "hidden": false,
+      "percent": "13.3",
+      "group": "Base Game"
+    },
+    "COMMANDO": {
+      "name": "Commando",
+      "description": "Complete all acts on Insane Difficulty",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/b981eab2c31ea02fe93fd1eda33e551cc795d52f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/b981eab2c31ea02fe93fd1eda33e551cc795d52f.jpg",
+      "hidden": false,
+      "percent": "7.0",
+      "group": "Base Game"
+    },
+    "TIME_TO_REMEMBER": {
+      "name": "Time to Remember",
+      "description": "Recover 11 COG tags",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/cb521cae0ef49350d52d627290d9b2a6bac16544.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/cb521cae0ef49350d52d627290d9b2a6bac16544.jpg",
+      "hidden": false,
+      "percent": "37.7",
+      "group": "Base Game"
+    },
+    "HONOR_BOUND": {
+      "name": "Honor-Bound",
+      "description": "Recover 22 COG tags",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/d8742058023b6c554100eca136b920f05383bbd0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/d8742058023b6c554100eca136b920f05383bbd0.jpg",
+      "hidden": false,
+      "percent": "16.3",
+      "group": "Base Game"
+    },
+    "FOR_THE_FALLEN": {
+      "name": "For the Fallen",
+      "description": "Recover all 33 COG tags",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/b4bdf98e63c293854ed47f61001e92d3a5c11b22.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/b4bdf98e63c293854ed47f61001e92d3a5c11b22.jpg",
+      "hidden": false,
+      "percent": "4.3",
+      "group": "Base Game"
+    },
+    "ZEN_AND_ART": {
+      "name": "Zen and the Art of Reloading",
+      "description": "Perform 25 perfect active reloads",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/2200a9230ec34947d3f3be17f1aac069aed3ef85.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/2200a9230ec34947d3f3be17f1aac069aed3ef85.jpg",
+      "hidden": false,
+      "percent": "63.5",
+      "group": "Base Game"
+    },
+    "ZEN_AND_ART_2": {
+      "name": "Zen and the Art Part 2",
+      "description": "Perform 5 perfect active reloads in a row",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/b0ff5780323210ad7c2dd76a4e4703d9060b4e7a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/b0ff5780323210ad7c2dd76a4e4703d9060b4e7a.jpg",
+      "hidden": false,
+      "percent": "63.4",
+      "group": "Base Game"
+    },
+    "CLUSTERLUCK": {
+      "name": "Clusterluck",
+      "description": "Kill 3 enemies at once 10 different times",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/db04b9c5e784e647aaf30cf0d1b42fd266e6a254.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/db04b9c5e784e647aaf30cf0d1b42fd266e6a254.jpg",
+      "hidden": false,
+      "percent": "2.0",
+      "group": "Base Game"
+    },
+    "DOM_CURIOUS": {
+      "name": "Dom-curious",
+      "description": "Complete 1 chapter in co-op",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/c00a47ea91ec4ea2a0fe2fb0323d18352ddb4907.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/c00a47ea91ec4ea2a0fe2fb0323d18352ddb4907.jpg",
+      "hidden": false,
+      "percent": "26.3",
+      "group": "Base Game"
+    },
+    "DOMINATION": {
+      "name": "Domination",
+      "description": "Complete 10 different chapters in co-op",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/78dccb005e44606c568e24888d633c4700016cca.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/78dccb005e44606c568e24888d633c4700016cca.jpg",
+      "hidden": false,
+      "percent": "20.4",
+      "group": "Base Game"
+    },
+    "CANT_QUIT_YOU_DOM": {
+      "name": "I Can't Quit You Dom ",
+      "description": "Complete all acts in co-op",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/af7682d9dfd0d9d31ef205ac6c347eeb9593fca5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/af7682d9dfd0d9d31ef205ac6c347eeb9593fca5.jpg",
+      "hidden": false,
+      "percent": "12.4",
+      "group": "Base Game"
+    },
+    "BROTHERS_TO_THE_END": {
+      "name": "Brothers To The End",
+      "description": "Defeat General RAAM in co-op on Insane without either player being DBNO",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/56b2aabf23b0f24858a63c823560f6108048474e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/56b2aabf23b0f24858a63c823560f6108048474e.jpg",
+      "hidden": false,
+      "percent": "2.8",
+      "group": "Base Game"
+    },
+    "G_READER": {
+      "name": "G-reader",
+      "description": "Read one full comic",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/2e007e4e7a1c4fdfb604bbca725cfd406b44b48d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/2e007e4e7a1c4fdfb604bbca725cfd406b44b48d.jpg",
+      "hidden": false,
+      "percent": "7.9",
+      "group": "Base Game"
+    },
+    "DONT_DIE_ON_ME": {
+      "name": "Don't You Die On Me",
+      "description": "Revive 100 teammates in Versus multiplayer",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/649299b39c7d89e22fee907aa4ad59845f63f463.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/649299b39c7d89e22fee907aa4ad59845f63f463.jpg",
+      "hidden": false,
+      "percent": "1.9",
+      "group": "Base Game"
+    },
+    "REMEMBER_YOUR_FIRST": {
+      "name": "Always Remember Your First",
+      "description": "Finish playing a Versus match",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/40437877ecd9a66ff49fbf68fc83804f45c8d10a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/40437877ecd9a66ff49fbf68fc83804f45c8d10a.jpg",
+      "hidden": false,
+      "percent": "26.1",
+      "group": "Base Game"
+    },
+    "DONT_HATE_THE_PLAYER": {
+      "name": "Don't Hate the Player",
+      "description": "Finish with the highest points in a Versus match",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/8a795209a12f935983513ec95add0ed49f76f4b5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/8a795209a12f935983513ec95add0ed49f76f4b5.jpg",
+      "hidden": false,
+      "percent": "10.3",
+      "group": "Base Game"
+    },
+    "MIX_IT_UP": {
+      "name": "Mix It Up",
+      "description": "Win a match in every Versus game type",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/d1de428d6adf8d31607ea7c41c98223213a3975e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/d1de428d6adf8d31607ea7c41c98223213a3975e.jpg",
+      "hidden": false,
+      "percent": "1.4",
+      "group": "Base Game"
+    },
+    "AROUND_THE_WORLD": {
+      "name": "Around the World",
+      "description": "Win a match in every Versus map",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/49c2f4c4ef919919fe4411eb42903d3d797e5c96.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/49c2f4c4ef919919fe4411eb42903d3d797e5c96.jpg",
+      "hidden": false,
+      "percent": "1.7",
+      "group": "Base Game"
+    },
+    "CANT_TOUCH_ME": {
+      "name": "Can't Touch Me",
+      "description": "Win 10 Versus matches without losing a round",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/e65372b0caceca72de0496202b968925c5a1081a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/e65372b0caceca72de0496202b968925c5a1081a.jpg",
+      "hidden": false,
+      "percent": "6.8",
+      "group": "Base Game"
+    },
+    "SERIOUSLY": {
+      "name": "Seriously ... ",
+      "description": "Kill 10,000 people in Versus matches",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/56d6de41f518ee36087deaab6c86d9c6b34770a4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/56d6de41f518ee36087deaab6c86d9c6b34770a4.jpg",
+      "hidden": false,
+      "percent": "0.9",
+      "group": "Base Game"
+    },
+    "THIS_IS_ANNEX": {
+      "name": "THIS! IS! ANNEX!",
+      "description": "Complete 100 matches in ring-based game types online and capture 3 objectives in each match",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/fbaca166755f807f91988568913e76e5c8c685ba.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/fbaca166755f807f91988568913e76e5c8c685ba.jpg",
+      "hidden": false,
+      "percent": "1.3",
+      "group": "Base Game"
+    },
+    "NUB_PWNER": {
+      "name": "Nub Pwner",
+      "description": "Win 20 rounds in ring-based game types online by shutting out the opposing team",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/686b7187e44940503277611f860fca807b269d67.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/686b7187e44940503277611f860fca807b269d67.jpg",
+      "hidden": false,
+      "percent": "1.1",
+      "group": "Base Game"
+    },
+    "CQC": {
+      "name": "CQC",
+      "description": "Win 25 matches in Boxes",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/3d0d3792a1d21c0285e1b0e4b18b202b9ee3b638.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/3d0d3792a1d21c0285e1b0e4b18b202b9ee3b638.jpg",
+      "hidden": false,
+      "percent": "1.2",
+      "group": "Base Game"
+    },
+    "LEVEL5": {
+      "name": "Level 5",
+      "description": "Reach Level 5",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/d90c472b2ce4fe1e69c62ebcbc7bcbae168c1ee0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/d90c472b2ce4fe1e69c62ebcbc7bcbae168c1ee0.jpg",
+      "hidden": false,
+      "percent": "21.0",
+      "group": "Base Game"
+    },
+    "LEVEL10": {
+      "name": "Level 10",
+      "description": "Reach Level 10",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/fb28060107b73937b5c498ed6c12497107b08fd3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/fb28060107b73937b5c498ed6c12497107b08fd3.jpg",
+      "hidden": false,
+      "percent": "16.2",
+      "group": "Base Game"
+    },
+    "LEVEL25": {
+      "name": "Level 25",
+      "description": "Reach Level 25",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/04bc86572a26fbcde75cddd07b71a414436079b5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/04bc86572a26fbcde75cddd07b71a414436079b5.jpg",
+      "hidden": false,
+      "percent": "9.1",
+      "group": "Base Game"
+    },
+    "REUP": {
+      "name": "Re-up",
+      "description": "Reach Level 100 and re-up",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/6562d9d316d91abc2a79e4f7d997fc4f2c22c9a6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/6562d9d316d91abc2a79e4f7d997fc4f2c22c9a6.jpg",
+      "hidden": false,
+      "percent": "1.7",
+      "group": "Base Game"
+    },
+    "HANDYMAN": {
+      "name": "Handyman",
+      "description": "Kill an enemy with every weapon in Versus",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/df26d36b6a81a42a0deaa3467b2f41d9d3d675eb.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/df26d36b6a81a42a0deaa3467b2f41d9d3d675eb.jpg",
+      "hidden": false,
+      "percent": "2.3",
+      "group": "Base Game"
+    },
+    "GIMME_SOME_SKIN": {
+      "name": "Gimme Some Skin",
+      "description": "Play one Versus Match with a Custom Weapon Skin",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/6366624e84baff12cf5b05dc72c48f65f50eb744.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/6366624e84baff12cf5b05dc72c48f65f50eb744.jpg",
+      "hidden": false,
+      "percent": "23.2",
+      "group": "Base Game"
+    },
+    "BETTER_LATE_THAN_NEVER": {
+      "name": "Better Late Than Never",
+      "description": "Win 25 matches in Team Deathmatch ",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/9a05afa39b015f7ee5d3f7e3a508e2139ccadd5d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/9a05afa39b015f7ee5d3f7e3a508e2139ccadd5d.jpg",
+      "hidden": false,
+      "percent": "3.3",
+      "group": "Base Game"
+    },
+    "WHACK_A_GRUB": {
+      "name": "Whack-A-Grub",
+      "description": "Close all 4 e-holes around the fountain in Fish in a Barrel without any Locust fully emerging",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/0bde986d7a1b90fcfd9abc5de1b880016c9d2d54.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/0bde986d7a1b90fcfd9abc5de1b880016c9d2d54.jpg",
+      "hidden": false,
+      "percent": "10.3",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

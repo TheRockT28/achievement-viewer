@@ -1,0 +1,478 @@
+{
+  "appid": "1946700",
+  "name": "Layers of Fear",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1946700/ef7fe3781df901152466637907c583426c5ff473/header.jpg?t=1773944498",
+  "achievements": {
+    "piece_of_story": {
+      "name": "A piece of the story",
+      "description": "Collect a piece of the story",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/95152076554120c662d1a7e1d40964c92e04842b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/e61f353314035896f5ade23fd65a063145292f2f.jpg",
+      "hidden": false,
+      "percent": "81.3",
+      "group": "Base Game"
+    },
+    "something_important": {
+      "name": "Something important",
+      "description": "Collect an item",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/dad2fb6be0c9b48d4efa28eab2c33919dab84fa5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/7992cec8125c3ef89c58b68a3bac9631240be1c3.jpg",
+      "hidden": false,
+      "percent": "93.7",
+      "group": "Base Game"
+    },
+    "face_your_fears": {
+      "name": "Face your fears",
+      "description": "See your enemy and fail",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/aec9a81ed95f6073dddf382b1f92becc7e1bec6e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/1b4d384746f6f8e5af9d7d43d65a269aaea6517c.jpg",
+      "hidden": false,
+      "percent": "45.9",
+      "group": "Base Game"
+    },
+    "do_not_look": {
+      "name": "Refuse to look",
+      "description": "Avoid your enemy",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/4f52ce5910c51ce55133e438cafaffe7d3a8a59d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/55567e272f0e6f0ebc88f65902224f51acec91d0.jpg",
+      "hidden": false,
+      "percent": "55.1",
+      "group": "Base Game"
+    },
+    "earn_all_trophies": {
+      "name": "The whole story",
+      "description": "Earn all trophies",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/b0a6b71ee42a22f93047feac9f38d82cb6443383.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/58f88ef2f457d29d71faf2f02735258daf20d275.jpg",
+      "hidden": false,
+      "percent": "1.2",
+      "group": "Base Game"
+    },
+    "covered_up_for_a_reason": {
+      "name": "It's covered up for a reason",
+      "description": "Get working on your Magnum Opus",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/40ba6168c82f7ac5770be76e3bbbdb5aa6c3277e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/098aca20a3c472fc78bd6875c3a450e30a02ce42.jpg",
+      "hidden": false,
+      "percent": "78.6",
+      "group": "Base Game"
+    },
+    "find_one_rat_sketch": {
+      "name": "The artist’s impression",
+      "description": "Collect a rat sketch",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/2e0ae220ef83eb7cd01693435851fca626f27dc7.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/f9bf930ae5a12339cff2ba59611dd6640ea07b34.jpg",
+      "hidden": false,
+      "percent": "67.5",
+      "group": "Base Game"
+    },
+    "find_most_of_rat_sketches": {
+      "name": "You might have a problem",
+      "description": "Gather 12 drawings of the rodents",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/7d6d7e312bbd437262359b65c1921209ab23853a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/a6ad4d69d1c106ecce7a1196865f53b646a15f76.jpg",
+      "hidden": false,
+      "percent": "3.0",
+      "group": "Base Game"
+    },
+    "find_one_memento": {
+      "name": "Scraps of love",
+      "description": "Find a memento of your family",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/11ae0a6a923a69e0cd6cf8d817332d5f55d2754c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/80c94813974037b42e2c48a66f2f881fb4d3653a.jpg",
+      "hidden": false,
+      "percent": "72.4",
+      "group": "Base Game"
+    },
+    "find_most_of_family_mementos": {
+      "name": "Immortalized in my heart",
+      "description": "Gather 12 family mementos",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/5694861483c40e1ac9e77b965e0772a89e7c75a8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/0cd3e7b26d2a21d10bc35696a00ef65385b89434.jpg",
+      "hidden": false,
+      "percent": "4.2",
+      "group": "Base Game"
+    },
+    "whispers_long_forgotten": {
+      "name": "Whispers long forgotten",
+      "description": "Gather 42 whisper items",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/2c884c14248ad7dd6deba5b493555d89cf297288.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/c9d0874fb6b3c7f389d6cf8b78d1e3657e8fc39a.jpg",
+      "hidden": false,
+      "percent": "34.8",
+      "group": "Base Game"
+    },
+    "dial_911": {
+      "name": "It was worth a try",
+      "description": "Dial 911",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/66dacffc6fcc17982c8e788d0178b15be0104d47.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/634592e686007206847500da93d6a30f50126978.jpg",
+      "hidden": false,
+      "percent": "6.1",
+      "group": "Base Game"
+    },
+    "self_preservation": {
+      "name": "Instinct of self-preservation",
+      "description": "Heed the warning",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/c7b8f51214dfd75aeabbdc194b06df4983e512d6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/cfd0fc6d834089498b627d23e5c4f5c305c47d1a.jpg",
+      "hidden": false,
+      "percent": "12.7",
+      "group": "Base Game"
+    },
+    "wanderer": {
+      "name": "Wanderer",
+      "description": "Take a thousand steps",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/510b828c93bb0d7be7bfece1867a368f01f71b34.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/e4268b83c57cb6e24f23ad79952f1faf8706b708.jpg",
+      "hidden": false,
+      "percent": "76.1",
+      "group": "Base Game"
+    },
+    "finished_it": {
+      "name": "Finished it",
+      "description": "Finish the Magnum Opus",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/396a67b2975e6164d7c08a2fd3306761af75a578.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/33e415965f8f393f6d444d31b36c4120967c8e42.jpg",
+      "hidden": false,
+      "percent": "34.5",
+      "group": "Base Game"
+    },
+    "letting_go": {
+      "name": "Letting Go",
+      "description": "Break the loop.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/a70ab6e31d346dba25cc4ff09eeabfeee1b22a7f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/ee668b4571e3e03f2385cfef12eb3f1f17aecfa6.jpg",
+      "hidden": false,
+      "percent": "1.8",
+      "group": "Base Game"
+    },
+    "lights_camera_action": {
+      "name": "Lights, Camera, Action!",
+      "description": "Begin shooting your movie",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/7979a70a71a0e7b7605d1ad0b4c3d18731134abd.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/771361310b035a4c54b1b92936e542085b6ed4fe.jpg",
+      "hidden": false,
+      "percent": "22.7",
+      "group": "Base Game"
+    },
+    "find_one_poster": {
+      "name": "Debut",
+      "description": "Find your first movie poster",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/744d4fdd2a9c8d03cef643cdda22e8f03da2b27e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/b7ca8df055d10a207814a66e6b9f99db605e33e8.jpg",
+      "hidden": false,
+      "percent": "21.5",
+      "group": "Base Game"
+    },
+    "collect_most_of_posters": {
+      "name": "Body of Work",
+      "description": "Bring 11 movie posters to your cabin",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/1eb6a9ec1679f469f43a51eea7d9297654206ee3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/6b7464b6f0568c41d233bedb330413939b6bf83e.jpg",
+      "hidden": false,
+      "percent": "11.4",
+      "group": "Base Game"
+    },
+    "find_one_photo": {
+      "name": "A Slice of Life",
+      "description": "Find your first photo slide",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/0a62e11d026ba0cc70c18d6b119f65cb7d42f3a4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/87d109253c460260542a1341055881df89bf419c.jpg",
+      "hidden": false,
+      "percent": "21.7",
+      "group": "Base Game"
+    },
+    "view_most_of_photos": {
+      "name": "A Mosaic of Misery",
+      "description": "View 8 photo slides in your cabin",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/eb2cd9f97831ba79a3de539d0146fcdfd19e56bd.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/0d8d63cdd630569ebc91fa5b16d0e36e47b84e86.jpg",
+      "hidden": false,
+      "percent": "9.0",
+      "group": "Base Game"
+    },
+    "hear_one_interview": {
+      "name": "Sound Bite",
+      "description": "Use the phonograph",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/ba5cda20385e378342f11aa3776b252baa11cea3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/314fb555c2b5f74610183d0e402cc2db1c0e3248.jpg",
+      "hidden": false,
+      "percent": "23.2",
+      "group": "Base Game"
+    },
+    "hear_most_of_interviews": {
+      "name": "Full Scoop",
+      "description": "Listen 4 phonograph interviews",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/f864f9a1a1aadf0f4508465ab26c5cacd3c03670.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/48ca9f0dd8acb110f2c320a09925f22bea22d5ad.jpg",
+      "hidden": false,
+      "percent": "9.5",
+      "group": "Base Game"
+    },
+    "spy_one_item": {
+      "name": "Fisherman",
+      "description": "Spot something through spyglass",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/796e00d589543d49a79a86c753de22f3f2d3f4c7.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/f0ca6b545509ebb0cabc05c2405bfd1b3d051aa5.jpg",
+      "hidden": false,
+      "percent": "11.5",
+      "group": "Base Game"
+    },
+    "perfect_storm": {
+      "name": "The Perfect Storm",
+      "description": "Send out an SOS",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/63e3ab38bfcffdfa85808277094302b1045d0f49.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/8ec94f94615300cec8a8d41c6cd7e871d4b82bae.jpg",
+      "hidden": false,
+      "percent": "7.8",
+      "group": "Base Game"
+    },
+    "rocket_science": {
+      "name": "Rocket Science",
+      "description": "Journey through space without hitting a single obstacle",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/84aff56206fcfdf14121c1635e94e760d7fb5469.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/13ec84519830ba309139351df3b7e50b3b2efada.jpg",
+      "hidden": false,
+      "percent": "5.3",
+      "group": "Base Game"
+    },
+    "in_one_take": {
+      "name": "In One Take",
+      "description": "Get through the set without getting caught in the lights",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/557a67fbd5c97e807a2f72a6d50c60b40d58b2dc.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/c2f306e7f20a1bf646db7343eb3f8a145f7321e8.jpg",
+      "hidden": false,
+      "percent": "4.2",
+      "group": "Base Game"
+    },
+    "save_all_rats": {
+      "name": "Se7en Seas",
+      "description": "Save all the lost souls",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/dcf4fbeed1d7f4819b454d0befe9793d4906c589.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/e8f99d002584bb9033b8b0c91e11f5ea06bb725f.jpg",
+      "hidden": false,
+      "percent": "9.4",
+      "group": "Base Game"
+    },
+    "collect_most_of_myths": {
+      "name": "We Are Not Alone",
+      "description": "Bring 3 mysterious items to your cabin",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/bdffe82bf01600dc0ca6c8d6efaef4c926ce4585.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/978d20b8170331a8b1b02e57c5fe44dc4ad88879.jpg",
+      "hidden": false,
+      "percent": "8.5",
+      "group": "Base Game"
+    },
+    "decrypt_one_myth": {
+      "name": "You Can’t Handle the Truth",
+      "description": "Decrypt a mysterious item",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/75dcf06d9e2cab8d43598d7f137bf72de5007059.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/078ad084f52a4bc50bc09aed99c32abcc69d0bbc.jpg",
+      "hidden": false,
+      "percent": "1.7",
+      "group": "Base Game"
+    },
+    "casting_finished": {
+      "name": "Casting Finished",
+      "description": "Make the final decision",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/4e0fb345bd8895974ab371d58a486a4c10e65605.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/a6754034bfb4d2b03f8d2ca422b156d3745c1d10.jpg",
+      "hidden": false,
+      "percent": "13.3",
+      "group": "Base Game"
+    },
+    "collect_most_of_memories": {
+      "name": "I remember It Like Was Yesterday",
+      "description": "Recall 6 of your childhood memories",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/e587778a81308357bf743adbc63cf6017db39947.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/6e6d39e9fd7651292753dfd1cd024dc12f38afaa.jpg",
+      "hidden": false,
+      "percent": "13.7",
+      "group": "Base Game"
+    },
+    "assemble_puzzles": {
+      "name": "The Big Picture",
+      "description": "Assemble all the puzzle pieces",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/1c1b7083dfc8d5f8ee574fbc4674cb18b7b567ad.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/cbb442bc7f640d756023dfaa0dae28b2cc35df8c.jpg",
+      "hidden": false,
+      "percent": "3.4",
+      "group": "Base Game"
+    },
+    "preferred_parent": {
+      "name": "Preferred Parent",
+      "description": "Stuck to one parent’s side through the entirety of the quarrel vision.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/0cf6d6042c70e80414e590dd1044b42b42677a91.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/70c0b11ebed88520238277eac1545a24e9af5f72.jpg",
+      "hidden": false,
+      "percent": "7.4",
+      "group": "Base Game"
+    },
+    "sword_of_the_serpent": {
+      "name": "Sword of the Serpent",
+      "description": "Slay the evil serpent roaming the land of the fables.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/f9853c464572dde53b31b2ee190a0ecb50e10f7f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/b4491e242a237c5910be57eb14dc499fa4639f02.jpg",
+      "hidden": false,
+      "percent": "1.9",
+      "group": "Base Game"
+    },
+    "once_upon_a_time": {
+      "name": "Once Upon a Time",
+      "description": "Watch the entire Little Red Riding Hood story.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/a3aa5249165ba5932dc44bf7a262137c8b0b18cc.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/944891e3f1ca3575ff1bba0110a03887f70571a3.jpg",
+      "hidden": false,
+      "percent": "3.1",
+      "group": "Base Game"
+    },
+    "secret_ending": {
+      "name": "The Tree and the Apple",
+      "description": "Discover your true inheritance.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/67fb7e20c7c18a0080f666ea189ce91da7f52131.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/2477542f8a57e793aa8fe24d82958a76e9246f43.jpg",
+      "hidden": false,
+      "percent": "2.4",
+      "group": "Base Game"
+    },
+    "first_step": {
+      "name": "First steps",
+      "description": "Make the first step towards freedom",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/ed0b9bf05170ae699127d5aa79e08f1089aa4f27.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/11f2cc5bacea1d2eb26e80e306464febf3d5b7c8.jpg",
+      "hidden": false,
+      "percent": "15.3",
+      "group": "Base Game"
+    },
+    "breaking_free": {
+      "name": "Breaking free",
+      "description": "Break the first chain",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/7f37f4625844fcfe3d92cefc18dd5cee02ac6a9d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/4fb944ed49cbb22481499ff881d3bb7141edbd18.jpg",
+      "hidden": false,
+      "percent": "14.2",
+      "group": "Base Game"
+    },
+    "collect_items_mother": {
+      "name": "Something to think about",
+      "description": "Collect 11 items",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/0b5cc68660feacf249812082d4797c0772d8d80d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/bc520f4703b68264e3ad0e2013d5d97b40e9075a.jpg",
+      "hidden": false,
+      "percent": "12.1",
+      "group": "Base Game"
+    },
+    "do_what_you_have_to": {
+      "name": "Do what you have to",
+      "description": "Find something to hold her back",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/ab90aedb6d9617593064e6645e5dea946a79dd77.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/e942fa92ff1ae73aec725b266bd97e071971f045.jpg",
+      "hidden": false,
+      "percent": "61.4",
+      "group": "Base Game"
+    },
+    "another_perspective": {
+      "name": "Another Perspective",
+      "description": "Find something to hold it back",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/baf69cc097eacba487d0d390b8a5449b53ac4088.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/65bff32a0f5e622d96a3cdecee51c56255efeeed.jpg",
+      "hidden": false,
+      "percent": "21.4",
+      "group": "Base Game"
+    },
+    "heavy_burden": {
+      "name": "Heavy Burden",
+      "description": "Go through the Hypnotic Maze",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/318f1d6e28ab3fec45fbcd6bd36ff6ff76c7b8b8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/7566b83c6a7562cc1f886f0ad6c4118e89fe7e12.jpg",
+      "hidden": false,
+      "percent": "13.5",
+      "group": "Base Game"
+    },
+    "true_reflection": {
+      "name": "True Reflection",
+      "description": "Complete Writer’s Story",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/433161f08953723e0067e94e3cef0008142e9538.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/a2d50e856b6162e019ec9d177a822bbf97cc604d.jpg",
+      "hidden": false,
+      "percent": "12.5",
+      "group": "Base Game"
+    },
+    "inheritance": {
+      "name": "Inheritance",
+      "description": "Get your inheritance",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/0ca5e3988ae39d09c634e87c161d30efe35f17c8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/6aa0c00a31fb5502662560df11792532ca56e4f9.jpg",
+      "hidden": false,
+      "percent": "11.5",
+      "group": "Base Game"
+    },
+    "playtime": {
+      "name": "Playtime",
+      "description": "Live through the second conversation",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/3a2cf0beb1c2c7369c5d77d2dada1712bd3d8018.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/52fdaf009497a123aff566883b8d8d2265674423.jpg",
+      "hidden": false,
+      "percent": "12.8",
+      "group": "Base Game"
+    },
+    "a_new_way": {
+      "name": "A new way",
+      "description": "Live through the third conversation",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/254a2d2fa51b606829d9b0a6735470010d3ced4b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/2a338e872243a4cec479ed5ac7d559faaf7430f8.jpg",
+      "hidden": false,
+      "percent": "12.4",
+      "group": "Base Game"
+    },
+    "tough_conversation": {
+      "name": "Tough conversation",
+      "description": "Live through the first conversation",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/20f941751d2795383e40de7b52ac6cccfa43a197.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/baeda034173968e28669fe5de5cb3fc5f4b032fc.jpg",
+      "hidden": false,
+      "percent": "13.7",
+      "group": "Base Game"
+    },
+    "the_tragedy_unfolds": {
+      "name": "The tragedy unfolds",
+      "description": "See the end of Musician’s story",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/4fb10ae32d997101585fef08db8ab1e07d705c7f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/fb230f13ca5e76ae7fe73334d73987ac0aad29c6.jpg",
+      "hidden": false,
+      "percent": "12.3",
+      "group": "Base Game"
+    },
+    "sign_of_weakness": {
+      "name": "Sign of weakness",
+      "description": "Destroy one of the objects with light",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/2bc59865cac1c36a3e75e0ed2b46fb578ea61826.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/db4c7321f31737ab2295986e3669a2869b168a4c.jpg",
+      "hidden": false,
+      "percent": "61.7",
+      "group": "Base Game"
+    },
+    "the_art_of_movement": {
+      "name": "The art of movement",
+      "description": "Make the mannequin play",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/7337c689413c030763f408f8ee23f11ae705f19d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/dd6114fe7642559cd4370746406e8dfac485629f.jpg",
+      "hidden": false,
+      "percent": "21.4",
+      "group": "Base Game"
+    },
+    "collect_notes_mother": {
+      "name": "Dark correspondence",
+      "description": "Collect 32 notes",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/f10717a4a4e5f0012e80d3456dd25e6c33d1b5b4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/808e312c9114c207f1c6b851848a954ca6b039a0.jpg",
+      "hidden": false,
+      "percent": "10.8",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

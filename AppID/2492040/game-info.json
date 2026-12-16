@@ -1,0 +1,388 @@
+{
+  "appid": "2492040",
+  "name": "FATAL FURY: City of the Wolves",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2492040/20f8f1e03649d45e095315cc4a99104dda0364ab/header.jpg?t=1796175627",
+  "achievements": {
+    "ACHIEVEMENT_LOG_000": {
+      "name": "City of the Wolves",
+      "description": "Unlock all achievements. (Excluding [EOST])",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/b94040f8bf740581212dcf17f6ad2b4cbfbf37a9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "0.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_001": {
+      "name": "Gonna take you for a ride!",
+      "description": "Start Arcade Mode with any character.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "41.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_002": {
+      "name": "Well done! I commend you!",
+      "description": "Clear Arcade Mode for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/8cf9dcdee745de0136470f795ed73ec405f885df.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "23.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_003": {
+      "name": "Keep up the good work, partner!",
+      "description": "Clear Arcade Mode with 7 characters.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/45557903c89d18095f089b63207806ff95e53734.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "3.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_004": {
+      "name": "I'm the one who decides my fate!",
+      "description": "Clear Arcade Mode with 15 characters.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/b7a4ec81d777420ec60958d128e36438db915698.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "1.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_005": {
+      "name": "Let's make it a clean fight.",
+      "description": "Fight in 1 Versus Mode battle.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/8cf9dcdee745de0136470f795ed73ec405f885df.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "29.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_006": {
+      "name": "I am invincible!",
+      "description": "Fight in 10 Versus Mode battles.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/45557903c89d18095f089b63207806ff95e53734.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "14.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_007": {
+      "name": "You're really something!",
+      "description": "Play on 10 different stages in Versus Mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/45557903c89d18095f089b63207806ff95e53734.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "2.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_008": {
+      "name": "Not bad for a rookie.",
+      "description": "Clear 1 tutorial exercise.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "57.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_009": {
+      "name": "Can you comprehend that?",
+      "description": "Clear 10 tutorial exercises.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "43.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_010": {
+      "name": "Heh heh! The hard work's paying off!",
+      "description": "Clear 20 tutorial exercises.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/45557903c89d18095f089b63207806ff95e53734.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "34.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_011": {
+      "name": "Here we go! I'm jumping in!",
+      "description": "Clear 1 trial with any character.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "47.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_012": {
+      "name": "Hnnnn...",
+      "description": "Clear 8 trials with any character.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "28.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_013": {
+      "name": "Okay... I can do this. Yeah.",
+      "description": "Clear a total of 80 trials.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "7.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_014": {
+      "name": "Gaahahaha! How do ya like THAT?!",
+      "description": "Clear a total of 120 trials.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/45557903c89d18095f089b63207806ff95e53734.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "4.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_015": {
+      "name": "Okay! Time to get busy!",
+      "description": "Start Survival Mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "5.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_016": {
+      "name": "I'll rip you to shreds!",
+      "description": "Win 50 Survival Mode matches.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/45557903c89d18095f089b63207806ff95e53734.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "1.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_017": {
+      "name": "YEEAAAAAAH!",
+      "description": "Clear Survival Mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/b7a4ec81d777420ec60958d128e36438db915698.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "0.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_018": {
+      "name": "Just stick with me!",
+      "description": "Start Time Attack Mode with any character.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "2.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_019": {
+      "name": "Try to keep up, all right!",
+      "description": "Clear Time Attack Mode with any character.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/45557903c89d18095f089b63207806ff95e53734.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "1.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_020": {
+      "name": "Hey, you there!",
+      "description": "Practice in Training Mode for 30 minutes.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "40.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_021": {
+      "name": "Hmph... Good work.",
+      "description": "Win 1 online match.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "38.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_022": {
+      "name": "Viva the Lilien Knights!",
+      "description": "Win 10 online matches.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/45557903c89d18095f089b63207806ff95e53734.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "26.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_023": {
+      "name": "My turn, huh? I'm ready for action!",
+      "description": "Fight in your first test battle in Clone Mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "3.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_024": {
+      "name": "Hey, come on!",
+      "description": "Win a test battle against the SNK clone in Clone Mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/45557903c89d18095f089b63207806ff95e53734.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "2.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_025": {
+      "name": "Anchors up?",
+      "description": "Win 1 match with a character edited in Color Edit Mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "21.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_026": {
+      "name": "I know all the cool spots.",
+      "description": "Create 1 playlist in the Jukebox.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "5.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_027": {
+      "name": "It's a bad day to be you.",
+      "description": "Land a finishing blow with an Ignition Gear.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "51.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_028": {
+      "name": "It's not enough... I need more!",
+      "description": "Land a finishing blow with a Redline Gear.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "48.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_029": {
+      "name": "Farewell.",
+      "description": "Land a finishing blow with a Hidden Gear.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "28.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_030": {
+      "name": "The ladies are gonna love this!",
+      "description": "Get a perfect game.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/45557903c89d18095f089b63207806ff95e53734.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "34.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_031": {
+      "name": "Well, aren't you a cutie!",
+      "description": "Use the same character 100 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "16.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_032": {
+      "name": "I'll keep this to remind me of you!",
+      "description": "Use the same character 200 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/45557903c89d18095f089b63207806ff95e53734.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "10.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_033": {
+      "name": "I must ask... Will you remain by my side?",
+      "description": "Use the same character 300 times.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/b7a4ec81d777420ec60958d128e36438db915698.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "7.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_034": {
+      "name": "Thank you.",
+      "description": "Defeat the boss in Arcade Mode at CPU level 5.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/45557903c89d18095f089b63207806ff95e53734.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": true,
+      "percent": "2.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_035": {
+      "name": "Begone, weakling!",
+      "description": "Defeat the strongest enemy in Arcade Mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/b7a4ec81d777420ec60958d128e36438db915698.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": true,
+      "percent": "0.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_036": {
+      "name": "[EOST] King of South Town",
+      "description": "Clear all stages (including South Town+) and reach Lv. 99 with any character.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/b7a4ec81d777420ec60958d128e36438db915698.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "0.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_037": {
+      "name": "[EOST] South Town Specialist",
+      "description": " Clear South Town with 10 characters.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/45557903c89d18095f089b63207806ff95e53734.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "0.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_038": {
+      "name": "[EOST] Instructor of Kyokugen Karate",
+      "description": " Clear Hundred Bottle Hero.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/45557903c89d18095f089b63207806ff95e53734.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "2.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_039": {
+      "name": "[EOST] Yearning for Supremacy",
+      "description": " Clear South Town with any character.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "7.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_040": {
+      "name": "[EOST] Yearning for Secrets",
+      "description": " Clear a total of 10 Secret Stages.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "1.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_LOG_041": {
+      "name": "[EOST] Yearning for Strength",
+      "description": " Reach Lv. 15 with any character.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/38576acbc6b4a671ba04afc097236816925fb4da.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2492040/436418923e11b9f9de63b49ee5b0edaa2964fb8b.jpg",
+      "hidden": false,
+      "percent": "14.4",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

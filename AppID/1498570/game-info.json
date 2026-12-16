@@ -1,0 +1,451 @@
+{
+  "appid": "1498570",
+  "name": "THE KING OF FIGHTERS XV",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1498570/header.jpg?t=1742873915",
+  "achievements": {
+    "ACHIEVMENT_LOG_002": {
+      "name": "Reach for the Top!",
+      "description": "Cleared Story Mode with 3 official teams.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "6.4",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_003": {
+      "name": "Burning to Fight!",
+      "description": "Cleared Story Mode with 5 official teams.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "4.4",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_004": {
+      "name": "Now or Never!",
+      "description": "Cleared Story Mode with 10 official teams.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/741351122e630436df560458e3ebe94bc1c4b243.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "2.5",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_005": {
+      "name": "Who's Next?",
+      "description": "Cleared Story Mode with all random characters.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "1.8",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_006": {
+      "name": "High-Scorer!",
+      "description": "Achieved an SS clear rank in Story Mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "38.0",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_007": {
+      "name": "Perfect Fighter",
+      "description": "Achieved 10 perfect wins (excludes PvP versus modes).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/b9f9092f2ca47b2f2998e48cba8e4a1faa4de24e.jpg",
+      "hidden": false,
+      "percent": "14.0",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_008": {
+      "name": "Breakneck Speed",
+      "description": "Landed 50 or more hits in a single combo (any mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/2c7f755e6a4e2e2febfdcb295ad79a9769886f45.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "14.8",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_009": {
+      "name": "One Punch",
+      "description": "Dealt 900 or more damage in a single combo (any mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/ad27c98a2a5496f16a1ff79ad0390d5900b58a0c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "17.1",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_010": {
+      "name": "Repeater",
+      "description": "Fought online 10 times (excl. Room matches).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "14.9",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_011": {
+      "name": "Regular Customer",
+      "description": "Fought online 30 times (excl. Room matches).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "10.9",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_012": {
+      "name": "OK!",
+      "description": "Achieved your first victory online (excl. Room matches).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/b9f9092f2ca47b2f2998e48cba8e4a1faa4de24e.jpg",
+      "hidden": false,
+      "percent": "16.8",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_013": {
+      "name": "Sup",
+      "description": "Won 10 ranked matches.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "8.0",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_014": {
+      "name": "Piece of Cake!",
+      "description": "Won 30 ranked matches.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/ad27c98a2a5496f16a1ff79ad0390d5900b58a0c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/b9f9092f2ca47b2f2998e48cba8e4a1faa4de24e.jpg",
+      "hidden": false,
+      "percent": "5.9",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_015": {
+      "name": "Start of a Legend",
+      "description": "Achieved your first ranked-match winning streak.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "11.3",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_016": {
+      "name": "Master",
+      "description": "Reached rank 16.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/2c7f755e6a4e2e2febfdcb295ad79a9769886f45.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "5.4",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_017": {
+      "name": "The Usual",
+      "description": "Fought a Team VS match via Room match.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "23.6",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_018": {
+      "name": "I Can Handle This Myself",
+      "description": "Fought a Single VS match via Room match.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "6.6",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_019": {
+      "name": "Let's PARTY!",
+      "description": "Fought a Party VS match via Room match.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "2.6",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_020": {
+      "name": "Which Character to Use...?",
+      "description": "Fought a Draft VS match via Room match.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "2.0",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_021": {
+      "name": "Assemble!",
+      "description": "Fought in a room you've created in Room match (any mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/2c7f755e6a4e2e2febfdcb295ad79a9769886f45.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "14.9",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_022": {
+      "name": "CONGRATULATIONS!",
+      "description": "Increased your rank.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "6.7",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_023": {
+      "name": "Revenge!",
+      "description": "Punished 20 times (excl. PvP matches/training mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "56.9",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_024": {
+      "name": "Shatter Strike!",
+      "description": "Landed a Shatter Strike (excl. PvP matches/training mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/4d69555bd2b7fef65cba9540726930264d61c154.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "42.1",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_025": {
+      "name": "That's Gotta Hurt!",
+      "description": "Landed 20 Shatter Strikes (excl. PvP matches/training mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "7.6",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_026": {
+      "name": "Time to Get Serious!",
+      "description": "Activated Max 20 times (excl. PvP matches/training mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "15.7",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_027": {
+      "name": "Just Getting Started!",
+      "description": "Activated Quick Max 20 times (excl. PvP matches/training mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "10.3",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_028": {
+      "name": "Secret Technique Time!",
+      "description": "Achieved a K.O. with a Climax Super Special Move (excl. PvP matches/training mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "38.1",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_029": {
+      "name": "CLIMAX K.O.!",
+      "description": "Achieved 20 K.O.s with a Climax Super Special Move (excl. PvP matches/training mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/2c7f755e6a4e2e2febfdcb295ad79a9769886f45.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "7.3",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_030": {
+      "name": "Surprise Attack!",
+      "description": "Executed 20 Climax Cancels (excl. PvP matches/training mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/4d69555bd2b7fef65cba9540726930264d61c154.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "3.5",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_031": {
+      "name": "MAX K.O.!",
+      "description": "Achieved 20 K.O.s with a Max Super Special Move (excl. PvP matches/training mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/2c7f755e6a4e2e2febfdcb295ad79a9769886f45.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "7.6",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_032": {
+      "name": "The History Here Is Different",
+      "description": "Executed 20 Advanced Cancels (excl. PvP matches/training mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "3.5",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_033": {
+      "name": "SUPER K.O.!",
+      "description": "Achieved 20 K.O.s with a Super Special Move (excl. PvP matches/training mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/2c7f755e6a4e2e2febfdcb295ad79a9769886f45.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "14.7",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_034": {
+      "name": "Playtime Is Over!",
+      "description": "Executed 20 Super Cancels (excl. PvP matches/training mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "17.5",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_035": {
+      "name": "Fruits of Labor",
+      "description": "Executed 20 K.O.s with an EX Special Move (excl. PvP matches/training mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/4d69555bd2b7fef65cba9540726930264d61c154.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "11.3",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_036": {
+      "name": "Turning the Tables!",
+      "description": "Performed 10 reversals(excl. PvP matches/training mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "48.9",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_037": {
+      "name": "Gotcha!",
+      "description": "Successfully executed 10 throws(excl. PvP matches/training mode).",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "13.7",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_038": {
+      "name": "Title Holder",
+      "description": "Acquired 10 titles.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "17.4",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_039": {
+      "name": "Title Hoarder",
+      "description": "Acquired 30 titles.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/4d69555bd2b7fef65cba9540726930264d61c154.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "5.5",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_040": {
+      "name": "Title Master",
+      "description": "Acquired 50 titles.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "2.3",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_041": {
+      "name": "Daily Grind",
+      "description": "Trained in Training Mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "72.6",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_042": {
+      "name": "Gotta Master the Basics!",
+      "description": "Cleared all tutorial trials.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/4d69555bd2b7fef65cba9540726930264d61c154.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/b9f9092f2ca47b2f2998e48cba8e4a1faa4de24e.jpg",
+      "hidden": false,
+      "percent": "13.2",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_043": {
+      "name": "Mission Complete",
+      "description": "Cleared all single-person mission trials.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "14.7",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_044": {
+      "name": "Technician",
+      "description": "Cleared all two-person mission trials.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "12.0",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_045": {
+      "name": "Birth of the Greatest Team",
+      "description": "Cleared all three-person mission trials.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/2c7f755e6a4e2e2febfdcb295ad79a9769886f45.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "10.6",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_046": {
+      "name": "SNK NEO SOUND RECORDS",
+      "description": "Customized music at the DJ Station.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "5.6",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_047": {
+      "name": "Memorable Tunes",
+      "description": "Unlocked 5 albums in the DJ Station.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/59c151524b4c122eaaa646217f56bfac079d5952.jpg",
+      "hidden": false,
+      "percent": "2.7",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_048": {
+      "name": "from Esaka",
+      "description": "Unlocked 10 albums in the DJ Station.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/2c7f755e6a4e2e2febfdcb295ad79a9769886f45.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/b9f9092f2ca47b2f2998e48cba8e4a1faa4de24e.jpg",
+      "hidden": false,
+      "percent": "1.8",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_001": {
+      "name": "Thank You for Playing!",
+      "description": "Cleared Story Mode for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/65910442f4cb391a956af7ac53d04b26a3295aa3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/b9f9092f2ca47b2f2998e48cba8e4a1faa4de24e.jpg",
+      "hidden": false,
+      "percent": "34.6",
+      "group": "Base Game"
+    },
+    "ACHIEVMENT_LOG_000": {
+      "name": "THE KING OF FIGHTERS XV",
+      "description": "Earned all trophies.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/7e996703de817be035a40d1bb7fe397f89e1fbeb.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1498570/b9f9092f2ca47b2f2998e48cba8e4a1faa4de24e.jpg",
+      "hidden": false,
+      "percent": "0.4",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

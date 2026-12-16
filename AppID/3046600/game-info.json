@@ -1,0 +1,514 @@
+{
+  "appid": "3046600",
+  "name": "Onimusha 2: Samurai's Destiny",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3046600/header.jpg?t=1763712388",
+  "achievements": {
+    "ACHIEVEMENT_01": {
+      "name": "The True Onimusha",
+      "description": "Collected all Honors.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/209e9346fd0073c983bebf7e7c3001fdf0bb8beb.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/71809be5eb7a1355cf0af21cb484db57bf620cb7.jpg",
+      "hidden": false,
+      "percent": "2.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_02": {
+      "name": "Light Souls",
+      "description": "Absorbed demon souls for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/39ef90f3b3e1206ba2e8fa6a966c535d29feb670.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/24cccd03e57aeadc7f5a2b2ab48314fd0b87f202.jpg",
+      "hidden": false,
+      "percent": "90.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_03": {
+      "name": "Lightning Strikes",
+      "description": "Obtained the Buraitou.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/a9c07ef4beb75ba394409b35b506827a3c33e72e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/1924aa3259955ec0deb5b712a0482dc8d6839296.jpg",
+      "hidden": false,
+      "percent": "90.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_04": {
+      "name": "Piercing Cold",
+      "description": "Obtained the Hyoujin-Yari.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/b40a24aa957d831a6ded3e5d7b30a22390676efd.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/c2ca331c3dc42abb16a5bcc2b3dc0d94a28156e9.jpg",
+      "hidden": false,
+      "percent": "78.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_05": {
+      "name": "Slashing Gale",
+      "description": "Obtained the Senpumaru.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/00a8df010d73f07c15676adca18b6d85b587f73c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/8baa4105e1ecb77525cd53bc9d3aedb119dfd299.jpg",
+      "hidden": false,
+      "percent": "59.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_06": {
+      "name": "Tremor Hammer",
+      "description": "Obtained the Dokoutsui.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/166ae6d6c0761767964e1e09056c2444224c8c5e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/4913e1c14c5d527bec71aa8d7f3dd1daa8a88241.jpg",
+      "hidden": false,
+      "percent": "50.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_07": {
+      "name": "Running Flames",
+      "description": "Obtained the Rekka-Ken.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/822ff71d8205e2a44f814706cda06fc2a52b969c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/ddfd5c8aeae9f39adc75c3d3f3b4a212d35211d8.jpg",
+      "hidden": false,
+      "percent": "30.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_08": {
+      "name": "Brains Over Brawn",
+      "description": "Defeated Ginghamphatts.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/5b54415039042a49a3ea5551ae31fa94340d3c5b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/2dfde5587ca49d680be1f1aac9dfb519a11d376a.jpg",
+      "hidden": true,
+      "percent": "75.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_09": {
+      "name": "Now Is Not The Time",
+      "description": "Crossed swords with Gogandantess.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/d2aa8384c311b2e27606e33fb1734711cd494163.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/795d1fe1b24cd1a5f131ea1ef2c4b16dbd46ff0e.jpg",
+      "hidden": true,
+      "percent": "65.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_10": {
+      "name": "Flexing in the Forest",
+      "description": "Defeated Ginghamphatts, again.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/ea1d11751d8bf5838c183efab2fa59b01511f419.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/d26ddb9b612b4724f384ed4bfe0c8e5c7cc9d7f5.jpg",
+      "hidden": true,
+      "percent": "56.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_11": {
+      "name": "Avenge Your Mother",
+      "description": "Defeated Jujudormah.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/b79fed2cd7bc7b088dbeb90e4a7f9104ffc3059b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/77fc429b800e230954194c729b3a0ee1b5f8074e.jpg",
+      "hidden": true,
+      "percent": "53.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_12": {
+      "name": "Still Untouchable",
+      "description": "Fought Gogandantess a second time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/40851b2391dcac469b13655a4dd4f504e6534061.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/dd24247a9319205b74c366b7f4072e3d0513b767.jpg",
+      "hidden": true,
+      "percent": "52.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_13": {
+      "name": "The Greatest Swordsman of All Demons",
+      "description": "Defeated Gogandantess.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/ab5877c6b85e4c9692573aabc22a9e3292b4cd38.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/c7a66f584d53499860d43f890b5f4197e546ac10.jpg",
+      "hidden": true,
+      "percent": "44.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_14": {
+      "name": "Keeper of the Gold Scale",
+      "description": "Defeated the Soul Queen.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/8e67e556bd17ec4dbf2ff1d9bd0a688ca4754da4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/ced6ea63663e49b4937989e6e46a7c11de10fa37.jpg",
+      "hidden": true,
+      "percent": "43.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_15": {
+      "name": "Third Time's the Charm",
+      "description": "Defeated Ginghamphatts, but for real this time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/d3a5576ea4d3741271e6a1dbf492b6cc742c1c23.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/4d82fb23ddb895db2acfe4497b03a39917fdfdfa.jpg",
+      "hidden": true,
+      "percent": "42.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_16": {
+      "name": "Nobunaga's Perdition",
+      "description": "Defeated Nobunaga Oda, the Demon King.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/b9dde26432b4f3ef1570895a5c4f55fb69207a7e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/3a88ebc9c57eb6fe51f3edef68e9e3b7ecf0b9de.jpg",
+      "hidden": true,
+      "percent": "40.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_17": {
+      "name": "Jubei's Fate",
+      "description": "Defeated the Golden Evil Statue.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/11d9bb182cdcd49f74a2a296563bdf27f924e6ee.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/fd86118176ef1c84ddee2be02550b7291bd5712f.jpg",
+      "hidden": true,
+      "percent": "40.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_18": {
+      "name": "Good Memory!",
+      "description": "Put the three Nobunaga statues in their correct positions.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/40c672a9ee893b04e2ca3cc5740e17c14898cd9e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/56d74f20205aa8659693712bef848af1c7dc9937.jpg",
+      "hidden": false,
+      "percent": "55.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_19": {
+      "name": "Blowing the Lid Off",
+      "description": "Entered the Infernal Cauldron.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/713ae22122a0b460d22a50d01520895728543e69.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/374c47cc25f0487c6a0d755984c99d6cb4448033.jpg",
+      "hidden": false,
+      "percent": "69.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_20": {
+      "name": "No Turning Back",
+      "description": "Entered the demon base.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/d051425ea1875ed45f9f2592dc205a209536e04f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/d86a6ee3b07bce29c3972b002f9ab4bba253582f.jpg",
+      "hidden": false,
+      "percent": "43.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_21": {
+      "name": "Nice Place You Got Here",
+      "description": "Completed your first Phantom Realm.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/9631166db04327f8faf14cc024396def430d55f5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/632af8fe9ca57e3ebe33aa58ba134bf6ec7355fc.jpg",
+      "hidden": false,
+      "percent": "37.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_22": {
+      "name": "Glad That's Over",
+      "description": "Completed all the Phantom Realms.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/e64fec6a5584300883c0a84c3d3c15a24216a6d4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/d09c1df8d9a7fd23d35e313bfdd86be699f8c719.jpg",
+      "hidden": false,
+      "percent": "11.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_23": {
+      "name": "No Help Needed",
+      "description": "Completed the game on Normal or higher without enhancing weapons or using Jewels.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/c95f09db361277b3ef3f11d55e14a395edb84fac.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/a6ea82b5c482a052d05d5276cd4345a85c00d54d.jpg",
+      "hidden": false,
+      "percent": "4.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_24": {
+      "name": "Ultimate Demon",
+      "description": "Completed the game in Ultimate Mode.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/2334004f08849a79e85be811384632b2edfc5d0c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/a5aaab5e0d1e52400863375ae47a800c2a3a6fde.jpg",
+      "hidden": false,
+      "percent": "4.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_25": {
+      "name": "Sorry, Coming Through!",
+      "description": "Completed the game in less than 5 hours.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/416c7725b453b2cb52d6ea4c0c1b45fd4a7b8b8d.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/adc2ee79f0a47a89ef75d1c51a134f09e8623cfb.jpg",
+      "hidden": false,
+      "percent": "6.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_26": {
+      "name": "Pro-nimusha",
+      "description": "Completed the game and got an S Rank.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/2df6de232ba2c9cc9c7a6193a14d9df548c75db4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/23e15c7befe43ba5c91ce063cac26c0cfff6c629.jpg",
+      "hidden": false,
+      "percent": "4.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_27": {
+      "name": "Super Slider",
+      "description": "Completed the Puzzle Phantom Realm.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/bb901bfe82c13d5950fa48b1ae9e4fef3d4cae76.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/788744e56351d1b531e9517e9830b8c8f06f511d.jpg",
+      "hidden": false,
+      "percent": "6.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_28": {
+      "name": "Stylish Samurai",
+      "description": "Completed The Man in Black.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/34d9c0bf13561624e71eb3a674a65b3e8cab6815.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/b1196bd7b720aeedf65e72b6f85b26b487a25860.jpg",
+      "hidden": false,
+      "percent": "8.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_29": {
+      "name": "Gathering Forces",
+      "description": "Completed Team Oni.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/e492d5f2def9b339eb17e17c0afe208cc6f6068e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/209613f5dd68a8b4291f0ca15725cbfdddeb22e4.jpg",
+      "hidden": false,
+      "percent": "4.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_30": {
+      "name": "Tokichiro's Mistake",
+      "description": "Obtained the Great Powder Tube.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/e90e235952a65dabddfd2c93e364beee319c1bb9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/baf5dce6e8356bde6c2793865504499a3f2c0c18.jpg",
+      "hidden": false,
+      "percent": "46.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_31": {
+      "name": "Sharpshooter",
+      "description": "Obtained all long-range weapons.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/98a458e714ef5c15c4f721321a1e1ef4bec7d817.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/bcfa9e3f37c34273e71d0a1cc07ebedb9876b3dd.jpg",
+      "hidden": false,
+      "percent": "12.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_32": {
+      "name": "Walking Library",
+      "description": "Collected all files.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/a4d33f476d95188258295658f86d263f1f5340cd.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/72d13dec5b6e0204675b358b4109711b39367f8a.jpg",
+      "hidden": false,
+      "percent": "28.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_33": {
+      "name": "Map Maniac",
+      "description": "Collected all maps.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/a9198f578caa14dfd178efd61efa482f16eefc5e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/d0ad953c881df2100260a688078de20d5e5723e9.jpg",
+      "hidden": false,
+      "percent": "45.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_34": {
+      "name": "Two Balls Short of a Dragon",
+      "description": "Obtained all five Oni orbs.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/d0f952eca55d40a7ce597e9bd43b774e8d3c43a5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/02839b80bc952fa28bc26e816041bbbc1ac0f754.jpg",
+      "hidden": false,
+      "percent": "42.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_35": {
+      "name": "Legendary Warrior",
+      "description": "Unlocked Jubei's alternate outfit \"Fashionable Goods 2\".",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/978952b0e395b20d25799062effac05553112a44.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/e6bc0f9c8156e316eb702e39cc0ffb975cc935db.jpg",
+      "hidden": false,
+      "percent": "19.3",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_36": {
+      "name": "Fashion Model",
+      "description": "Unlocked Oyu's alternate outfit \"70's Set 2\".",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/9bb343fde015bb118c87e94453878a5846620849.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/dcf91f2bf81be233a02c4bf7ae6b5e5d22d31648.jpg",
+      "hidden": false,
+      "percent": "2.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_37": {
+      "name": "Pour Your Soul Out",
+      "description": "Enhanced equipment at a Magic Mirror for the first time.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/a22b6f81740a095196e86be7ff7e66c436e6b78c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/695ca8d5febe217df0c4eca4e41ef6ee3bae334a.jpg",
+      "hidden": false,
+      "percent": "84.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_38": {
+      "name": "Check Out My Collection!",
+      "description": "Enhanced all enhanceable weapons to maximum.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/86ca0ae558c166c22bc8132afbe0d63b8e78d544.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/52ea4ac59fc13953e0f61740f67183bdf6167842.jpg",
+      "hidden": false,
+      "percent": "31.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_39": {
+      "name": "Armor Aficionado",
+      "description": "Enhanced all enhanceable armor to maximum.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/7235983a8a38fb2d249253d52eaef3934af828a9.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/166b2b4862e6c98402d8410365e3abf780ef74bf.jpg",
+      "hidden": false,
+      "percent": "37.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_40": {
+      "name": "Top Condition",
+      "description": "Used Power Jewels to increase your health to maximum.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/83892704ac9a8ddfa4c42c59d1eb96ac9acf3944.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/5e8651496101b48c91c4e38b8ce3cd35bfab6700.jpg",
+      "hidden": false,
+      "percent": "7.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_41": {
+      "name": "Massive Mana Pool",
+      "description": "Used Magic Jewels to increase your Magic Power to maximum.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/f2d87152a98d3e1e5d383b006871652e7be0a568.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/807de046e6697317afecbee9658481bbc531b137.jpg",
+      "hidden": false,
+      "percent": "7.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_42": {
+      "name": "Gone in a Flash",
+      "description": "Used a Critical to kill a demon.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/4a9f49526bf01266ce5945916cc9381925edc4bc.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/e7e6256bf75804024a3374a8cedd29f076ca5d47.jpg",
+      "hidden": false,
+      "percent": "89.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_43": {
+      "name": "Pushing Back",
+      "description": "Won a power struggle with a demon.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/9a734f3c544b3bddf49584751b5d161e0de2d1b2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/88be71f211a95f6600ae1145fcda9fed831658ca.jpg",
+      "hidden": false,
+      "percent": "30.7",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_44": {
+      "name": "Heir to the Oni",
+      "description": "Transformed into an Onimusha.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/d33c48cd12f19c5eeb7d478bc44dc24f88f1c3ee.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/c347502d3881c136040c84f63f1a2492989cefb6.jpg",
+      "hidden": false,
+      "percent": "66.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_45": {
+      "name": "The Final Battle",
+      "description": "Transformed into a true Onimusha.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/978fe4bf118c29fee33527237c74d05e2fd2275c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/c14902b0f69bfe84e483c57a6a58d00282b87904.jpg",
+      "hidden": true,
+      "percent": "40.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_46": {
+      "name": "Human Abacus",
+      "description": "Solved all number puzzle boxes.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/77bd77c937a516a2778c39ae54c0504bb6e71073.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/014c1612550aa0f95563f25572090fdcbf62b268.jpg",
+      "hidden": false,
+      "percent": "49.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_47": {
+      "name": "King of Diamonds",
+      "description": "Solved all tablet puzzle boxes.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/065267bb00cde530d16a1371bc3ddf3bb83d96ef.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/b5ea77234a5b77c7b2458fff5a6deef71c69c994.jpg",
+      "hidden": false,
+      "percent": "45.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_48": {
+      "name": "Treasure Trove",
+      "description": "Opened all of the puzzle boxes.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/a1bec14ef9e1c181586e4f6cff7a6f1cb0705b06.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/7d8c15ac23e6e43f59878132ca2ce73310bfcc0f.jpg",
+      "hidden": false,
+      "percent": "5.8",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_49": {
+      "name": "Dig Dog",
+      "description": "Obtained a Gold Coin.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/3720c47923f1cb9fe181d59f5a19f9475ab5a9f0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/fe9906e27ddc9591e042359b00b5d4beab8ddb76.jpg",
+      "hidden": true,
+      "percent": "14.6",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_50": {
+      "name": "Who Needs Rods?",
+      "description": "Caught a river fish.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/b081c0b59f4ca7b2da32be3d38b1dd8e22002672.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/0db4f5aa7ac5e80a8878c9335a41dbc144dce3ac.jpg",
+      "hidden": true,
+      "percent": "10.4",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_51": {
+      "name": "Don't Even Need a Bigger Boat",
+      "description": "Absorbed souls from a shark.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/cad9fe30c5adee380d4ffe671db723de00ab8e54.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/bfb56c33991d081a5f1b66a367123853c05871f7.jpg",
+      "hidden": true,
+      "percent": "5.9",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_52": {
+      "name": "A Token of Friendship",
+      "description": "Gave an item to one of your allies.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/fb6ccc0a0bd71a0a3b2c4d6769b1ebf255a00685.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/a8c37014107f5d6a0cf4b7ddb4f595be9097e592.jpg",
+      "hidden": false,
+      "percent": "81.0",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_53": {
+      "name": "Beware of Mushrooms",
+      "description": "Gave unique mushrooms to one of your allies.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/066d4dbd10cab871996973ea598fa859c494bfd5.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/a5d6f8aaefdf7161256eda6cb3af2d7d38b65de3.jpg",
+      "hidden": false,
+      "percent": "25.1",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_54": {
+      "name": "Forgive and Forget",
+      "description": "Gave a wonder flower to one of your allies.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/c19070d4a083d9e63c5f9ce9f7bb95f9fa0f913c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/e633192871d508d4f7bd6e949773adf9e9abce90.jpg",
+      "hidden": false,
+      "percent": "29.2",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_55": {
+      "name": "Trusty Teach",
+      "description": "Got an A rank during Oyu's fencing lessons.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/90882db701b217aa496e6c69c6cac4566a8f8e13.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/0f85584d9a1085b791d2e2c63a9012aee75b4b32.jpg",
+      "hidden": false,
+      "percent": "5.5",
+      "group": "Base Game"
+    },
+    "ACHIEVEMENT_56": {
+      "name": "Serious Synergy",
+      "description": "Got a combo when giving items to an ally.",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/e84af9dc81483289109b7108c3a48928c9a4e4bb.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/1f71a35ef67d5487d43d55370d492c76b4f7c53d.jpg",
+      "hidden": false,
+      "percent": "20.2",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}

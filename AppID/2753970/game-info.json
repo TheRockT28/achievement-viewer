@@ -1,0 +1,325 @@
+{
+  "appid": "2753970",
+  "name": "MARVEL Cosmic Invasion",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/84079d361d6ca4d1298066a5f5d2355de4be5d68/header_alt_assets_2.jpg?t=1795449529",
+  "achievements": {
+    "ReadyForBattle": {
+      "name": "The Battle Begins!",
+      "description": "Complete the Prologue",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/8a3d8a36aaa6194ae861410406c5a0c9878b01b3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "82.0",
+      "group": "Base Game"
+    },
+    "SavedPhoenix": {
+      "name": "Dark Phoenix No More!",
+      "description": "Revived Phoenix and stopped the wave from invading Earth",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/19fdfe0eda56fc4b6d08360b52c1de88a94362c3.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": true,
+      "percent": "62.2",
+      "group": "Base Game"
+    },
+    "SavedVenom": {
+      "name": "Clearing out Cobwebs!",
+      "description": "Knocked Venom out from his frenzy",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/264a6f7869f41b14d8be95973f9f798de351c33c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": true,
+      "percent": "57.3",
+      "group": "Base Game"
+    },
+    "SavedPhylaVell": {
+      "name": "Mindcontrol Meltdown!",
+      "description": "Rescued Phyla-Vell from Annihilus' grasp",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/ed189be029b2b6969ab1e8af00a61ab9d085c244.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": true,
+      "percent": "48.5",
+      "group": "Base Game"
+    },
+    "StoppedThanos": {
+      "name": "Mad Titan Thwarted!",
+      "description": "Defeated Thanos and cut the Wave's supplies",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/13b36a82cd691d7bf5ef52b4e57de8bebd22ec97.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": true,
+      "percent": "45.1",
+      "group": "Base Game"
+    },
+    "SavedSilverSurfer": {
+      "name": "Cosmic Rescue!",
+      "description": "Freed Silver Surfer from insectoid influence",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/196361b40fe966a3f54f6fe52f19a5b9565b7f82.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": true,
+      "percent": "41.2",
+      "group": "Base Game"
+    },
+    "StoppedAnnihilus": {
+      "name": "Bug Repelled!",
+      "description": "Vanquished Annihilus and his invasion force",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/52bf42ad0067b12927c8b4ca2778b01724f8c325.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": true,
+      "percent": "35.2",
+      "group": "Base Game"
+    },
+    "Collector": {
+      "name": "Matrix Maven!",
+      "description": "Unlock all rewards from the Matrix",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/28f2fb8ecc613b94d77bbb7aa696d43924ce69fc.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "5.9",
+      "group": "Base Game"
+    },
+    "UltimateTeam": {
+      "name": "Ultimate Alliance!",
+      "description": "Reached Ultimate Team Level",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/41af88a4db992850cc57bc8c375606b9fa7c5955.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "27.0",
+      "group": "Base Game"
+    },
+    "MaxedOutHero": {
+      "name": "Maxed out Superhero!",
+      "description": "Maxed out a Superhero's Level",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/4001534717af484129b250128aa5bd4c18b4652e.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "37.9",
+      "group": "Base Game"
+    },
+    "CaptainAmericaDeflect": {
+      "name": "Mighty Shield!",
+      "description": "Deflect 50 projectiles with Captain America's shield",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/356cf18c6803292394309d44a32a5227a24f430c.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "4.3",
+      "group": "Base Game"
+    },
+    "PhylaVellTeleport": {
+      "name": "Quantum Strike!",
+      "description": "Perform 50 successful teleport strikes as Phyla-Vell",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/aa1e22ee0b2763079d2ec96cb0163dbdda77bec8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "14.9",
+      "group": "Base Game"
+    },
+    "CosmicGhostRiderGuns": {
+      "name": "Cosmic Ghost Blaster!",
+      "description": "Defeat 50 enemies using Cosmic Ghost Rider's blasters",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/f2df41884ec096822b4027a9aa7b38eea4e35f3a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "6.9",
+      "group": "Base Game"
+    },
+    "SilverSurferTackle": {
+      "name": "Board Bash!",
+      "description": "Knock down 3 enemies affected by cosmic damage with a single Silver Surfer tackle",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/49ed7520069fc4529d62e032aeb81b152ead1e7b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "7.6",
+      "group": "Base Game"
+    },
+    "NovaBlast": {
+      "name": "Full of Photons!",
+      "description": "Defeat 50 enemies with Nova's photon blasts",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/772ff228feece68b603811e2b802e2e58d77640a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "11.6",
+      "group": "Base Game"
+    },
+    "BetaRayBillHammer": {
+      "name": "Hammer Time!",
+      "description": "Defeat 50 enemies with Beta Ray Bill's Stormbreaker",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/c4fb8e87e8b95d101a0300301741e1000297cc5a.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "11.7",
+      "group": "Base Game"
+    },
+    "RocketRaccoonGrenades": {
+      "name": "Fuzzy Grenadier!",
+      "description": "Defeat 50 enemies with Rocket's grenades",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/afc49240c52c691580650a3bbc5a1752ba2f7bb6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "7.7",
+      "group": "Base Game"
+    },
+    "PhoenixFireDash": {
+      "name": "Phoenix Flame!",
+      "description": "Defeat 15 enemies with Phoenix's Fire Dash and Air Attack",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/e34014d446e560a204909dfeef0a79489d1db89f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "7.0",
+      "group": "Base Game"
+    },
+    "VenomSmashingGround": {
+      "name": "Ground Pound!",
+      "description": "Knock down 3 enemies while using Venom's smashing grab on another adversary",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/290a71a8606889d3ebe64f7ef902609c9abaf3b6.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "8.9",
+      "group": "Base Game"
+    },
+    "SheHulkThrowing": {
+      "name": "Knock'em down!",
+      "description": "Hit 4 enemies while throwing a single opponent with She-Hulk",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/e5d440d66fafbd96ca66209863e34986657ed647.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "13.6",
+      "group": "Base Game"
+    },
+    "StormElectricAbsorbed": {
+      "name": "Perfect Storm!",
+      "description": "Absorbed 10 electric attacks and dealt it back to an enemy as Storm",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/9330ca4b956d669a02ad0aa866a8ebb1656b2ea2.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "6.2",
+      "group": "Base Game"
+    },
+    "BlackPantherParries": {
+      "name": "Panther Parry!",
+      "description": "Perform 50 kinetic parries as Black Panther",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/152d5d43b6e009f802739ae7f846c01ff5ef5a24.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "3.5",
+      "group": "Base Game"
+    },
+    "WolverineHitsCombo": {
+      "name": "Adamantium Fury!",
+      "description": "Perform 100 hits combo as Wolverine",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/52ecfd0dc54c73f604d8b9d0abb1fc9d29d3a471.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "56.4",
+      "group": "Base Game"
+    },
+    "IronManChargedTrap": {
+      "name": "Electric Trap!",
+      "description": "Trap 50 enemies with Iron Man's Electro-Charge attack",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/38c0634346a821b2e82f9183dfbc9d248017bd85.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "8.9",
+      "group": "Base Game"
+    },
+    "SpidermanSwingingKick": {
+      "name": "Swinging Spider!",
+      "description": "Knock down 5 enemies in a single swinging kick with Spider-Man",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/680aa48d3c87fc158cbc259660b0a1466d673bd4.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "14.5",
+      "group": "Base Game"
+    },
+    "TeamAssist": {
+      "name": "Mighty Marvel Team-Up!",
+      "description": "Perform 50 successful Team Assist",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/4a88392819495d5a1040fcaab5dc057ce1bb4b21.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "42.3",
+      "group": "Base Game"
+    },
+    "GalacticChallenger": {
+      "name": "Galactic Challenger!",
+      "description": "Complete all Stage Challenges",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/98462f138f6c4cedf07d3fd3b5a2556b0405ceb0.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "5.9",
+      "group": "Base Game"
+    },
+    "HitsCombo": {
+      "name": "Hits Parade!",
+      "description": "Perform a 200 Hits combo",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/617e735d3946041a1dd662dea4e725fd5af65f18.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "48.1",
+      "group": "Base Game"
+    },
+    "CompleteCast": {
+      "name": "Roll Call!",
+      "description": "Complete the game with all characters",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/4fe549a997d5102a562c55e1b981e90d96c33636.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "2.8",
+      "group": "Base Game"
+    },
+    "CosmicCubes": {
+      "name": "Cosmic Cubist!",
+      "description": "Find all Cosmic Cubes hidden within each stages",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/55693a538587c0f0d83ae7af5692876ffe245585.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": true,
+      "percent": "8.1",
+      "group": "Base Game"
+    },
+    "Variant": {
+      "name": "Variant Fighter!",
+      "description": "Use a hero to defeat his own doppelganger",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/2d996dab47c833b11e50ffedc3934bd11d50bc8f.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": true,
+      "percent": "11.1",
+      "group": "Base Game"
+    },
+    "MutantUnited": {
+      "name": "Mutants United!",
+      "description": "Perform a team assist using Wolverine and Storm on Dark Phoenix",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/46214089987fb700d0abe021cbee38de6e701dd8.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": true,
+      "percent": "4.7",
+      "group": "Base Game"
+    },
+    "SpecialAttackAssemble": {
+      "name": "Special Attack Assemble!",
+      "description": "Triggered a full Team Special Attack with 3 other players",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/c2e87a8f2f600073b3731bf7321971a0ff7219db.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": true,
+      "percent": "2.3",
+      "group": "Base Game"
+    },
+    "CompleteStageMulti": {
+      "name": "Teamwork Tussle!",
+      "description": "Complete a stage in Multiplayer (local or online)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/697ca7ff14527895f6528069a301db4c171eb63b.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "52.4",
+      "group": "Base Game"
+    },
+    "CompleteGameMulti": {
+      "name": "Superhero Squad!",
+      "description": "Complete the game in Multiplayer (local or online)",
+      "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/313f3976670ca7418487f11b89dca7eb4ed6fac1.jpg",
+      "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
+      "hidden": false,
+      "percent": "24.6",
+      "group": "Base Game"
+    }
+  },
+  "platform": null,
+  "blacklist": [],
+  "uses_db": false
+}
