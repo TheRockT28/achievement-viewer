@@ -1,0 +1,270 @@
+{
+  "ACH_ID_ALL_FOR_ONE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ARCADE_CLEAR_0": {
+    "earned": true,
+    "earned_time": 1748674809
+  },
+  "ACH_ID_ARCADE_CLEAR_1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ARCADE_CLEAR_CHARA_0": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ARCADE_CLEAR_CHARA_1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ARCADE_CLEAR_CHARA_2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ARCADE_CLEAR_CHARA_3": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ARCADE_CLEAR_DCP": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ARCADE_CLEAR_ELN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ARCADE_CLEAR_HARDEST_0": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ARCADE_CLEAR_HARDEST_1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ARCADE_CLEAR_HARDEST_2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ARCADE_CLEAR_HARDEST_3": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ARCADE_CLEAR_HUG": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ARCADE_CLEAR_NOCONTINUE": {
+    "earned": true,
+    "earned_time": 1749614256
+  },
+  "ACH_ID_ARCADE_CLEAR_PSN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ARCADE_CLEAR_RAPID_TIME": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ARCADE_CLEAR_RIVAL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ARCADE_CLEAR_RLN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_BONUS_CLEAR_0": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_BONUS_CLEAR_1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_COMPLETE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_CUSTOMIZE": {
+    "earned": true,
+    "earned_time": 1748674922
+  },
+  "ACH_ID_CUSTOMIZE_TU3": {
+    "earned": true,
+    "earned_time": 1748759266
+  },
+  "ACH_ID_DOUBLE_FEATURE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ENDLESSBATTLE_LOBBY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ENDLESSBATTLE_PLAY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ENDLESSBATTLE_WIN_0": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ENDLESSBATTLE_WIN_1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_FINISH_AKEBONO": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_FINISH_PERFECT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_FINISH_SC": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_FINISH_UC": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_GOOLD_OLD_TIMES": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_HIT_EX": {
+    "earned": true,
+    "earned_time": 1748924967
+  },
+  "ACH_ID_HIT_SAVING": {
+    "earned": true,
+    "earned_time": 1749060661
+  },
+  "ACH_ID_HIT_SC": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_HIT_SM": {
+    "earned": true,
+    "earned_time": 1748674474
+  },
+  "ACH_ID_HIT_UC": {
+    "earned": true,
+    "earned_time": 1749612100
+  },
+  "ACH_ID_NETBATTLE_INTRUDE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_NETBATTLE_PLAY_0": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_NETBATTLE_PLAY_1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_NETBATTLE_PLAY_2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_NETBATTLE_WIN_0": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_NETBATTLE_WIN_1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_NETBATTLE_WIN_2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_RANKING_FOLLOW": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_RANKMATCH_RANKUP_0": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_RANKMATCH_RANKUP_1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_RANKMATCH_RANKUP_2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_RANKMATCH_WIN_0": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_RANKMATCH_WIN_1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_RANKMATCH_WIN_2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_RANKMATCH_WIN_3": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_TEAMBATTLE_LOBBY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_TEAMBATTLE_PLAY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_TEAMBATTLE_WIN_0": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_TEAMBATTLE_WIN_1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_TRIAL_CLEAR_0": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_TRIAL_CLEAR_1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_TRIAL_CLEAR_2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_ULTRA_EFFECTIVE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_UNLOCK_APPEAL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_UNLOCK_COLOR": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_UNLOCK_ICON": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_UNLOCK_TITLE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ACH_ID_WATCH_REPLAY": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
