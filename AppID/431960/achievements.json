@@ -1,0 +1,70 @@
+{
+  "FAVORITE_100_WALLPAPERS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FAVORITE_10_WALLPAPERS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FAVORITE_25_WALLPAPERS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FAVORITE_50_WALLPAPERS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "KON_CODE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "PEST": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "POST_APP_WALLPAPER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "POST_SCENE_WALLPAPER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "POST_VIDEO_WALLPAPER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "POST_WEB_WALLPAPER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SCREENSHOT_WITH_WORKSHOP_WALLPAPER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SUBSCRIBE_100_WALLPAPERS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SUBSCRIBE_10_WALLPAPERS": {
+    "earned": true,
+    "earned_time": 1691067469
+  },
+  "SUBSCRIBE_25_WALLPAPERS": {
+    "earned": true,
+    "earned_time": 1710220319
+  },
+  "SUBSCRIBE_50_WALLPAPERS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "USE_TEMPLATE_2D": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "USE_TEMPLATE_3D": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
