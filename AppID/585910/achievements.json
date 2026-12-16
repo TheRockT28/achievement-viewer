@@ -1,0 +1,122 @@
+{
+  "WGR_BOSS1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_BOSS2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_BOSS3": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_BOSS4": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_BOSS5": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_BOSS6": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_BOSS7": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_BOSS8": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_ColorAnnie": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_ColorBullet": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_ColorClint": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_ColorDoris": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_ETC1": {
+    "earned": true,
+    "earned_time": 1785817736
+  },
+  "WGR_ETC2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_ETC3": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_ETC4": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_NoContinueAllEasy": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_NoContinueAllHard": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_NoContinueAllNormal": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_NoContinueEasy": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_NoContinueHard": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_NoContinueNormal": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_STAGE1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_STAGE2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_STAGE3": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_STAGE4": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_STAGE5": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_STAGE6": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_STAGE7": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WGR_STAGE8": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
