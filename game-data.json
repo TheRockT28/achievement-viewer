@@ -1,5 +1,5 @@
 {
-  "last_updated": 1797452831,
+  "last_updated": 1797452919,
   "total_games": 2,
   "games": [
     {
@@ -87,7 +87,7 @@
             "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2000950/830155f9f5cc74be9fda99739618e18f2db001b4.jpg",
             "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2000950/779ea3a117ee864e16b071eb0ee76531435fe511.jpg",
             "hidden": false,
-            "percent": "19.2",
+            "percent": "19.1",
             "group": "Base Game"
           },
           "NOFRIENDLYFIRE": {
