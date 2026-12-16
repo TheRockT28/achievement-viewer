@@ -1,0 +1,110 @@
+{
+  "FindSkillBook": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FinishCSI": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GiveTicket": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "HackTurret": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "HighRatedEvaluation": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Kill3WithExplosion": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "KillBikerWithHisBike": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "KillEnemyWithThrowable": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "L15Efficiency": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ModifyAuto9": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Ql01station": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Ql04soot": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Ql06ED": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Ql09bank": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Ql12mall": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Ql17prisonbreak": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Ql21ocphq": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Ql25wendel": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "Ql27ENDGAME": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SaveCat": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SecretArcadeRoom": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SecretAuto9Board": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ShootInTheBalls": {
+    "earned": true,
+    "earned_time": 1730217709
+  },
+  "ShootingRangeBronze": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ShootingRangeGold": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ShootingRangeSilver": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SkillBranchMax": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
