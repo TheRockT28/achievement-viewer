@@ -1,0 +1,334 @@
+{
+  "TROPHY_ACHIEVED_MASTER_FOUR_RANK_JOB": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_CLEAR_CHAOS_DIFFICULTY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_CLEAR_LEVEL200_ON_CHAOS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_CLEAR_SUB_MISSION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_COMPLETE_JOB_TREE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_COMPLETE_SUB_MISSION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DEFEAT_USAB": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DEFEAT_UTON": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC1_CLEAR_TRIALS_OF_THE_DRAGON_KING": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC1_EQUIPPED_FOUR_OR_BETTER_RANK_ACCESSORY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC1_EQUIPPED_STAFF": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC1_GET_RAT_TAIL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC1_MISION_EBON_MEMORIES": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC1_MISSION_CORNELIAS_HOPE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC1_MISSION_LIGHT_OF_POSSIBILLITY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC1_TALKED_TO_BAHAMUT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC1_UNLOCKED_CLASS_TREE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC1_UNLOCKED_ENTIRETY_OF_EVOCATION_OR_ULTIMA_TREE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC1_UNLOCKED_EVOKER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC1_UNLOCKED_SUMMONER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC2_CLEAR_LEVEL30_ON_RAID": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC2_CLEAR_RAID_DUNGEON": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC2_DEFEAT_UGUA": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC2_ENCOUNTERED_RAID_CHAOS_EVENT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC2_GAVE_MAGICPOT_ELIXIR": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC2_GET_ALL_MYTHICAL_BEAST": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC2_MAX_INTIMACY_SMITH_UTON": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC2_MAX_INTIMACY_UAST": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC2_MISSION_BIG_BRIDGE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC2_SUMMON_MONSTER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC2_UGIL_GIVE_ME_ACCESSORY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC2_UNLOCKED_BLUE_MAGE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC2_USED_DIMENSION_BRINGER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC3_ACQUIRED_GARLAND_ARMOR": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC3_ACQUIRED_GUN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC3_DEFEAT_HELL_RISEN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC3_DEFEAT_JACK_GARLAND": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC3_DEFEAT_LIGHT_OF_ORDER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC3_DEFEAT_MANIKIN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC3_DEFEAT_TRANSCENDANT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC3_MISSION_SUPREME_ILLUSIONS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC3_UNLOCKED_GAMBLER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC3_UNLOCKED_HUNTER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC3_UNLOCK_ALL_MARKSMAN_TREE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_DLC3_USE_REPLICATION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_FIRST_ANIMA_CRYSTAL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_FIRST_ANIMA_FRAGMENT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_FIRST_ARTIFACT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_FIRST_SOUL_BURST": {
+    "earned": true,
+    "earned_time": 1722746449
+  },
+  "TROPHY_FIRST_WEAPON_ABILITY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_FULL_UPGRADE_SPECIAL_EFFECT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_MISSION_DARK_ELF": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_MISSION_EARTH_MEMORIES": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_MISSION_FAMILIAR_PLACE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_MISSION_FIRE_MEMORIES": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_MISSION_FRAUGHT_JOURNEY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_MISSION_ILLUSION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_MISSION_JOURNEY_BEGIN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_MISSION_NATURAL_DISTORTION": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_MISSION_PAST_PHANTOM": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_MISSION_PAST_SCHEME": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_MISSION_POISON_MEMORIES": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_MISSION_REMEMBER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_MISSION_REMEMBERING_HOME": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_MISSION_SUFFERING_OF_FOOL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_MISSION_WATER_MEMORIES": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_MISSION_WIND_MEMORIES": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_PLATINUM": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_UNLOCKED_ADVANCED_JOB": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_UNLOCKED_ALL_JOB": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_UNLOCKED_ASSASSIN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_UNLOCKED_BREAKER": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_UNLOCKED_CYCLIC_WARRIOR": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_UNLOCKED_DARK_KNIGHT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_UNLOCKED_LIBERATOR": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_UNLOCKED_NINJA": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_UNLOCKED_PALADIN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_UNLOCKED_SAGE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_UNLOCKED_TYRANT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_UNLOCKED_VOID_KNIGHT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_UNLOCK_ALL_JOB_BONUS": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_USED_MASTER_POINT": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "TROPHY_USE_JOB_CREST": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
