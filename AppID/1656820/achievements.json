@@ -1,0 +1,78 @@
+{
+  "eTrophyID_BrokenBlackCristal": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "eTrophyID_BrokenJizo": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "eTrophyID_Clear68KMode": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "eTrophyID_ClearArrangeMode": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "eTrophyID_ClearArrangeModeByCotton": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "eTrophyID_ClearArrangeModeBySilk": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "eTrophyID_ClearedStageLeaving_6_Magics": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "eTrophyID_Collected_6_SameMagic": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "eTrophyID_EntryYazuka": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "eTrophyID_JewelCounterMax": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "eTrophyID_KilledBossAtBarrier": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "eTrophyID_KilledBossAtFairy": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "eTrophyID_KilledBossAtMagic": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "eTrophyID_LegendaryWitch": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "eTrophyID_NomissStage1st": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "eTrophyID_NomissStage1st_to_2nd": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "eTrophyID_NomissStage1st_to_3rd": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "eTrophyID_PlayTA_2_Min": {
+    "earned": true,
+    "earned_time": 1786085886
+  },
+  "eTrophyID_PlayTA_5_Min": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
