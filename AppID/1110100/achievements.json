@@ -1,0 +1,142 @@
+{
+  "CombatPlay_All_TierLvl0": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CombatPlay_All_TierLvl1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CombatPlay_All_TierLvl2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CombatPlay_All_TierLvl3": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CombatPlay_Ranked_TierLvl0": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CombatPlay_Ranked_TierLvl1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CombatPlay_Ranked_TierLvl2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CombatPlay_Ranked_TierLvl3": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CombatWin_Ranked_TierLvl0": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CombatWin_Ranked_TierLvl1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CombatWin_Ranked_TierLvl2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CombatWin_Ranked_TierLvl3": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CompletionFull_Arcade_10Characters_TierLvl2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CompletionFull_Arcade_5Characters_TierLvl1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CompletionFull_Arcade_COM_BlackSentry_TierLvl1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CompletionFull_Arcade_COM_Drakkon_TierLvl1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CompletionFull_Arcade_COM_RangerSlayer_TierLvl1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CompletionFull_Arcade_S01_Goldar_TierLvl1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CompletionFull_Arcade_S01_GreenRanger_TierLvl1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CompletionFull_Arcade_S01_RedRanger_TierLvl1": {
+    "earned": true,
+    "earned_time": 1786078832
+  },
+  "CompletionFull_Arcade_S07_MagnaDefender_TierLvl1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CompletionFull_Arcade_S13_KatRanger_TierLvl1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "CompletionFull_Arcade_S21_YellowRanger_TierLvl1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GET_ALL_TROPHIES": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "HighestLeague_TierLvl1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "HighestLeague_TierLvl2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "HighestLeague_TierLvl3": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "HighestLeague_TierLvl4": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "HighestLeague_TierLvl5": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "HighestLeague_TierLvl6": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "HighestLeague_TierLvl7": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LvlUpPlayer_TierLvl0": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LvlUpPlayer_TierLvl1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LvlUpPlayer_TierLvl2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LvlUpPlayer_TierLvl3": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
