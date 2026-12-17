@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/cede247d21de983c4d0d8aed8b75d1324cac9bf3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
       "hidden": true,
-      "percent": "41.5",
+      "percent": "41.4",
       "group": "Base Game"
     },
     "Achievement4": {
@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/ab025f0eacc998f62125d7a7bb186e9fbdd95d24.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
       "hidden": true,
-      "percent": "32.5",
+      "percent": "32.4",
       "group": "Base Game"
     },
     "Achievement5": {
@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/a07e4dac160f638c24ac851ffc0aea19bc51f12d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
       "hidden": true,
-      "percent": "27.5",
+      "percent": "27.4",
       "group": "Base Game"
     },
     "Achievement6": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/94fa0722da3453c6cd222b97b77880c29f7dc97c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/a9b5e1d604fdee833a5cc17b1bff16c42ee2ebd5.jpg",
       "hidden": true,
-      "percent": "23.5",
+      "percent": "23.4",
       "group": "Base Game"
     },
     "Achievement9": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/caca2e3bed70ec5ce18c7d7e9a261aef5cf55737.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/a9b5e1d604fdee833a5cc17b1bff16c42ee2ebd5.jpg",
       "hidden": true,
-      "percent": "20.3",
+      "percent": "20.2",
       "group": "Base Game"
     },
     "Achievement11": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/8f23138781fcfe026db01e662dc371e4989e77d7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
       "hidden": false,
-      "percent": "16.2",
+      "percent": "16.1",
       "group": "Base Game"
     },
     "Achievement15": {
@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/b9035447f996165e28534b3c44efbaa6d8e975f2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
       "hidden": false,
-      "percent": "10.2",
+      "percent": "10.1",
       "group": "Base Game"
     },
     "Achievement16": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/1ecb9a2efacd9822676a57221e770e294176bcb8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
       "hidden": false,
-      "percent": "34.6",
+      "percent": "34.5",
       "group": "Base Game"
     },
     "Achievement19": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/db4c73fe207337b21d4112dcdf0e24b36d101792.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
       "hidden": false,
-      "percent": "43.1",
+      "percent": "43.0",
       "group": "Base Game"
     },
     "Achievement20": {
@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/c97461b35c26b932a49485ff5ae47191fd181409.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
       "hidden": false,
-      "percent": "11.3",
+      "percent": "11.2",
       "group": "Base Game"
     },
     "Achievement23": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/901fc090f41e93f4f798e81e06ab226d06fb158c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
       "hidden": true,
-      "percent": "3.0",
+      "percent": "2.9",
       "group": "Base Game"
     },
     "Achievement26": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/7d617edd1fe18419760f6f365a274c4fbe40567c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
       "hidden": false,
-      "percent": "3.4",
+      "percent": "3.3",
       "group": "Base Game"
     },
     "Achievement31": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/9f07d5b06a35ec4b44f7081de6851090d43ecdfb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
       "hidden": false,
-      "percent": "35.5",
+      "percent": "35.4",
       "group": "Base Game"
     },
     "Achievement33": {
@@ -306,7 +306,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/e968b36e4c3fba5addab9f4d4a31ddf935cb2804.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
       "hidden": false,
-      "percent": "50.9",
+      "percent": "50.7",
       "group": "Base Game"
     },
     "Achievement35": {

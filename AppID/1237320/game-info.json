@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/aaee1d49b493d90176b48622b12e808bf5dd9238.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/c44105e8ec2a40d8303b88f5cf95272ee5da3ce1.jpg",
       "hidden": false,
-      "percent": "59.9",
+      "percent": "60.0",
       "group": "Base Game"
     },
     "POWER_LEVEL_REACH_NUM": {
@@ -207,7 +207,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/76173ba3e7fbbb8574009a02ce40538d08122960.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/6ffd0c7fe50c32c2a67f275a24efb7ff4ba1db5d.jpg",
       "hidden": false,
-      "percent": "15.3",
+      "percent": "15.2",
       "group": "Base Game"
     },
     "DEFENCE_LEVEL_REACH_NUM": {

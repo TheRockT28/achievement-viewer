@@ -243,7 +243,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/1511f7cd6054fa49bc47594d9131b98c70df46f4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/f6057c08825ca6019ffbbc41a29b9239be3208bd.jpg",
       "hidden": false,
-      "percent": "47.6",
+      "percent": "47.7",
       "group": "Base Game"
     },
     "Act2Chapter4StoryPoint": {
@@ -297,7 +297,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/fe05f278af5c595a33c186b2694447fbca2b05ab.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/ab3706994761b1934c4cb8be7e4ccb3254f60ef4.jpg",
       "hidden": false,
-      "percent": "32.9",
+      "percent": "33.0",
       "group": "Base Game"
     },
     "Act4Chapter1StoryPoint": {
@@ -414,7 +414,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/04025256ff379eb0027a7b5cec3f5b3983a146f0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/94e545f7d843ba23a02c9e0fbdd05d788948112e.jpg",
       "hidden": false,
-      "percent": "4.9",
+      "percent": "5.0",
       "group": "Base Game"
     },
     "EscapeCharacterMaxLevelX6": {
@@ -549,7 +549,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/09dacc5c1522cd24a6c2539f377a9462bd81bbf8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/9579831ad864315dc15d6d0e42485c9e34223bee.jpg",
       "hidden": false,
-      "percent": "51.6",
+      "percent": "51.7",
       "group": "Base Game"
     },
     "ArcadePlay": {
