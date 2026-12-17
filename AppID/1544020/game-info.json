@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/92a325b79becc219cfea5f22f1cac01747d9fb59.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/8813249fe61a48ee9717921d86bb9a24c51e9ecc.jpg",
       "hidden": true,
-      "percent": "20.0",
+      "percent": "20.1",
       "group": "Base Game"
     },
     "GRP25ENEMIES": {
@@ -342,7 +342,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/8839933ab70178b87d3c5d50bc9f922cc2b13d72.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/bcd28f9211dab751d6fffc54eb3f5102f8fe1bd6.jpg",
       "hidden": false,
-      "percent": "2.0",
+      "percent": "2.1",
       "group": "Base Game"
     },
     "FINISH_RIOT_MODE": {

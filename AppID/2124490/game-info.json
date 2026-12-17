@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/cb4d76d82488f4078c6e630d7f3582ed29d6daff.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/477b9fc649892a0e84623f3512b096471ea57202.jpg",
       "hidden": true,
-      "percent": "55.9",
+      "percent": "55.8",
       "group": "Base Game"
     },
     "MeetMaria": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/d321ddaad92a2ff05966e770821daef8b0a0eaf7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/53f6c68898176f9f56b74b78c80ef97560cf3481.jpg",
       "hidden": true,
-      "percent": "53.8",
+      "percent": "53.7",
       "group": "Base Game"
     },
     "DefeatFleshLip": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/b0e8939712bffbd18a72a8b80b197c38d78fdbb2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/8fa7a5704fefa57a73fe27f0156a5f22fadb7c93.jpg",
       "hidden": true,
-      "percent": "49.8",
+      "percent": "49.7",
       "group": "Base Game"
     },
     "SurvivePyramidHeadChase": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/aea36b69650dccd830264f01d3083bfb319fdfde.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/dc253d4e287ad3fe913dc2468e51a44554c1891d.jpg",
       "hidden": true,
-      "percent": "46.3",
+      "percent": "46.2",
       "group": "Base Game"
     },
     "DefeatAbstractDaddy": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/b5f17202bdc02ebf6663bee559525804123be77c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/919dfdcbb22a6165d6560e6e37928708e67e714a.jpg",
       "hidden": true,
-      "percent": "41.7",
+      "percent": "41.6",
       "group": "Base Game"
     },
     "LongSwimInTolucaLake": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/79603ba615953bbf18f52bc91bf6f722eb089bd4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/06b1a4e4049db78bc6ded330df15f4c23265f6ac.jpg",
       "hidden": false,
-      "percent": "55.0",
+      "percent": "54.9",
       "group": "Base Game"
     },
     "TryToOpenClosedDoors": {
@@ -252,7 +252,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/f41dde3c831e5b86a0c4d89da9fb9956bcb6632b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/832d432ddd398abd433ce3953d9735c9512533f2.jpg",
       "hidden": false,
-      "percent": "57.0",
+      "percent": "56.9",
       "group": "Base Game"
     },
     "EndingLeave": {

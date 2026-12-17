@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/95fc4e1756fb01c6e50a5bc48fd28e964a59fe5f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/b1ffc0d49e98b0cfe041a032c86eb186597a2894.jpg",
       "hidden": false,
-      "percent": "61.1",
+      "percent": "61.0",
       "group": "Base Game"
     },
     "FIRST_ACCEL_COMBO": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/192ec90e08f207d24fc56eded8652366a26760a7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/f26f987b72908f4fb140853fecae04f33d1f7df7.jpg",
       "hidden": false,
-      "percent": "12.3",
+      "percent": "12.2",
       "group": "Base Game"
     },
     "FIRST_ALL_MISSION_CLEAR": {
