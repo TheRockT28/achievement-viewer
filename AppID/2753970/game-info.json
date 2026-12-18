@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/ed189be029b2b6969ab1e8af00a61ab9d085c244.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
       "hidden": true,
-      "percent": "48.4",
+      "percent": "48.5",
       "group": "Base Game"
     },
     "StoppedThanos": {
@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/13b36a82cd691d7bf5ef52b4e57de8bebd22ec97.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
       "hidden": true,
-      "percent": "45.0",
+      "percent": "45.1",
       "group": "Base Game"
     },
     "SavedSilverSurfer": {
@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/196361b40fe966a3f54f6fe52f19a5b9565b7f82.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
       "hidden": true,
-      "percent": "41.1",
+      "percent": "41.2",
       "group": "Base Game"
     },
     "StoppedAnnihilus": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/4001534717af484129b250128aa5bd4c18b4652e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
       "hidden": false,
-      "percent": "37.8",
+      "percent": "37.9",
       "group": "Base Game"
     },
     "CaptainAmericaDeflect": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/356cf18c6803292394309d44a32a5227a24f430c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
       "hidden": false,
-      "percent": "4.2",
+      "percent": "4.3",
       "group": "Base Game"
     },
     "PhylaVellTeleport": {
@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/afc49240c52c691580650a3bbc5a1752ba2f7bb6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
       "hidden": false,
-      "percent": "7.6",
+      "percent": "7.7",
       "group": "Base Game"
     },
     "PhoenixFireDash": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/4a88392819495d5a1040fcaab5dc057ce1bb4b21.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
       "hidden": false,
-      "percent": "42.2",
+      "percent": "42.3",
       "group": "Base Game"
     },
     "GalacticChallenger": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/46214089987fb700d0abe021cbee38de6e701dd8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
       "hidden": true,
-      "percent": "4.6",
+      "percent": "4.7",
       "group": "Base Game"
     },
     "SpecialAttackAssemble": {

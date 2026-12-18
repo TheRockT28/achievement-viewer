@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/329050/83eb15b892ccf8f8ba3f90ab660c97c922f206cd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/329050/acecb4d67ec377e14954e7f91127943753dce3f4.jpg",
       "hidden": false,
-      "percent": "2.2",
+      "percent": "2.3",
       "group": "Base Game"
     },
     "A_THRONE_OF_GLORY": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/329050/138f4d0987327774c3a854064b92dc22eb003cd9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/329050/9ce62379eb62d3fba4c1f62785f1f2993a725490.jpg",
       "hidden": false,
-      "percent": "2.6",
+      "percent": "2.7",
       "group": "Base Game"
     },
     "MIGHT_MAKES_RIGHT": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/329050/24ba7e66e8d532b860c2360423f3d77efc9a6795.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/329050/fd49273e6b0a9d5729f34997ee4477c1e5b60e2d.jpg",
       "hidden": false,
-      "percent": "1.9",
+      "percent": "2.0",
       "group": "Base Game"
     },
     "RUTHLESS_EFFICIENCY": {
