@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/dcb3d9ff192d0bd91c63e7186158b6e3ec12e743.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/026fdae2617884ad7ec7f62a53febe8713924c69.jpg",
       "hidden": true,
-      "percent": "60.4",
+      "percent": "60.5",
       "group": "Base Game"
     },
     "DefeatPyramidHead": {
@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/cb4d76d82488f4078c6e630d7f3582ed29d6daff.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/477b9fc649892a0e84623f3512b096471ea57202.jpg",
       "hidden": true,
-      "percent": "55.9",
+      "percent": "56.0",
       "group": "Base Game"
     },
     "MeetMaria": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/d321ddaad92a2ff05966e770821daef8b0a0eaf7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/53f6c68898176f9f56b74b78c80ef97560cf3481.jpg",
       "hidden": true,
-      "percent": "53.8",
+      "percent": "53.9",
       "group": "Base Game"
     },
     "DefeatFleshLip": {

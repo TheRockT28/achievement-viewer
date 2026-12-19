@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/0421e8ed4d3f20221de98b5028d43ee147c4d7f1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/ee186ea28f5685c3b089cad70990aa39f5251e40.jpg",
       "hidden": false,
-      "percent": "41.3",
+      "percent": "41.2",
       "group": "Base Game"
     },
     "RAISE_ACHIEVEMENT_06": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/e7e1d7550f5a9c491a1339c9fad235a8736ed180.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/ee186ea28f5685c3b089cad70990aa39f5251e40.jpg",
       "hidden": false,
-      "percent": "28.7",
+      "percent": "28.6",
       "group": "Base Game"
     },
     "RAISE_ACHIEVEMENT_10": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/ed2cd7ff3cfe6dd0c104dabf596b49eb659fdb54.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/ee186ea28f5685c3b089cad70990aa39f5251e40.jpg",
       "hidden": false,
-      "percent": "35.3",
+      "percent": "35.2",
       "group": "Base Game"
     },
     "RAISE_ACHIEVEMENT_11": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/a839691bc8cff2f46b7c73171e8d70bf294511f8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/ee186ea28f5685c3b089cad70990aa39f5251e40.jpg",
       "hidden": false,
-      "percent": "16.9",
+      "percent": "16.8",
       "group": "Base Game"
     },
     "RAISE_ACHIEVEMENT_12": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/24d9a4749ea5ce1309be5ca975202d93facae258.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/ee186ea28f5685c3b089cad70990aa39f5251e40.jpg",
       "hidden": false,
-      "percent": "33.9",
+      "percent": "33.8",
       "group": "Base Game"
     },
     "RAISE_ACHIEVEMENT_13": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/5b55fd6b6a95f9881eeb64e7210e1e0614e319f0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/ee186ea28f5685c3b089cad70990aa39f5251e40.jpg",
       "hidden": false,
-      "percent": "21.7",
+      "percent": "21.6",
       "group": "Base Game"
     },
     "RAISE_ACHIEVEMENT_14": {
@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/a6c97ab1ddd6bc1e3fe4e98e53d3a55800d43fbd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/ee186ea28f5685c3b089cad70990aa39f5251e40.jpg",
       "hidden": false,
-      "percent": "32.0",
+      "percent": "31.9",
       "group": "Base Game"
     },
     "RAISE_ACHIEVEMENT_16": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/2d0eb8b73f5696894335c4dbfc0414e1a3a93fbf.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/ee186ea28f5685c3b089cad70990aa39f5251e40.jpg",
       "hidden": false,
-      "percent": "22.9",
+      "percent": "22.8",
       "group": "Base Game"
     },
     "RAISE_ACHIEVEMENT_19": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/a30eb00d5ffdb11b97405d63c66820fb3873e8e1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/ee186ea28f5685c3b089cad70990aa39f5251e40.jpg",
       "hidden": false,
-      "percent": "15.0",
+      "percent": "14.9",
       "group": "Base Game"
     },
     "RAISE_ACHIEVEMENT_26": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/b233421247753f0626906bc22733177c436a4f8e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/ee186ea28f5685c3b089cad70990aa39f5251e40.jpg",
       "hidden": false,
-      "percent": "47.0",
+      "percent": "47.1",
       "group": "Base Game"
     },
     "RAISE_ACHIEVEMENT_33": {
