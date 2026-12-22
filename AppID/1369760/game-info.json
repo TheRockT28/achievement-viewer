@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1369760/ca994633839b9d1895ca4adf788cfb31d14784ef.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
       "hidden": false,
-      "percent": "80.1",
+      "percent": "80.0",
       "group": "Base Game"
     },
     "NG3RE_achievement_04": {
@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1369760/72a57f8a56ba4fbde7975177b01606ff65a1fe1f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1369760/71d6f7c6de8fd2b9aed5d194df460f2d77487456.jpg",
       "hidden": false,
-      "percent": "82.2",
+      "percent": "82.1",
       "group": "Base Game"
     },
     "NG3RE_achievement_05": {

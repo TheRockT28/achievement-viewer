@@ -207,7 +207,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/76173ba3e7fbbb8574009a02ce40538d08122960.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/6ffd0c7fe50c32c2a67f275a24efb7ff4ba1db5d.jpg",
       "hidden": false,
-      "percent": "15.2",
+      "percent": "15.3",
       "group": "Base Game"
     },
     "DEFENCE_LEVEL_REACH_NUM": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/192ec90e08f207d24fc56eded8652366a26760a7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/f26f987b72908f4fb140853fecae04f33d1f7df7.jpg",
       "hidden": false,
-      "percent": "12.2",
+      "percent": "12.3",
       "group": "Base Game"
     },
     "FIRST_ALL_MISSION_CLEAR": {
