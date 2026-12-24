@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/7af3a0aa3ab0479c084e29a73b28565e88815c1e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/991cb4d9f267e11975d7474e821c74d678c8279d.jpg",
       "hidden": false,
-      "percent": "31.1",
+      "percent": "31.0",
       "group": "Base Game"
     },
     "TROPHY_ID_COMPLETE_100_PERCENT_STORYMODE": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/92293aa7c267e5f02509d91ce3a0d9e08bf5d68f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/991cb4d9f267e11975d7474e821c74d678c8279d.jpg",
       "hidden": false,
-      "percent": "5.4",
+      "percent": "5.3",
       "group": "Base Game"
     },
     "TROPHY_ID_KOTH_VOTE_CORRECTLY_10_TIMES": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/44a9a5aedfcaeac10eb2a82cce6e600c4b113a0c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/991cb4d9f267e11975d7474e821c74d678c8279d.jpg",
       "hidden": false,
-      "percent": "8.6",
+      "percent": "8.5",
       "group": "Base Game"
     },
     "TROPHY_ID_OPEN_100_CHESTS": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/9f3a317183f5cc1639758f3a9ee230fdf24d1e79.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/991cb4d9f267e11975d7474e821c74d678c8279d.jpg",
       "hidden": false,
-      "percent": "10.1",
+      "percent": "10.0",
       "group": "Base Game"
     },
     "TROPHY_ID_PERFORM_EVERY_SUPERMOVE": {
@@ -243,7 +243,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/db8183ea5241eb7b0c2d0929dec97bf69e5834be.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/991cb4d9f267e11975d7474e821c74d678c8279d.jpg",
       "hidden": false,
-      "percent": "1.8",
+      "percent": "1.7",
       "group": "Base Game"
     },
     "TROPHY_ID_CONNECT_10_SHOTS_WITHOUT_MISSING_SHOT_MATCH": {
@@ -405,7 +405,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/bfedb898457b178410e4a2a7bbc17c112519e3d1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/991cb4d9f267e11975d7474e821c74d678c8279d.jpg",
       "hidden": false,
-      "percent": "1.6",
+      "percent": "1.5",
       "group": "Base Game"
     },
     "TROPHY_ID_SU_WIN_WITH_ONLY_LASER_ATTACKS": {
@@ -414,7 +414,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/46958887d444a99797e8a6e4d7fd5b9a33695970.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/991cb4d9f267e11975d7474e821c74d678c8279d.jpg",
       "hidden": false,
-      "percent": "4.5",
+      "percent": "4.4",
       "group": "Base Game"
     },
     "TROPHY_ID_WW_WIN_USE_ALL_BUFFS_END_WITH_PRINCESS_POWER": {
@@ -639,7 +639,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/2e5190aaa1002e62d4843f8608ad3720cdc36da3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/2c24da1b9bdbe747d0186cbe70fc0f1a9f633760.jpg",
       "hidden": false,
-      "percent": "2.1",
+      "percent": "2.0",
       "group": "Base Game"
     },
     "TROPHY_ID_DS_WIN_AND_USE_EACH_PARADEMON": {

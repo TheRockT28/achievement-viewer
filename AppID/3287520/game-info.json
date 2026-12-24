@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/fb5e4304086f6069bf9419303b2513725bb09af1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/f7bf1664be7b91f4ddb3609b73c74a8754258dbc.jpg",
       "hidden": false,
-      "percent": "55.4",
+      "percent": "55.3",
       "group": "Base Game"
     },
     "11_DUAL_WALLRUN": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/61ef88081491c2582257a143e0de52ec3e506152.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/f7bf1664be7b91f4ddb3609b73c74a8754258dbc.jpg",
       "hidden": false,
-      "percent": "54.0",
+      "percent": "53.9",
       "group": "Base Game"
     },
     "12_IZUNA": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/821f7bcc3099463614c9a1ddc0b91c421b7c59b4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/f7bf1664be7b91f4ddb3609b73c74a8754258dbc.jpg",
       "hidden": false,
-      "percent": "52.4",
+      "percent": "52.3",
       "group": "Base Game"
     },
     "13_NECK_THROW": {
@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/e2f09658c3a847f4c34b55e964757396b490e41b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/f7bf1664be7b91f4ddb3609b73c74a8754258dbc.jpg",
       "hidden": false,
-      "percent": "51.3",
+      "percent": "51.2",
       "group": "Base Game"
     },
     "17_HADODAN": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/e63e0992dc236c78ff7c750356d9611967f83372.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/f7bf1664be7b91f4ddb3609b73c74a8754258dbc.jpg",
       "hidden": false,
-      "percent": "38.9",
+      "percent": "38.8",
       "group": "Base Game"
     },
     "18_TRAVERSE_TOKYO": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/3e3f7ccac9828e7149524016444e1dc72fd9c4a5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/f7bf1664be7b91f4ddb3609b73c74a8754258dbc.jpg",
       "hidden": true,
-      "percent": "19.7",
+      "percent": "19.6",
       "group": "Base Game"
     },
     "24_GAMECLEAR_WARRIOR": {

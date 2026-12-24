@@ -540,7 +540,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/38c52c8456d4b176c0769c90536d8ffec5f51c10.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/d4f6406e72bfd5aaa2f34bad12138357bf3bffe1.jpg",
       "hidden": false,
-      "percent": "51.7",
+      "percent": "51.8",
       "group": "Base Game"
     },
     "CreateAndPublishMap": {
@@ -918,7 +918,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/e724413865c2da466274beb36667e8995e828be7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/7d934a53cc1cc5128eae98e89e747789c2656994.jpg",
       "hidden": true,
-      "percent": "8.3",
+      "percent": "8.4",
       "group": "Base Game"
     },
     "DLC_Campaign_3": {
@@ -1548,7 +1548,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/6012e8bdfaea1260d5601bd2c34fe8d8f259d784.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/d9dcdf32fef519b6c88a90b6af65130eff202763.jpg",
       "hidden": false,
-      "percent": "1.6",
+      "percent": "1.7",
       "group": "Base Game"
     },
     "OP8_WinWithBernie": {

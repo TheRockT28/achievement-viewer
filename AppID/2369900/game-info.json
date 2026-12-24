@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/91725bb3b28ff5010f0f719afc045a4ea50f6794.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
       "hidden": false,
-      "percent": "36.3",
+      "percent": "36.2",
       "group": "Base Game"
     },
     "TRP_DDS01_04": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/f9c264f007e2010bcaaed2f04fa6d458a1cb8ce1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
       "hidden": false,
-      "percent": "32.9",
+      "percent": "32.8",
       "group": "Base Game"
     },
     "TRP_DDS01_07": {
@@ -342,7 +342,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/5cfd337508c7e7eeee9ce27c83f5018795be2dca.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
       "hidden": false,
-      "percent": "51.0",
+      "percent": "50.9",
       "group": "Base Game"
     },
     "TRP_DDS03_02": {
@@ -441,7 +441,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/a3bab3fc027aef10d496fc44a75f1b2a3e43fd18.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
       "hidden": false,
-      "percent": "20.8",
+      "percent": "20.9",
       "group": "Base Game"
     },
     "TRP_DDS03_13": {
@@ -459,7 +459,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/5ff54239d1463240d8366e9f890f280a4b1a4067.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2369900/6686897e07f4761a161c7d5abc23f7e8a95dad49.jpg",
       "hidden": false,
-      "percent": "18.5",
+      "percent": "18.6",
       "group": "Base Game"
     },
     "TRP_DDS03_15": {
