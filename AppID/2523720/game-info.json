@@ -252,7 +252,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/cb521cae0ef49350d52d627290d9b2a6bac16544.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/cb521cae0ef49350d52d627290d9b2a6bac16544.jpg",
       "hidden": false,
-      "percent": "37.6",
+      "percent": "37.5",
       "group": "Base Game"
     },
     "HONOR_BOUND": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/b0ff5780323210ad7c2dd76a4e4703d9060b4e7a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/b0ff5780323210ad7c2dd76a4e4703d9060b4e7a.jpg",
       "hidden": false,
-      "percent": "63.2",
+      "percent": "63.1",
       "group": "Base Game"
     },
     "CLUSTERLUCK": {
@@ -360,7 +360,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/40437877ecd9a66ff49fbf68fc83804f45c8d10a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/40437877ecd9a66ff49fbf68fc83804f45c8d10a.jpg",
       "hidden": false,
-      "percent": "25.9",
+      "percent": "25.8",
       "group": "Base Game"
     },
     "DONT_HATE_THE_PLAYER": {
@@ -441,7 +441,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/d90c472b2ce4fe1e69c62ebcbc7bcbae168c1ee0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/d90c472b2ce4fe1e69c62ebcbc7bcbae168c1ee0.jpg",
       "hidden": false,
-      "percent": "20.8",
+      "percent": "20.7",
       "group": "Base Game"
     },
     "LEVEL10": {
@@ -459,7 +459,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/04bc86572a26fbcde75cddd07b71a414436079b5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2523720/04bc86572a26fbcde75cddd07b71a414436079b5.jpg",
       "hidden": false,
-      "percent": "9.0",
+      "percent": "8.9",
       "group": "Base Game"
     },
     "REUP": {

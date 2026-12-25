@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/5c2ccb9ab936f291168dc9f438338cdba70e6358.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/633aee60820541f47158c0697bc1450be54c82b1.jpg",
       "hidden": false,
-      "percent": "27.1",
+      "percent": "27.0",
       "group": "Base Game"
     },
     "TROPHY_QUEST_COMP": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/b10971821a2ad6b005d7ed8e3addfef636a2d36f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/92e26d80ce57ff6eea20ffd488d91998e14b2fa2.jpg",
       "hidden": false,
-      "percent": "15.4",
+      "percent": "15.3",
       "group": "Base Game"
     },
     "TROPHY_SUPPORT_LV": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/72ab4f42b205d950bd47b2ded8c781926116e0a9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/53eca58878fd706ce5f4fc961a7d08ff71eaf4ef.jpg",
       "hidden": false,
-      "percent": "49.5",
+      "percent": "49.4",
       "group": "Base Game"
     },
     "TROPHY_MONEY": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/d6ca7717bb4000dcf95fbdd42b317671d550326e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/0052207d34a6e5dae753a430bba9285f9f016fdf.jpg",
       "hidden": false,
-      "percent": "32.3",
+      "percent": "32.2",
       "group": "Base Game"
     },
     "TROPHY_WEAPON_CUSTOM_COUNT": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/876c3ea9b66f740443f09e878bf4d40ce47d5426.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/6d9b8157d5b9567ca17de2eee3a2ad4951f35455.jpg",
       "hidden": false,
-      "percent": "54.0",
+      "percent": "53.9",
       "group": "Base Game"
     },
     "TROPHY_ARMOR_CUSTOM_COUNT": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/7c7511a9d948eaedbd10d5b97ef08362aeb83936.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/6a71643f013500024f64b695d16ef04ef8d3fba0.jpg",
       "hidden": false,
-      "percent": "51.2",
+      "percent": "51.1",
       "group": "Base Game"
     },
     "TROPHY_QUARTZ_CUSTOM_COUNT": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/af65d5f4f2baca75e81b2ce575e5b10e638af916.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/dc9c77c4e6e3a1a30ac8e68a1ffa2d1f4be7a194.jpg",
       "hidden": false,
-      "percent": "25.3",
+      "percent": "25.2",
       "group": "Base Game"
     },
     "TROPHY_ORBMENT_SLOT_COMP": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/84ba21f53d8db6fc94dfa7464cfa39f8ea386e8f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/ab5caa3cd33de1385721d46438c08f37283aeded.jpg",
       "hidden": false,
-      "percent": "30.3",
+      "percent": "30.2",
       "group": "Base Game"
     },
     "TROPHY_GET_STRONG_WEAPON": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/688a856bb7d0928c899811f40a0c4c1be2906a1b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/cac91c340cb83d3b999028746ad94e3300fe2ba0.jpg",
       "hidden": false,
-      "percent": "60.1",
+      "percent": "60.0",
       "group": "Base Game"
     },
     "TROPHY_SCRAFT_COUNT": {
@@ -252,7 +252,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/67425a51ab255ddb4cbd9840514fac3d151cd78e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/5d57ece3bce291c1c26d66063e5c6343689595d9.jpg",
       "hidden": false,
-      "percent": "68.8",
+      "percent": "68.7",
       "group": "Base Game"
     },
     "TROPHY_OVERDRIVE_COUNT": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/dcb55041eff8164f8682002149b8f2dbd83d444f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/dd35b7b5fb0cf0ca7246a85a65e755e933de12db.jpg",
       "hidden": false,
-      "percent": "52.7",
+      "percent": "52.6",
       "group": "Base Game"
     },
     "TROPHY_TAC_BONUS_COUNT": {
@@ -297,7 +297,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/bc71a99dda6c55055e0fb0ac232ef1cb0e79a2f0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/b8ad501b7cd9cf06180f6b4b4652ac3bac1e8008.jpg",
       "hidden": false,
-      "percent": "59.3",
+      "percent": "59.2",
       "group": "Base Game"
     },
     "TROPHY_KILL_COUNT_1": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/3f3c62aaaea4d37e7012a6e681f954b4457f2aa4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/938d1045effc5bf948d8cff0baa7b95b2340bc51.jpg",
       "hidden": false,
-      "percent": "57.3",
+      "percent": "57.2",
       "group": "Base Game"
     },
     "TROPHY_NIGHTMARE": {
@@ -351,7 +351,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/191da8c7d7ee0ad85fb3b1d9da650495e1e98412.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/1ba6b052d35066b2b92c385b2f4e414bc2258080.jpg",
       "hidden": true,
-      "percent": "97.7",
+      "percent": "97.6",
       "group": "Base Game"
     },
     "TROPHY_SCENARIO_0": {
@@ -387,7 +387,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/089961f23e08e326983cab36097e60078a912e1d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/c30c80c1a1299642419435357239b19c6fe2b0aa.jpg",
       "hidden": true,
-      "percent": "63.5",
+      "percent": "63.4",
       "group": "Base Game"
     },
     "TROPHY_SCENARIO_4": {
@@ -396,7 +396,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/0f0a0ea879030967854faa6163744d7e0b3a934d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/169b207baa9b21ad889262887bcc0e335c3b8bdd.jpg",
       "hidden": true,
-      "percent": "60.6",
+      "percent": "60.5",
       "group": "Base Game"
     },
     "TROPHY_SCENARIO_5": {
@@ -405,7 +405,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/248d2354488950b77b5b71e2139b90fbb9a10106.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/660eddaff11d1fca478798a7165279c06fac5c85.jpg",
       "hidden": true,
-      "percent": "57.4",
+      "percent": "57.3",
       "group": "Base Game"
     },
     "TROPHY_SCENARIO_6": {
@@ -414,7 +414,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/839180cb32ba318ce229732758d53f60b1018de0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/9a468aef31dff118a49ca70e1725031db85d5dd5.jpg",
       "hidden": true,
-      "percent": "56.1",
+      "percent": "56.0",
       "group": "Base Game"
     },
     "TROPHY_SCENARIO_7": {
@@ -423,7 +423,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/6b1710f4b8ef8cc6ac5c746c74478d4d2733465e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/d5613c94a15a48d717f9e908e4c6949106584635.jpg",
       "hidden": true,
-      "percent": "54.0",
+      "percent": "53.9",
       "group": "Base Game"
     },
     "TROPHY_SCENARIO_8": {
@@ -432,7 +432,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/f2be5d43b4cfcb4bdbf4b3db1be727ab90907be3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/61e26efc8b8cd3841ed45e265a02bc7e031f0d15.jpg",
       "hidden": true,
-      "percent": "50.5",
+      "percent": "50.4",
       "group": "Base Game"
     },
     "TROPHY_SCENARIO_9": {
@@ -441,7 +441,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/25ada9ace10728021e9dc584a4912838f740fce0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4225980/7bdfdc2cb24a293286a304487101626a5e259c19.jpg",
       "hidden": true,
-      "percent": "46.9",
+      "percent": "46.8",
       "group": "Base Game"
     }
   },

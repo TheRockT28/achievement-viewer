@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/373dd32c32f78705dd916d2aba4521cb37a770df.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/44956d7cf4fc73c172bc6c677adb5e105b008610.jpg",
       "hidden": true,
-      "percent": "39.6",
+      "percent": "39.5",
       "group": "Base Game"
     },
     "BUY_ALL_WEAPONS": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/df2a9090ec427940683e35b0e5a7ef31ca7c40cf.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/58df61bef76dc46eab045c2306c4988f0221b782.jpg",
       "hidden": false,
-      "percent": "69.7",
+      "percent": "69.6",
       "group": "Base Game"
     },
     "BACKSTABBLIND": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/8bb1f0d0fd76c50344a6cd3eb0fd389f2ac070db.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/57192eb8971b821f62fb5ca2dfd578c8db246dd3.jpg",
       "hidden": true,
-      "percent": "35.9",
+      "percent": "35.8",
       "group": "Base Game"
     },
     "DISARM_ENEMY": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/f3dbbaf70b5b1dfb13380504b974f1b57f947224.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/7d4ea8cf2b6d20b1c5d2ff7be91706f9e5584f85.jpg",
       "hidden": true,
-      "percent": "62.0",
+      "percent": "61.9",
       "group": "Base Game"
     },
     "STORY_COLDOPEN": {
@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/be404414f711987723cd10631b60c5b3570b0140.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/f03f26a4d03c4d3cc2c62dfc8d045ff98dfb88fa.jpg",
       "hidden": true,
-      "percent": "90.8",
+      "percent": "90.7",
       "group": "Base Game"
     },
     "STORY_OUTBREAK": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/7bcc29fb14bc96f897bcd5daeb0230a5fc761b64.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/f5cc5aa14798453759a8b32e0ca35a313b518899.jpg",
       "hidden": true,
-      "percent": "88.1",
+      "percent": "88.0",
       "group": "Base Game"
     },
     "STORY_ESCAPE": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/c0b2d85cc60ff0051100e5dadd3072bef3b0bf51.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/0c8c588cbbbf94f3170e075d8e3218b81d07e9ed.jpg",
       "hidden": true,
-      "percent": "64.7",
+      "percent": "64.6",
       "group": "Base Game"
     },
     "STORY_HABITAT": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/b8fe3b1d6ad5722959a31fd54c31a22e603770d3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/d0ca15c8ea16b5069101f74545d70be3d625a5b6.jpg",
       "hidden": true,
-      "percent": "48.4",
+      "percent": "48.3",
       "group": "Base Game"
     },
     "STORY_HANGAR": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/b7e0c20807c35fb73aaf5c88257d06f6779f903e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/0c6ee6024d9f10ffbbc70fc98ac9ddca9dc9e610.jpg",
       "hidden": true,
-      "percent": "42.4",
+      "percent": "42.3",
       "group": "Base Game"
     },
     "PRINT_WEAPON": {
@@ -342,7 +342,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/8839933ab70178b87d3c5d50bc9f922cc2b13d72.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/bcd28f9211dab751d6fffc54eb3f5102f8fe1bd6.jpg",
       "hidden": false,
-      "percent": "2.0",
+      "percent": "2.1",
       "group": "Base Game"
     },
     "FINISH_RIOT_MODE": {

@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/45760/c460f8837da1db055e60288c20d5da2428eadab3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/45760/2209c5a8c915920984c11443265e1ee80930aa45.jpg",
       "hidden": false,
-      "percent": "14.4",
+      "percent": "14.3",
       "group": "Base Game"
     },
     "ACH_ID_ARCADE_CLEAR_1": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/45760/90d15f4597fdff3acc4acaf3c3ec760bd15bb96a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/45760/19cf607ff89375eae5b06df25e3c72d1e484cfeb.jpg",
       "hidden": false,
-      "percent": "4.1",
+      "percent": "4.0",
       "group": "Base Game"
     },
     "ACH_ID_BONUS_CLEAR_1": {

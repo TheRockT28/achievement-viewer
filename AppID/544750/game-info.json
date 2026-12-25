@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/04f139f54dc54dd446e4811dd08c8c639bd17367.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/c4281492d1ef2447ac7540ba98bb725c6c09bdc5.jpg",
       "hidden": true,
-      "percent": "17.7",
+      "percent": "17.6",
       "group": "Base Game"
     },
     "ACHIEVEMENT_03": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/a771db4850f33815c865ba8b5d50010d7ee80ee9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/aa6f37457172789fa8afa2a2956f56f521e8a973.jpg",
       "hidden": true,
-      "percent": "26.6",
+      "percent": "26.5",
       "group": "Base Game"
     },
     "ACHIEVEMENT_08": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/fd3f79ff742f4983157b303ff167c1d355201e38.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/f91479f123dbb368c7d1c36c1da66110dc79b706.jpg",
       "hidden": true,
-      "percent": "7.7",
+      "percent": "7.6",
       "group": "Base Game"
     },
     "ACHIEVEMENT_10": {
@@ -270,7 +270,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/160121ebac36624c1c20a6ea48258492ebf4214b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/1258908f514cc33fe5cba930b98ee5a797b7e1d6.jpg",
       "hidden": false,
-      "percent": "31.0",
+      "percent": "30.9",
       "group": "Base Game"
     },
     "ACHIEVEMENT_32": {
@@ -405,7 +405,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/c30cacedd837e66f5545fd1797fd0de1e1924ca7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/544750/b5b5e47501cdad2b0f004a9787e99c59820829d9.jpg",
       "hidden": false,
-      "percent": "19.7",
+      "percent": "19.6",
       "group": "Base Game"
     },
     "ACHIEVEMENT_48": {
