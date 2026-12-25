@@ -1,0 +1,94 @@
+{
+  "END_GAME": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ERC_ALL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FIRST_CHUNK": {
+    "earned": true,
+    "earned_time": 1798185361
+  },
+  "FISH_MARKET": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "GRENADE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "HOSPITAL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "KILLHEAVY": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "NGP_LORE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "OI_1": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "OI_2": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "OI_3": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "OI_4": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "OI_6": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "OI_7": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "OI_8": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "OI_9": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "PERK_ALL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "PLTN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "RADIO_COL": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "RIFLE": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SHOTGUN": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SMG": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "STR_DUNG": {
+    "earned": false,
+    "earned_time": 0
+  }
+}
