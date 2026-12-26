@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
       "hidden": true,
-      "percent": "45.1",
+      "percent": "45.0",
       "group": "Base Game"
     },
     "Achievement_06": {
@@ -423,7 +423,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/ed41308f3661c4d43df026167865ff712d2c83ea.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2238900/2a6d859e37bac54098b1fff711aae76f95e60db7.jpg",
       "hidden": false,
-      "percent": "68.4",
+      "percent": "68.3",
       "group": "Base Game"
     },
     "Achievement_47": {

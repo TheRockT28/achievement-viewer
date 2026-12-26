@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2535440/9bf33ccdd31d653da3aa5d0ff716339332d6f9fe.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2535440/9b0b147c979a352ac94e50b848a4b0c7aebcad8c.jpg",
       "hidden": false,
-      "percent": "95.5",
+      "percent": "95.6",
       "group": "Base Game"
     },
     "02_AnOrdinaryLife": {
@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2535440/24e22d914b6d3a2a4a738a6514e88c29e0f4d21a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2535440/016c0c3b341557516930850b79a5630ae6951905.jpg",
       "hidden": false,
-      "percent": "91.7",
+      "percent": "91.8",
       "group": "Base Game"
     },
     "03_TakeMeToHell": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2535440/146e9429f06a17a05ffbfc2d912388f48a02f9ff.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2535440/3968b4d1bcf318b731311b4b0dda0b8e82719aa8.jpg",
       "hidden": false,
-      "percent": "50.2",
+      "percent": "50.3",
       "group": "Base Game"
     },
     "07_ItsABugHunt": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2535440/431ed588f4326ba2ebcaacddb2ff60ee9b94f691.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2535440/de1bef1329813dee69f50573c9ed952fd48160a9.jpg",
       "hidden": false,
-      "percent": "44.9",
+      "percent": "45.0",
       "group": "Base Game"
     },
     "09_AsEvilAsDead": {
@@ -324,7 +324,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2535440/0f02d33061cace2d6efafba4e5b625ce435c8bde.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2535440/3a58f0f1a48b8241eb53adb4c7db6b202d3d3917.jpg",
       "hidden": false,
-      "percent": "35.7",
+      "percent": "35.8",
       "group": "Base Game"
     },
     "36_MeatballsLover": {

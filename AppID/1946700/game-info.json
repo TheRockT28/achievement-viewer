@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/7d6d7e312bbd437262359b65c1921209ab23853a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/a6ad4d69d1c106ecce7a1196865f53b646a15f76.jpg",
       "hidden": false,
-      "percent": "3.1",
+      "percent": "3.0",
       "group": "Base Game"
     },
     "find_one_memento": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/744d4fdd2a9c8d03cef643cdda22e8f03da2b27e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1946700/b7ca8df055d10a207814a66e6b9f99db605e33e8.jpg",
       "hidden": false,
-      "percent": "21.5",
+      "percent": "21.4",
       "group": "Base Game"
     },
     "collect_most_of_posters": {
