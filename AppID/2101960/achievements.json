@@ -1,5 +1,29 @@
 {
+  "ACodeInsteadOfASoul": {
+    "earned": false,
+    "earned_time": 0
+  },
   "AFlickerOfHope": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ANewAwakening": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ANewPath": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "AdvancedManeuvers": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "AgainstTheTide": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "AnEndToFear": {
     "earned": false,
     "earned_time": 0
   },
@@ -31,11 +55,19 @@
     "earned": false,
     "earned_time": 0
   },
+  "EyesOfTheVocation": {
+    "earned": false,
+    "earned_time": 0
+  },
   "FireSpreading": {
     "earned": false,
     "earned_time": 0
   },
   "FixingThings": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "FluffyFriends": {
     "earned": false,
     "earned_time": 0
   },
@@ -51,6 +83,10 @@
     "earned": false,
     "earned_time": 0
   },
+  "GameOfAppearances": {
+    "earned": false,
+    "earned_time": 0
+  },
   "HitLikeATrain": {
     "earned": false,
     "earned_time": 0
@@ -59,11 +95,35 @@
     "earned": false,
     "earned_time": 0
   },
+  "IAmTheWarden": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LacrimaeRerum": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LazarusProtocol": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "LineThemUp": {
+    "earned": false,
+    "earned_time": 0
+  },
   "MayItServeYouFaultFree": {
     "earned": false,
     "earned_time": 0
   },
   "MyBrothersKeeper": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "OneMansTrash": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "PointBlank": {
     "earned": false,
     "earned_time": 0
   },
@@ -83,7 +143,19 @@
     "earned": false,
     "earned_time": 0
   },
+  "Repurposed": {
+    "earned": false,
+    "earned_time": 0
+  },
   "ResourcesAreScarce": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "SecondWind": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "ShakenConviction": {
     "earned": false,
     "earned_time": 0
   },
@@ -163,6 +235,10 @@
     "earned": false,
     "earned_time": 0
   },
+  "ThroughAndThrough": {
+    "earned": false,
+    "earned_time": 0
+  },
   "ToBringThemBack": {
     "earned": false,
     "earned_time": 0
@@ -176,6 +252,14 @@
     "earned_time": 0
   },
   "UnadulteratedJoy": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "UnlikelyAlliance": {
+    "earned": false,
+    "earned_time": 0
+  },
+  "WeAreTimeless": {
     "earned": false,
     "earned_time": 0
   },
