@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/5f3b5ee9cf296e872432746104d95c4b7f45af02.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/ee186ea28f5685c3b089cad70990aa39f5251e40.jpg",
       "hidden": false,
-      "percent": "49.4",
+      "percent": "49.5",
       "group": "Base Game"
     },
     "RAISE_ACHIEVEMENT_05": {
@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/a6c97ab1ddd6bc1e3fe4e98e53d3a55800d43fbd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/4144680/ee186ea28f5685c3b089cad70990aa39f5251e40.jpg",
       "hidden": false,
-      "percent": "33.6",
+      "percent": "33.5",
       "group": "Base Game"
     },
     "RAISE_ACHIEVEMENT_16": {

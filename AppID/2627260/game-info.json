@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/d7c02936908d7684889e799b0f253aeb99c976f2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/2e628304488dad1e1233b23a5236148fe9a408b6.jpg",
       "hidden": true,
-      "percent": "36.8",
+      "percent": "36.7",
       "group": "Base Game"
     },
     "15": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/89468d5770bdeb9c7f12ade928850b5f55e28207.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/6a1c34f907b9696bbceec1d93a348fec1c8774b5.jpg",
       "hidden": false,
-      "percent": "52.9",
+      "percent": "52.8",
       "group": "Base Game"
     },
     "23": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/d094744d7eb3661bf5e6ee74e72a7b01f60d1a80.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/55529ba6b4689044745cdb7ca699935b4cec55ec.jpg",
       "hidden": false,
-      "percent": "19.8",
+      "percent": "19.7",
       "group": "Base Game"
     },
     "24": {
@@ -243,7 +243,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/6a1608a27fef9541e0b608100851f92323924a74.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/d8e5cd08b65865e5790839077ddd65da0bf56124.jpg",
       "hidden": false,
-      "percent": "64.7",
+      "percent": "64.6",
       "group": "Base Game"
     },
     "31": {
@@ -396,7 +396,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/3ae2f94011a64430ef5218b7692625b33663b8c6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/2604c23c9eb217ff586043b0b85270a644a90f05.jpg",
       "hidden": false,
-      "percent": "46.2",
+      "percent": "46.1",
       "group": "Base Game"
     },
     "49": {

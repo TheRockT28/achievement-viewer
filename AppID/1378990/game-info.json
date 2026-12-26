@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/785898665751fe880bcac712074cadf66fd3709e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/ab34809a9ae4aeb60841f54786c9e13c3f667d14.jpg",
       "hidden": false,
-      "percent": "54.7",
+      "percent": "54.6",
       "group": "Base Game"
     },
     "trophy.bizarro_boss_first": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/6aa00dd4a1a24912b49e28de10163dbe032bebd4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/f4c75fec30a56b8e063a668965d3f58586d250cd.jpg",
       "hidden": false,
-      "percent": "46.2",
+      "percent": "46.1",
       "group": "Base Game"
     },
     "trophy.relic_flashback_platinum_all": {
@@ -369,7 +369,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/60076c9e0a543cdc216f71aec657ed520e78b6d4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/a0ee7ab0c44ced62961134e0b2b644d80d7cda74.jpg",
       "hidden": false,
-      "percent": "54.1",
+      "percent": "54.0",
       "group": "Base Game"
     },
     "trophy.vhs_first": {
@@ -450,7 +450,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/9aa4564ae786ca94ad4ce1c744ec58169fa033d8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/46a42fde912463a61e1073fc61b895458500eb9d.jpg",
       "hidden": false,
-      "percent": "66.0",
+      "percent": "65.9",
       "group": "Base Game"
     },
     "trophy.z_temple_gongs": {
