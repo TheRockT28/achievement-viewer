@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/1d80986dc1fc6402d7487d99fcc6c5e2e2f31b2a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/eadebca4e62f8dd8469105be97ee7891a188d1bc.jpg",
       "hidden": true,
-      "percent": "91.4",
+      "percent": "91.5",
       "group": "Base Game"
     },
     "ReachWoodsideApartments": {
@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/66710f155e4a608523df23a1cf6b736bbe16e347.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/b0f03a891ac9baffedf4798f5f098c6517824433.jpg",
       "hidden": true,
-      "percent": "72.7",
+      "percent": "72.8",
       "group": "Base Game"
     },
     "ShootBalloonsWoodsideApart": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/a369bca92c41d9d72394f0031ff6f52e857b198b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/56573c768ad8de1bd1ef417657c5f021b60fcab0.jpg",
       "hidden": true,
-      "percent": "12.8",
+      "percent": "12.9",
       "group": "Base Game"
     },
     "PizzaInBowling": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/b0e8939712bffbd18a72a8b80b197c38d78fdbb2.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/8fa7a5704fefa57a73fe27f0156a5f22fadb7c93.jpg",
       "hidden": true,
-      "percent": "49.3",
+      "percent": "49.4",
       "group": "Base Game"
     },
     "SurvivePyramidHeadChase": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/aea36b69650dccd830264f01d3083bfb319fdfde.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/dc253d4e287ad3fe913dc2468e51a44554c1891d.jpg",
       "hidden": true,
-      "percent": "45.8",
+      "percent": "45.9",
       "group": "Base Game"
     },
     "DefeatAbstractDaddy": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/9ea4de0b49bb8351357929517d9ddca191d935ed.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/0c742ff44e0e34f43aa117a93f44d05a18efa0a7.jpg",
       "hidden": true,
-      "percent": "30.7",
+      "percent": "30.8",
       "group": "Base Game"
     },
     "DefeatPyramidHeadTwins": {
@@ -243,7 +243,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/592daa6c8a5c541d59a1d80c9fa7ca2147209ac4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2124490/a1749888ac0c269abbe2335ce3eac175be737920.jpg",
       "hidden": false,
-      "percent": "70.3",
+      "percent": "70.4",
       "group": "Base Game"
     },
     "SelfLoathing": {

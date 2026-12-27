@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/ff9c939f68a3b7d29d59bbb84d7e007030478a6e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/aafaac1aaf09f927f741dfad61e2165d0c9052cd.jpg",
       "hidden": true,
-      "percent": "59.8",
+      "percent": "59.7",
       "group": "Base Game"
     },
     "10": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/b547acc9bf5dc9f32415534efde20b8ab1383225.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/19e23deebf3e10d4b30a512fa643209a7879bc4a.jpg",
       "hidden": true,
-      "percent": "46.5",
+      "percent": "46.4",
       "group": "Base Game"
     },
     "11": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/fd360091172ff9cf3933294656e421f83a168826.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/22ae714f420f85672c7d7ca96c5ae46819739521.jpg",
       "hidden": true,
-      "percent": "41.3",
+      "percent": "41.2",
       "group": "Base Game"
     },
     "12": {
@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/c0d4f298562d0e7dbae26308ed528a2450316dc1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/3c498c8cbdaf1086810326dc1e289d3495ee1eb9.jpg",
       "hidden": false,
-      "percent": "31.4",
+      "percent": "31.3",
       "group": "Base Game"
     },
     "26": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/80aa2543321b83313a4b65e84e5a99b63b360d23.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2627260/f353b355d96d6e0d817f99d9d9eecf93628798e0.jpg",
       "hidden": false,
-      "percent": "21.7",
+      "percent": "21.6",
       "group": "Base Game"
     },
     "35": {

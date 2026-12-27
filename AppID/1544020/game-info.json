@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/92a325b79becc219cfea5f22f1cac01747d9fb59.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/8813249fe61a48ee9717921d86bb9a24c51e9ecc.jpg",
       "hidden": true,
-      "percent": "19.9",
+      "percent": "20.0",
       "group": "Base Game"
     },
     "GRP25ENEMIES": {
@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/e302486821e1fe97be0e6af444ba9be4b08bea16.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/089e0ff63d827271ad09e2f2cee78755bc9a38fa.jpg",
       "hidden": true,
-      "percent": "54.8",
+      "percent": "54.9",
       "group": "Base Game"
     },
     "KILL_ROBOT": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/43c7a262109d00fb5ddfe1c5849b0df3bd7b89b9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/9bba66876b38f643fa4121cec3b39ae07c5079fe.jpg",
       "hidden": true,
-      "percent": "19.4",
+      "percent": "19.5",
       "group": "Base Game"
     },
     "PRINT_UPGRADE": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/08b44b331a38ce932f482eef348c9a3600b379fd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/3296b8931b07e899413443df35384621ed5d8d97.jpg",
       "hidden": false,
-      "percent": "39.3",
+      "percent": "39.4",
       "group": "Base Game"
     },
     "SHARE_PHOTO": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/84e3006b442751dab0a055a4142ec81f6fd534ef.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/7601a7e097af0bcc22ef48e838a40be0da3fe901.jpg",
       "hidden": true,
-      "percent": "55.2",
+      "percent": "55.3",
       "group": "Base Game"
     },
     "STORY_SNOWCAT": {
@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/c74a5787bf9e3e6f243235465fb8f838ae3c9fd1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/0e0015c1c2061a3b7b3c13a76250dc1ea7c228f0.jpg",
       "hidden": true,
-      "percent": "48.1",
+      "percent": "48.2",
       "group": "Base Game"
     },
     "STORY_TUNNELS": {
@@ -207,7 +207,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/6f1f19d9365d865906d62c380b14afc273cf1f17.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/961811a1e0bc96eebfca8d09751fc76ddec1b9b5.jpg",
       "hidden": true,
-      "percent": "45.6",
+      "percent": "45.7",
       "group": "Base Game"
     },
     "STORY_MINETOWN": {
@@ -342,7 +342,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/8839933ab70178b87d3c5d50bc9f922cc2b13d72.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/bcd28f9211dab751d6fffc54eb3f5102f8fe1bd6.jpg",
       "hidden": false,
-      "percent": "2.0",
+      "percent": "2.1",
       "group": "Base Game"
     },
     "FINISH_RIOT_MODE": {

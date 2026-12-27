@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/221040/a80a49e37b16e62ac10d02834fdbee932c14ae03.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/221040/f0eabac726329c99fe43a507705886de919e0190.jpg",
       "hidden": false,
-      "percent": "44.3",
+      "percent": "44.2",
       "group": "Base Game"
     },
     "ACH06": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/221040/57d9dc3674e67802d5b4c0b41d15a07363f73093.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/221040/d6ed6e657f860605c1a2b68004e2d9f0cbc95ee2.jpg",
       "hidden": false,
-      "percent": "26.5",
+      "percent": "26.4",
       "group": "Base Game"
     },
     "ACH12": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/221040/399a35c5fa19745cd8a21077219682953fb2ce29.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/221040/c79e0a87b7005642529f3c52856e890909e144ad.jpg",
       "hidden": false,
-      "percent": "32.3",
+      "percent": "32.2",
       "group": "Base Game"
     },
     "ACH13": {
@@ -360,7 +360,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/221040/75b263df301da1bbe7bcafec8fa868e2949b9390.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/221040/d36623117ac9938ea43228e4fe36d7b1a8b4436f.jpg",
       "hidden": false,
-      "percent": "5.6",
+      "percent": "5.5",
       "group": "Base Game"
     },
     "ACH41": {
@@ -405,7 +405,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/221040/fd18b3251fb10e16331f048b5eb6bca2c5a822b8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/221040/8e0ae8b69cf7c857eb1804ce8d170b913bc49b30.jpg",
       "hidden": false,
-      "percent": "18.7",
+      "percent": "18.6",
       "group": "Base Game"
     },
     "ACH46": {

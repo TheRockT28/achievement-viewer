@@ -243,7 +243,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/dbbd58f4692765daba89fca0ae466d4769fdecc6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "24.5",
+      "percent": "24.4",
       "group": "Base Game"
     },
     "TROPHY_FIRST_ARTIFACT": {
@@ -567,7 +567,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/13ecd7fb29275774571a54f272dfaa1d2e740235.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": false,
-      "percent": "8.3",
+      "percent": "8.4",
       "group": "Base Game"
     },
     "TROPHY_DLC2_UGIL_GIVE_ME_ACCESSORY": {
