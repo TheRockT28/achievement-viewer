@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1034860/724bbf1cebb5fd119ad0d358c2fc6de4dfafdcd4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1034860/73e167b3ced5caf5deeb51b9d84d14de1aa7ea38.jpg",
       "hidden": false,
-      "percent": "60.1",
+      "percent": "60.0",
       "group": "Base Game"
     },
     "ACH_SWAB_BOSS": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1034860/68ff55865b7cd23a3957e7327f9dc6db95b30244.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1034860/36e674ea58918d1666a67ba6a6422dcc3e236e14.jpg",
       "hidden": false,
-      "percent": "40.3",
+      "percent": "40.2",
       "group": "Base Game"
     },
     "ACH_MY_FIRST_EGG": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1034860/41382c1c2474d92b0d265df847cce909b2460f13.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1034860/46019c63bfcfb9940cd04734efbfdd78a2d536d8.jpg",
       "hidden": false,
-      "percent": "43.5",
+      "percent": "43.6",
       "group": "Base Game"
     },
     "ACH_SPOOKY_SEAS": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1034860/6c1b4acea3617ec127c20c36758f449111d05250.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1034860/3da6c021d7bf3a8b4f7b55847d3608ab488867d1.jpg",
       "hidden": false,
-      "percent": "25.6",
+      "percent": "25.5",
       "group": "Base Game"
     },
     "ACH_CAFU_COMRADE": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1034860/bce71c8b45c411ebd9dd7bb1d0ed3b0b2b55b03f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1034860/ab33e52c0842e230227f2a2f9f2b92e2213d5f19.jpg",
       "hidden": false,
-      "percent": "16.7",
+      "percent": "16.6",
       "group": "Base Game"
     },
     "ACH_FINAL_FOE": {
