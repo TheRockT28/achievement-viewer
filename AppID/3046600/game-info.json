@@ -1,6 +1,6 @@
 {
   "appid": "3046600",
-  "name": "Onimusha 2: Samurai's Destiny",
+  "name": "鬼武者2 (Onimusha 2: Samurai's Destiny)",
   "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3046600/header.jpg?t=1763712388",
   "achievements": {
     "ACHIEVEMENT_01": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/9631166db04327f8faf14cc024396def430d55f5.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/632af8fe9ca57e3ebe33aa58ba134bf6ec7355fc.jpg",
       "hidden": false,
-      "percent": "37.4",
+      "percent": "37.3",
       "group": "Base Game"
     },
     "ACHIEVEMENT_22": {
@@ -252,7 +252,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/34d9c0bf13561624e71eb3a674a65b3e8cab6815.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/b1196bd7b720aeedf65e72b6f85b26b487a25860.jpg",
       "hidden": false,
-      "percent": "8.0",
+      "percent": "7.9",
       "group": "Base Game"
     },
     "ACHIEVEMENT_29": {
@@ -414,7 +414,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/77bd77c937a516a2778c39ae54c0504bb6e71073.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3046600/014c1612550aa0f95563f25572090fdcbf62b268.jpg",
       "hidden": false,
-      "percent": "49.3",
+      "percent": "49.2",
       "group": "Base Game"
     },
     "ACHIEVEMENT_47": {

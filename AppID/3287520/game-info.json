@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/cec2a689d7ecb3751bc7c4284fc74bac579b5abb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/f7bf1664be7b91f4ddb3609b73c74a8754258dbc.jpg",
       "hidden": false,
-      "percent": "69.8",
+      "percent": "69.7",
       "group": "Base Game"
     },
     "03_WALL_RUN": {
@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/6bf629e7a6f25c3778b881d1b3922016e50a9ac4.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/f7bf1664be7b91f4ddb3609b73c74a8754258dbc.jpg",
       "hidden": false,
-      "percent": "83.5",
+      "percent": "83.4",
       "group": "Base Game"
     },
     "06_TODOME": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/ab630c49d47416d65dd3643f3b7857266143a64d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/f7bf1664be7b91f4ddb3609b73c74a8754258dbc.jpg",
       "hidden": false,
-      "percent": "73.9",
+      "percent": "73.8",
       "group": "Base Game"
     },
     "08_BOOST_ZETSUGI": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/758ea0bc6287150f8070ac822a736198e3de78ea.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/f7bf1664be7b91f4ddb3609b73c74a8754258dbc.jpg",
       "hidden": false,
-      "percent": "67.7",
+      "percent": "67.6",
       "group": "Base Game"
     },
     "10_REN_WALLRUN": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/30c4d17836f94d98357569d6da42f19a3a0edc99.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/f7bf1664be7b91f4ddb3609b73c74a8754258dbc.jpg",
       "hidden": false,
-      "percent": "47.0",
+      "percent": "46.9",
       "group": "Base Game"
     },
     "16_ONIBI": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/aa86949eddbde9f53ed8825ac1c95bacad1b9330.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/f7bf1664be7b91f4ddb3609b73c74a8754258dbc.jpg",
       "hidden": true,
-      "percent": "49.3",
+      "percent": "49.2",
       "group": "Base Game"
     },
     "20_TRAVERSE_VENICE": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/9e611c1024acf8eaf86f17276e054258034eb998.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/f7bf1664be7b91f4ddb3609b73c74a8754258dbc.jpg",
       "hidden": true,
-      "percent": "40.8",
+      "percent": "40.7",
       "group": "Base Game"
     },
     "21_TRAVERSE_RUSSIA": {
@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/c0fcbbcd21fca3a47d3b0fc81d7ce74bfc3350be.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/f7bf1664be7b91f4ddb3609b73c74a8754258dbc.jpg",
       "hidden": true,
-      "percent": "36.4",
+      "percent": "36.3",
       "group": "Base Game"
     },
     "22_TRAVERSE_AMAZON": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/1da3bb6e148fe4d7d8d765535102301a1805b402.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3287520/f7bf1664be7b91f4ddb3609b73c74a8754258dbc.jpg",
       "hidden": true,
-      "percent": "2.0",
+      "percent": "1.9",
       "group": "Base Game"
     },
     "35_MOMIJI_MASTER": {

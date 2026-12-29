@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1203630/6279cdf4f15d1e65f36dca11ce0f040bea93309d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1203630/24f2180efcc7ff93939a428a0951a24b8aeacb47.jpg",
       "hidden": false,
-      "percent": "64.1",
+      "percent": "64.2",
       "group": "Base Game"
     },
     "lodoss_01": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1203630/34087d60efd8068ce4768d1e0af40fe8699cf91b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1203630/bd137bcfbb4474e15f5343c8d8f55f00f12ec826.jpg",
       "hidden": false,
-      "percent": "30.9",
+      "percent": "31.0",
       "group": "Base Game"
     },
     "lodoss_08": {
@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1203630/b5fab3a5fa84167bc1c0172702c67c89a2b7837e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1203630/cfc24c27d9243a5fc263e01d18ae043845fd8b9c.jpg",
       "hidden": true,
-      "percent": "14.5",
+      "percent": "14.6",
       "group": "Base Game"
     },
     "lodoss_22": {

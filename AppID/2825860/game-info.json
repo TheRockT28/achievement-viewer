@@ -27,7 +27,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/c30ad575eaff2b8978c840b7c40f94ae59c70faf.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/b20026d87e89fb4416e5a3d68e1a6dc5962094b4.jpg",
       "hidden": true,
-      "percent": "47.3",
+      "percent": "47.4",
       "group": "Base Game"
     },
     "FISH_MARKET": {
@@ -72,7 +72,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/6b20c8b936265aaa25b3e049885b5052c7363681.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/b20026d87e89fb4416e5a3d68e1a6dc5962094b4.jpg",
       "hidden": true,
-      "percent": "47.2",
+      "percent": "47.3",
       "group": "Base Game"
     },
     "GRENADE": {
@@ -81,7 +81,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/a934890172f7d45a9c23c949d2d8289e469de876.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/b20026d87e89fb4416e5a3d68e1a6dc5962094b4.jpg",
       "hidden": true,
-      "percent": "40.9",
+      "percent": "41.0",
       "group": "Base Game"
     },
     "KILLHEAVY": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/ea2ef13d8ae06e35f24bafe5db0218c4da1ec4e9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/b20026d87e89fb4416e5a3d68e1a6dc5962094b4.jpg",
       "hidden": false,
-      "percent": "40.8",
+      "percent": "40.9",
       "group": "Base Game"
     },
     "OI_4": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/b4b0001dc432bb877a100c021dfde772800cd82c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/b20026d87e89fb4416e5a3d68e1a6dc5962094b4.jpg",
       "hidden": false,
-      "percent": "46.9",
+      "percent": "47.0",
       "group": "Base Game"
     },
     "OI_8": {
@@ -189,7 +189,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/8655ca6b7ca9b86ab0fa38693d0b9abc3fef73df.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/b20026d87e89fb4416e5a3d68e1a6dc5962094b4.jpg",
       "hidden": false,
-      "percent": "22.0",
+      "percent": "22.1",
       "group": "Base Game"
     },
     "PERK_ALL": {

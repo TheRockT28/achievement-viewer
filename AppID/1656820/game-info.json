@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1656820/aa03e6406fd0daa929ed3de3c38d6c859771f05b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1656820/dd3a76c3f2f0cb8109ed87aca3dad4c122b1597b.jpg",
       "hidden": false,
-      "percent": "35.7",
+      "percent": "35.8",
       "group": "Base Game"
     },
     "eTrophyID_ClearArrangeModeBySilk": {
@@ -54,7 +54,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1656820/82ac01b7cb8ad8c786e48e0e6042a638d95afd54.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1656820/728689761394b3da520b986d6b1299d88a16c2c3.jpg",
       "hidden": false,
-      "percent": "45.0",
+      "percent": "45.1",
       "group": "Base Game"
     },
     "eTrophyID_KilledBossAtFairy": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1656820/c31136acf46f53c3c1130b412aa36491a167f16c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1656820/be1a1f403f8668edbd11962c4f485039a13d67e0.jpg",
       "hidden": false,
-      "percent": "3.7",
+      "percent": "3.6",
       "group": "Base Game"
     },
     "eTrophyID_ClearedStageLeaving_6_Magics": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1656820/e209216ef92ec19c0d0ab3f20d7a2a5a97f43d82.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1656820/c5c1baa1e43a348b732e505424a085354d210eac.jpg",
       "hidden": false,
-      "percent": "8.3",
+      "percent": "8.2",
       "group": "Base Game"
     }
   },
