@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3010850/11c2dc3f7143cf0582731e3b0405c74a55aa3e8d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3010850/11c2dc3f7143cf0582731e3b0405c74a55aa3e8d.jpg",
       "hidden": true,
-      "percent": "51.9",
+      "percent": "52.0",
       "group": "Base Game"
     },
     "Harder_They_Fall": {
@@ -135,7 +135,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3010850/5305284a83b144a198060f25618934d11d2597e0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3010850/5305284a83b144a198060f25618934d11d2597e0.jpg",
       "hidden": true,
-      "percent": "50.7",
+      "percent": "50.8",
       "group": "Base Game"
     },
     "End_Of_The_Line": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3010850/f40a81963ba13fa79c8324a05ae5ea627cd730be.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3010850/f40a81963ba13fa79c8324a05ae5ea627cd730be.jpg",
       "hidden": true,
-      "percent": "41.9",
+      "percent": "42.0",
       "group": "Base Game"
     },
     "Remember_Kalona": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3010850/3f4ecccdcfa7f81f7cde001f2256489ebc309f8f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3010850/3f4ecccdcfa7f81f7cde001f2256489ebc309f8f.jpg",
       "hidden": false,
-      "percent": "38.9",
+      "percent": "39.0",
       "group": "Base Game"
     },
     "Canceling_The_Apocalypse": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3010850/ed941f8a12587cfb6d1d43b1ae2d4dd934c99aea.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3010850/ed941f8a12587cfb6d1d43b1ae2d4dd934c99aea.jpg",
       "hidden": false,
-      "percent": "31.7",
+      "percent": "31.8",
       "group": "Base Game"
     },
     "Memories_From_Eday": {
@@ -351,7 +351,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3010850/e5252b3f2a2d8e9a836dddb827a0b3674c366a70.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3010850/e5252b3f2a2d8e9a836dddb827a0b3674c366a70.jpg",
       "hidden": false,
-      "percent": "1.1",
+      "percent": "1.2",
       "group": "Base Game"
     },
     "Seriously": {
@@ -414,7 +414,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3010850/eb9008966542963d6ecb95d7686d683645980f07.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/3010850/eb9008966542963d6ecb95d7686d683645980f07.jpg",
       "hidden": false,
-      "percent": "7.8",
+      "percent": "7.7",
       "group": "Base Game"
     },
     "Paybacks_A_Pitch": {

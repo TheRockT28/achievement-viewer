@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/91dc219bfa043152239e614b582144b2111e0a48.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/b20026d87e89fb4416e5a3d68e1a6dc5962094b4.jpg",
       "hidden": true,
-      "percent": "41.8",
+      "percent": "41.9",
       "group": "Base Game"
     },
     "END_GAME": {
@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/76ec1f8064b5a706a0426fcb3eaaf202e5855d12.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/b20026d87e89fb4416e5a3d68e1a6dc5962094b4.jpg",
       "hidden": true,
-      "percent": "40.4",
+      "percent": "40.5",
       "group": "Base Game"
     },
     "SHOTGUN": {
