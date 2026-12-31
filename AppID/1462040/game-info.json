@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1462040/c1ebbe75ac009bbb2a3dfe9c7325b9dd57803618.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1462040/d7801878e10bff7ec73d2100820c789d1e46e230.jpg",
       "hidden": false,
-      "percent": "60.1",
+      "percent": "60.0",
       "group": "Base Game"
     },
     "ACH_24": {
@@ -306,7 +306,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1462040/b58dd0edbbc6b6eb81ff38942d3bea9ece90707d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1462040/53586770866e964026e7b767b85878dc2c3bca4e.jpg",
       "hidden": true,
-      "percent": "49.0",
+      "percent": "48.9",
       "group": "Base Game"
     },
     "ACH_34": {
@@ -342,7 +342,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1462040/b12807db87bc16bcb18d5fceb5a1057dafa025ff.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1462040/53586770866e964026e7b767b85878dc2c3bca4e.jpg",
       "hidden": false,
-      "percent": "25.3",
+      "percent": "25.2",
       "group": "Base Game"
     },
     "ACH_38": {
@@ -477,7 +477,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1462040/46a7250122bc6b70a50ae9d88e8a6bc4d2d6f8e8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1462040/d7801878e10bff7ec73d2100820c789d1e46e230.jpg",
       "hidden": true,
-      "percent": "3.1",
+      "percent": "3.0",
       "group": "Base Game"
     },
     "ACH_53": {
@@ -522,7 +522,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1462040/4619ec56fa623bad197c6e48796a0bfb478d0621.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1462040/a6d1db79dbfcb96c145b7d9bcda0df8a414505bc.jpg",
       "hidden": true,
-      "percent": "13.0",
+      "percent": "12.9",
       "group": "Base Game"
     },
     "ACH_58": {

@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/c10629435d124520ddd9906adfd3cf36852e1ebd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/b20026d87e89fb4416e5a3d68e1a6dc5962094b4.jpg",
       "hidden": true,
-      "percent": "55.9",
+      "percent": "56.0",
       "group": "Base Game"
     },
     "HOSPITAL": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/7c2b1743745fb658c4180a724d77b3bcfb12886b.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/b20026d87e89fb4416e5a3d68e1a6dc5962094b4.jpg",
       "hidden": true,
-      "percent": "42.0",
+      "percent": "42.1",
       "group": "Base Game"
     },
     "OI_1": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/b1b08058b2d995f72924a42167a6861c919d6ec8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/b20026d87e89fb4416e5a3d68e1a6dc5962094b4.jpg",
       "hidden": false,
-      "percent": "53.1",
+      "percent": "53.2",
       "group": "Base Game"
     },
     "OI_6": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/f79d56a127073b31441b2c8482a61e82993c0522.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/b20026d87e89fb4416e5a3d68e1a6dc5962094b4.jpg",
       "hidden": false,
-      "percent": "36.6",
+      "percent": "36.7",
       "group": "Base Game"
     },
     "RADIO_COL": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/237e6a2f74b85db0f5869b7963b959c4ca091b0e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2825860/b20026d87e89fb4416e5a3d68e1a6dc5962094b4.jpg",
       "hidden": false,
-      "percent": "21.7",
+      "percent": "21.8",
       "group": "Base Game"
     },
     "NGP_LORE": {

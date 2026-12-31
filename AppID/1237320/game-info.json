@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/8901354bc8b8137157abccaf4023f0a390bf23fc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/29d384d5d7c4aa6772c10ceaaaff58a794880a7e.jpg",
       "hidden": false,
-      "percent": "17.5",
+      "percent": "17.4",
       "group": "Base Game"
     },
     "SUB_CLEAR_ISLAND2": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/4e3ecdd6dd93428a85f31ba7358d3ddecd47d8ae.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/61494c48bb86e1948d920f4b7fe020be2a80c79d.jpg",
       "hidden": false,
-      "percent": "19.4",
+      "percent": "19.3",
       "group": "Base Game"
     },
     "CHALLENGE_CLEAR_ISLAND3": {
@@ -153,7 +153,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/95fc4e1756fb01c6e50a5bc48fd28e964a59fe5f.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/b1ffc0d49e98b0cfe041a032c86eb186597a2894.jpg",
       "hidden": false,
-      "percent": "60.9",
+      "percent": "60.8",
       "group": "Base Game"
     },
     "FIRST_ACCEL_COMBO": {
@@ -279,7 +279,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/8fb26993f8d0e998a972ca6240139b0113a85efb.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/68608c15ad8b8705088b3b8eaecd3d82f23c4c82.jpg",
       "hidden": false,
-      "percent": "45.2",
+      "percent": "45.1",
       "group": "Base Game"
     },
     "PORTAL_REPAIRED_ISLANAD1": {
@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/192ec90e08f207d24fc56eded8652366a26760a7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1237320/f26f987b72908f4fb140853fecae04f33d1f7df7.jpg",
       "hidden": false,
-      "percent": "12.2",
+      "percent": "12.1",
       "group": "Base Game"
     },
     "FIRST_ALL_MISSION_CLEAR": {
