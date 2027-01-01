@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/504b343c5f887a59395858c35052a242f5a2f90e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/991cb4d9f267e11975d7474e821c74d678c8279d.jpg",
       "hidden": false,
-      "percent": "24.7",
+      "percent": "24.8",
       "group": "Base Game"
     },
     "TROPHY_ID_COMPLETE_ALL_ALTERNATE_PATHS_STORYMODE": {
@@ -288,7 +288,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/e0ad090c9ce68c40b2cbcb54bf7d4b69163df33e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/627270/991cb4d9f267e11975d7474e821c74d678c8279d.jpg",
       "hidden": false,
-      "percent": "3.5",
+      "percent": "3.6",
       "group": "Base Game"
     },
     "TROPHY_ID_CC_KILL_FL_WITH_FRIGID_BLAST": {

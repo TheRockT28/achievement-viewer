@@ -1,7 +1,7 @@
 {
   "appid": "2753970",
   "name": "MARVEL Cosmic Invasion",
-  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/84079d361d6ca4d1298066a5f5d2355de4be5d68/header_alt_assets_2.jpg?t=1795449529",
+  "icon": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753970/1ddb6ff382471f431fdfd1f28e95e0565633db1d/header.jpg?t=1795449529",
   "achievements": {
     "ReadyForBattle": {
       "name": "The Battle Begins!",
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/4001534717af484129b250128aa5bd4c18b4652e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
       "hidden": false,
-      "percent": "37.4",
+      "percent": "37.3",
       "group": "Base Game"
     },
     "CaptainAmericaDeflect": {
@@ -108,7 +108,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/aa1e22ee0b2763079d2ec96cb0163dbdda77bec8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
       "hidden": false,
-      "percent": "14.7",
+      "percent": "14.6",
       "group": "Base Game"
     },
     "CosmicGhostRiderGuns": {
@@ -207,7 +207,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/52ecfd0dc54c73f604d8b9d0abb1fc9d29d3a471.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
       "hidden": false,
-      "percent": "56.0",
+      "percent": "55.9",
       "group": "Base Game"
     },
     "IronManChargedTrap": {
@@ -234,7 +234,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/4a88392819495d5a1040fcaab5dc057ce1bb4b21.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/2753970/836f6e457cec7accaffa496ffe45a8652e0a2776.jpg",
       "hidden": false,
-      "percent": "41.9",
+      "percent": "41.8",
       "group": "Base Game"
     },
     "GalacticChallenger": {

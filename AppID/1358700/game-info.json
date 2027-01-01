@@ -18,7 +18,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/4a5bc95000b4bbdcbe4de544b468c7f8c0d57542.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": false,
-      "percent": "73.7",
+      "percent": "73.8",
       "group": "Base Game"
     },
     "TROPHY_MISSION_JOURNEY_BEGIN": {
@@ -36,7 +36,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/aae1ca029615493d9b769d33fb04be7c5dbb64d7.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "58.9",
+      "percent": "59.0",
       "group": "Base Game"
     },
     "TROPHY_MISSION_NATURAL_DISTORTION": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/514f360bf60d8e74886a986076f2ac5341f3e955.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "36.1",
+      "percent": "36.2",
       "group": "Base Game"
     },
     "TROPHY_MISSION_PAST_SCHEME": {
@@ -225,7 +225,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/0b25bb127faff32f8616aad9b5555e561506c30a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "69.9",
+      "percent": "70.0",
       "group": "Base Game"
     },
     "TROPHY_FIRST_ANIMA_FRAGMENT": {
@@ -243,7 +243,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/dbbd58f4692765daba89fca0ae466d4769fdecc6.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "24.4",
+      "percent": "24.5",
       "group": "Base Game"
     },
     "TROPHY_FIRST_ARTIFACT": {
@@ -558,7 +558,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/bdb8be12b8a1d9efc62dcd98fd1e311a9fd4332a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1358700/6d024b6386510c5b01c2971a5f0743f54cb82373.jpg",
       "hidden": true,
-      "percent": "4.0",
+      "percent": "4.1",
       "group": "Base Game"
     },
     "TROPHY_DLC2_MAX_INTIMACY_UAST": {

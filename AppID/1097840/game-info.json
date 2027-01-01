@@ -540,7 +540,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/38c52c8456d4b176c0769c90536d8ffec5f51c10.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/d4f6406e72bfd5aaa2f34bad12138357bf3bffe1.jpg",
       "hidden": false,
-      "percent": "51.9",
+      "percent": "51.8",
       "group": "Base Game"
     },
     "CreateAndPublishMap": {
@@ -549,7 +549,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/09dacc5c1522cd24a6c2539f377a9462bd81bbf8.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/9579831ad864315dc15d6d0e42485c9e34223bee.jpg",
       "hidden": false,
-      "percent": "51.8",
+      "percent": "51.7",
       "group": "Base Game"
     },
     "ArcadePlay": {
@@ -585,7 +585,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/105fe76833d5d498c7d480265641919901fdacfc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/ef0b26748135e276200c26010ae09ba19123eb81.jpg",
       "hidden": false,
-      "percent": "2.5",
+      "percent": "2.4",
       "group": "Base Game"
     },
     "FinishPlacement": {
@@ -954,7 +954,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/f0f2ff8c1fd12f81be60e216c71c70b84b72724c.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/e2087e199b2fee7910554da5eeda8cdca11c84ce.jpg",
       "hidden": true,
-      "percent": "7.3",
+      "percent": "7.2",
       "group": "Base Game"
     },
     "HivebusterAbilities1": {
@@ -999,7 +999,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/6b4a8651dfcd048f9d3a2f66014228bfb3e35a9e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1097840/837139d3d6abc3ba02c43a75b076724180f6d860.jpg",
       "hidden": false,
-      "percent": "7.1",
+      "percent": "7.0",
       "group": "Base Game"
     },
     "CompleteAllActsDLCInsaneDifficulty": {

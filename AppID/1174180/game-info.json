@@ -315,7 +315,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/926ad55990bb91ebce118232aef4606e9fdd64e0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
       "hidden": false,
-      "percent": "32.1",
+      "percent": "32.0",
       "group": "Base Game"
     },
     "Achievement36": {
@@ -423,7 +423,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/fc90e95976838f7a277f19c3cabd46b66d6be0d0.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
       "hidden": false,
-      "percent": "5.3",
+      "percent": "5.2",
       "group": "Base Game"
     },
     "Achievement48": {
@@ -441,7 +441,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/26f3176aa06edb773a62306861a12b45a4cb6db9.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
       "hidden": false,
-      "percent": "9.5",
+      "percent": "9.4",
       "group": "Base Game"
     },
     "Achievement50": {
@@ -450,7 +450,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/ea928b474186033ac7a82eea19e0d1940f40d34a.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
       "hidden": false,
-      "percent": "8.0",
+      "percent": "7.9",
       "group": "Base Game"
     },
     "Achievement51": {
@@ -459,7 +459,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/85e8caa42574e16fa1778fd690d483a5950c8913.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1174180/568f85f53b033f055842013c775ed57d813e3c8f.jpg",
       "hidden": false,
-      "percent": "12.8",
+      "percent": "12.7",
       "group": "Base Game"
     }
   },

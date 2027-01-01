@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/373dd32c32f78705dd916d2aba4521cb37a770df.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/44956d7cf4fc73c172bc6c677adb5e105b008610.jpg",
       "hidden": true,
-      "percent": "39.4",
+      "percent": "39.5",
       "group": "Base Game"
     },
     "BUY_ALL_WEAPONS": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/8bb1f0d0fd76c50344a6cd3eb0fd389f2ac070db.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/57192eb8971b821f62fb5ca2dfd578c8db246dd3.jpg",
       "hidden": true,
-      "percent": "35.7",
+      "percent": "35.8",
       "group": "Base Game"
     },
     "DISARM_ENEMY": {
