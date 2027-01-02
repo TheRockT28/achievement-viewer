@@ -45,7 +45,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/9b060ddd267b242790ec589a95b28dcdafaf6103.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/462be6f136b8455b1c25eca025ab0834f79d10ad.jpg",
       "hidden": true,
-      "percent": "24.0",
+      "percent": "24.1",
       "group": "Base Game"
     },
     "trophy.bonus_first": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/7bc8e09ab685fa7906b85ac4692ec1f3fd00270d.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/c9790b8e7339a5e0c03987490d812d2b803f9769.jpg",
       "hidden": true,
-      "percent": "39.6",
+      "percent": "39.7",
       "group": "Base Game"
     },
     "trophy.defeat_ngin": {
@@ -126,7 +126,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/1e31d515458a90c1acbdfff73b4ec829860bc200.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/f43c1d5fb61862cc3ce81a151c60c4bee18f6c7c.jpg",
       "hidden": true,
-      "percent": "57.6",
+      "percent": "57.7",
       "group": "Base Game"
     },
     "trophy.defeat_tropies": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/19b12522be546156bbcc49ef014d5107158f6326.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/98aefb82f9c44cd931c61a5e944ffc5511b5312c.jpg",
       "hidden": false,
-      "percent": "14.1",
+      "percent": "14.2",
       "group": "Base Game"
     },
     "trophy.gem_clear_100": {
@@ -216,7 +216,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/76b21f2fa632504cfeb97c3869a2047a75155440.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/585ff9542eff3e57a439903388faa37c75a6f977.jpg",
       "hidden": true,
-      "percent": "13.6",
+      "percent": "13.7",
       "group": "Base Game"
     },
     "trophy.high_jump": {
@@ -243,7 +243,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/6ea3c1c9e1a3f2d8e1c6dbae10cf4e2638b6a5cc.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/4a413c6b34d707367f86689c11341d110b31037c.jpg",
       "hidden": true,
-      "percent": "26.9",
+      "percent": "27.0",
       "group": "Base Game"
     },
     "trophy.mask_phase_shift": {
@@ -261,7 +261,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/931bc51668be6d57828a8c0a102bf8545f8e8370.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/9d6fb3614c5543a19f0dd33c0aecd78808c8d89c.jpg",
       "hidden": true,
-      "percent": "34.0",
+      "percent": "34.1",
       "group": "Base Game"
     },
     "trophy.pass_and_play": {
@@ -342,7 +342,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/4723ec06cf3275c8a9697524fad0e4753f108be3.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1378990/185c28f14a46d8b7014fde3246b230414d47bacd.jpg",
       "hidden": false,
-      "percent": "66.3",
+      "percent": "66.4",
       "group": "Base Game"
     },
     "trophy.triple_spin_first": {

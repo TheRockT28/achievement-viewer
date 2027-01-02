@@ -9,7 +9,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/373dd32c32f78705dd916d2aba4521cb37a770df.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/44956d7cf4fc73c172bc6c677adb5e105b008610.jpg",
       "hidden": true,
-      "percent": "39.5",
+      "percent": "39.4",
       "group": "Base Game"
     },
     "BUY_ALL_WEAPONS": {
@@ -63,7 +63,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/0f855def0a2fe8d91031ce9962e64cb665f4e18e.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/d4216490a01b9a29cc55b55e47651a830d915444.jpg",
       "hidden": true,
-      "percent": "40.9",
+      "percent": "40.8",
       "group": "Base Game"
     },
     "KILL_2HEAD": {
@@ -90,7 +90,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/df2a9090ec427940683e35b0e5a7ef31ca7c40cf.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/58df61bef76dc46eab045c2306c4988f0221b782.jpg",
       "hidden": false,
-      "percent": "69.6",
+      "percent": "69.5",
       "group": "Base Game"
     },
     "BACKSTABBLIND": {
@@ -99,7 +99,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/08b44b331a38ce932f482eef348c9a3600b379fd.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/3296b8931b07e899413443df35384621ed5d8d97.jpg",
       "hidden": false,
-      "percent": "39.3",
+      "percent": "39.2",
       "group": "Base Game"
     },
     "SHARE_PHOTO": {
@@ -117,7 +117,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/8bb1f0d0fd76c50344a6cd3eb0fd389f2ac070db.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/57192eb8971b821f62fb5ca2dfd578c8db246dd3.jpg",
       "hidden": true,
-      "percent": "35.8",
+      "percent": "35.7",
       "group": "Base Game"
     },
     "DISARM_ENEMY": {
@@ -144,7 +144,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/f3dbbaf70b5b1dfb13380504b974f1b57f947224.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/7d4ea8cf2b6d20b1c5d2ff7be91706f9e5584f85.jpg",
       "hidden": true,
-      "percent": "61.9",
+      "percent": "61.8",
       "group": "Base Game"
     },
     "STORY_COLDOPEN": {
@@ -162,7 +162,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/7bcc29fb14bc96f897bcd5daeb0230a5fc761b64.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/f5cc5aa14798453759a8b32e0ca35a313b518899.jpg",
       "hidden": true,
-      "percent": "88.0",
+      "percent": "87.9",
       "group": "Base Game"
     },
     "STORY_ESCAPE": {
@@ -171,7 +171,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/c0b2d85cc60ff0051100e5dadd3072bef3b0bf51.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/0c8c588cbbbf94f3170e075d8e3218b81d07e9ed.jpg",
       "hidden": true,
-      "percent": "64.6",
+      "percent": "64.5",
       "group": "Base Game"
     },
     "STORY_HABITAT": {
@@ -180,7 +180,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/84e3006b442751dab0a055a4142ec81f6fd534ef.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/7601a7e097af0bcc22ef48e838a40be0da3fe901.jpg",
       "hidden": true,
-      "percent": "55.2",
+      "percent": "55.1",
       "group": "Base Game"
     },
     "STORY_SNOWCAT": {
@@ -198,7 +198,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/c74a5787bf9e3e6f243235465fb8f838ae3c9fd1.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/0e0015c1c2061a3b7b3c13a76250dc1ea7c228f0.jpg",
       "hidden": true,
-      "percent": "48.1",
+      "percent": "48.0",
       "group": "Base Game"
     },
     "STORY_TUNNELS": {
@@ -207,7 +207,7 @@
       "icon": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/6f1f19d9365d865906d62c380b14afc273cf1f17.jpg",
       "icongray": "https://cdn.steamstatic.com/steamcommunity/public/images/apps/1544020/961811a1e0bc96eebfca8d09751fc76ddec1b9b5.jpg",
       "hidden": true,
-      "percent": "45.6",
+      "percent": "45.5",
       "group": "Base Game"
     },
     "STORY_MINETOWN": {
